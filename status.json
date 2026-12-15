@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T21:35:30+00:00",
+ "at": "2026-12-15T21:45:56+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -10,13 +10,13 @@
  "current": {
   "title": "Sessenta watts de novo?",
   "stage": "revisao",
-  "note": "Revisão do Codex"
+  "note": "Correção pedida"
  },
  "queue": [
   {
    "title": "Já virou o ano?",
-   "stage": "fatos",
-   "note": "Na fila p/ montar"
+   "stage": "revisao",
+   "note": "Revisão do Codex"
   },
   {
    "title": "Até o trovão atrasa?",
@@ -29,7 +29,7 @@
    "note": "Enviado"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
  "lastAt": "2026-12-15T17:48:22-03:00"
