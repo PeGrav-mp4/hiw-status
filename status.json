@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T22:16:52+00:00",
+ "at": "2026-12-15T22:27:19+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -8,13 +8,13 @@
  "goal": 2,
  "doneToday": 2,
  "current": {
-  "title": "Sessenta watts de novo?",
+  "title": "Já virou o ano?",
   "stage": "revisao",
   "note": "Correção pedida"
  },
  "queue": [
   {
-   "title": "Já virou o ano?",
+   "title": "Sessenta watts de novo?",
    "stage": "fatos",
    "note": "Na fila p/ montar"
   },
