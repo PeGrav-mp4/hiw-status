@@ -1,9 +1,9 @@
 {
- "at": "2026-12-15T20:46:37+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-15T20:48:12+00:00",
+ "state": "fixing",
+ "note": "Montando lote…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
