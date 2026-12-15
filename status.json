@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:37:47+00:00",
+ "at": "2026-12-15T20:40:26+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -31,5 +31,6 @@
  ],
  "inQueue": 2,
  "n8n": true,
- "last": ""
+ "last": "",
+ "lastAt": null
 }
