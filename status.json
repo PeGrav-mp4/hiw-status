@@ -1,0 +1,36 @@
+{
+ "updated_at": 1797366829661,
+ "state": "done",
+ "note": "Meta do dia batida",
+ "goal": 2,
+ "done_today": 2,
+ "queue": 2,
+ "n8n": true,
+ "items": [
+  {
+   "id": "atraso-do-trovao",
+   "title": "Até o trovão atrasa?",
+   "stage": 5,
+   "label": "Enviado"
+  },
+  {
+   "id": "bolha-colorida",
+   "title": "Até sabão muda de cor?",
+   "stage": 5,
+   "label": "Enviado"
+  },
+  {
+   "id": "lampada-lumens",
+   "title": "Sessenta watts de novo?",
+   "stage": 2,
+   "label": "Na fila p/ montar"
+  },
+  {
+   "id": "venus-dois-dias",
+   "title": "Já virou o ano?",
+   "stage": 2,
+   "label": "Na fila p/ montar"
+  }
+ ],
+ "job": null
+}
