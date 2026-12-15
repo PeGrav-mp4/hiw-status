@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T20:37:40+00:00",
+ "at": "2026-12-15T20:37:47+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -14,6 +14,11 @@
  },
  "queue": [
   {
+   "title": "Já virou o ano?",
+   "stage": "fatos",
+   "note": "Na fila p/ montar"
+  },
+  {
    "title": "Até o trovão atrasa?",
    "stage": "enviado",
    "note": "Enviado"
@@ -22,11 +27,6 @@
    "title": "Até sabão muda de cor?",
    "stage": "enviado",
    "note": "Enviado"
-  },
-  {
-   "title": "Já virou o ano?",
-   "stage": "fatos",
-   "note": "Na fila p/ montar"
   }
  ],
  "inQueue": 2,
