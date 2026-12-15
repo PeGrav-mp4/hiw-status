@@ -1,9 +1,9 @@
 {
- "at": "2026-12-15T20:48:12+00:00",
- "state": "fixing",
- "note": "Montando lote…",
+ "at": "2026-12-15T20:48:22+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 2,
@@ -31,6 +31,6 @@
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "",
- "lastAt": null
+ "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
+ "lastAt": "2026-12-15T17:48:22-03:00"
 }
