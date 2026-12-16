@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T17:34:54+00:00",
+ "at": "2026-12-16T17:39:08+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -54,6 +54,7 @@
  "next": "Resposta aqui quando acabar",
  "tone": "work",
  "waiting": "Lua de mudanca, Nuvem na balanca, Vidro que escorre, Voz no audio",
+ "pendencias": [],
  "escolha": {
   "fase": "produzindo",
   "lote": "20261216-1132",
