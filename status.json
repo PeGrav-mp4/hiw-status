@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T17:24:43+00:00",
+ "at": "2026-12-16T17:34:54+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -15,20 +15,20 @@
  },
  "queue": [
   {
+   "title": "Nuvem na balanca",
+   "stage": "fatos",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
-   "title": "Nuvem na balanca",
-   "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
-  },
-  {
    "title": "Voz no audio",
-   "stage": "roteiro",
+   "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
   },
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 09:02"
   }
  ],
- "inQueue": 2,
+ "inQueue": 4,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre, Nuvem na balanca, Voz no audio",
+ "waiting": "Lua de mudanca, Nuvem na balanca, Vidro que escorre, Voz no audio",
  "escolha": {
   "fase": "produzindo",
   "lote": "20261216-1132",
