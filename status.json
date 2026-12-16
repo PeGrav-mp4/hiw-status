@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T04:04:26+00:00",
+ "at": "2026-12-16T04:14:41+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 0,
  "current": {
   "title": "Corcova do camelo",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta hoje 04:30"
+  "stage": "revisao",
+  "note": "Codex revisa",
+  "why": "Montado · Codex revisando"
  },
  "queue": [
   {
@@ -21,13 +21,13 @@
    "why": "Fatos ok · monta hoje 04:30"
   }
  ],
- "inQueue": 2,
+ "inQueue": 1,
  "n8n": true,
  "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
  "lastAt": "2026-12-15T17:48:22-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Nada rodando agora",
- "next": "Monta 2 vídeos hoje 04:30",
- "tone": "idle",
- "waiting": "Corcova do camelo, Morango por fora"
+ "now": "Codex revisando 1 vídeo",
+ "next": "Aprovado, sai por e-mail",
+ "tone": "work",
+ "waiting": "Morango por fora"
 }
