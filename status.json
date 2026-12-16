@@ -1,57 +1,33 @@
 {
- "at": "2026-12-16T02:53:16+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-16T03:03:04+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 4,
+ "doneToday": 0,
  "current": {
   "title": "Corcova do camelo",
   "stage": "fatos",
   "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "why": "Fatos ok · monta hoje 04:30"
  },
  "queue": [
   {
    "title": "Morango por fora",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Até o trovão atrasa?",
-   "stage": "enviado",
-   "note": "Enviado 17:25",
-   "why": "E-mail enviado hoje às 17:25"
-  },
-  {
-   "title": "Até sabão muda de cor?",
-   "stage": "enviado",
-   "note": "Enviado 17:25",
-   "why": "E-mail enviado hoje às 17:25"
-  },
-  {
-   "title": "Lâmpada lumens",
-   "stage": "enviado",
-   "note": "Enviado 20:08",
-   "why": "E-mail enviado hoje às 20:08"
-  },
-  {
-   "title": "Já virou o ano?",
-   "stage": "enviado",
-   "note": "Enviado 20:27",
-   "why": "E-mail enviado hoje às 20:27"
+   "why": "Fatos ok · monta hoje 04:30"
   }
  ],
  "inQueue": 2,
  "n8n": true,
  "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
  "lastAt": "2026-12-15T17:48:22-03:00",
- "headline": "Meta batida: 4 hoje",
+ "headline": "0 de 2 enviados hoje",
  "now": "Nada rodando agora",
- "next": "Monta 2 vídeos amanhã 04:30",
- "tone": "ok",
+ "next": "Monta 2 vídeos hoje 04:30",
+ "tone": "idle",
  "waiting": "Corcova do camelo, Morango por fora"
 }
