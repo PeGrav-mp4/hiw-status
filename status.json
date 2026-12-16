@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T10:56:27+00:00",
+ "at": "2026-12-16T11:06:41+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -10,15 +10,15 @@
  "current": {
   "title": "Corcova do camelo",
   "stage": "revisao",
-  "note": "E-mail 08h",
-  "why": "Pronto · e-mail sai 08h"
+  "note": "E-mail 09h",
+  "why": "Pronto · e-mail sai 09h"
  },
  "queue": [
   {
    "title": "Morango por fora",
    "stage": "revisao",
-   "note": "E-mail 08h",
-   "why": "Pronto · e-mail sai 08h"
+   "note": "E-mail 09h",
+   "why": "Pronto · e-mail sai 09h"
   }
  ],
  "inQueue": 0,
@@ -27,7 +27,7 @@
  "lastAt": "2026-12-16T07:45:29-03:00",
  "headline": "0 de 2 enviados hoje",
  "now": "Pedido feito: Pedi 2 roteiros novos ao Codex (#a9v3w4):",
- "next": "E-mail sai 08h",
+ "next": "E-mail sai 09h",
  "tone": "ok",
  "waiting": "vazia"
 }
