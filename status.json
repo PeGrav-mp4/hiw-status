@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T14:21:03+00:00",
+ "at": "2026-12-16T14:24:24+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -10,15 +10,15 @@
  "current": {
   "title": "Lua de mudanca",
   "stage": "roteiro",
-  "note": "Checando fatos",
-  "why": "Roteiro novo · checando fatos"
+  "note": "Codex reescreve",
+  "why": "Roteiro voltou ao Codex"
  },
  "queue": [
   {
    "title": "Vidro que escorre",
    "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
+   "note": "Codex reescreve",
+   "why": "Roteiro voltou ao Codex"
   },
   {
    "title": "Corcova do camelo",
@@ -35,11 +35,18 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Lote: Pedi 2 roteiros novos ao Codex (#a9v3w4): ainda não havia nenhum para montar, então nenhum vídeo foi fei",
+ "last": "Conserto: Pedi 2 roteiros novos ao Codex (#a9v3w4): ainda não havia nenhum para montar, então nenhum vídeo foi",
  "lastAt": "2026-12-16T07:45:29-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "2 roteiros: checando fatos",
+ "now": "Codex reescreve 2 roteiros",
  "next": "Monta amanhã 04:30",
  "tone": "idle",
- "waiting": "Lua de mudanca, Vidro que escorre"
+ "waiting": "Lua de mudanca, Vidro que escorre",
+ "escolha": {
+  "fase": null,
+  "lote": null,
+  "need": 2,
+  "aviso": "",
+  "itens": []
+ }
 }
