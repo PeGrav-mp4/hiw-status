@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T06:59:35+00:00",
+ "at": "2026-12-16T07:09:52+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -10,24 +10,24 @@
  "current": {
   "title": "Corcova do camelo",
   "stage": "revisao",
-  "note": "Codex revisa",
-  "why": "Montado · Codex revisando"
+  "note": "Codex: ajustar",
+  "why": "Codex pediu correção"
  },
  "queue": [
   {
    "title": "Morango por fora",
-   "stage": "revisao",
-   "note": "Codex revisa",
-   "why": "Montado · Codex revisando"
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta hoje 04:30"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
  "lastAt": "2026-12-15T17:48:22-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Codex revisando 2 vídeos",
- "next": "Aprovado, sai por e-mail",
+ "now": "Codex pediu ajuste em 1 vídeo",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "vazia"
+ "waiting": "Morango por fora"
 }
