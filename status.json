@@ -1,33 +1,45 @@
 {
- "at": "2026-12-16T11:57:50+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-16T12:08:11+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
+ "doneToday": 2,
  "current": {
-  "title": "Corcova do camelo",
-  "stage": "revisao",
-  "note": "E-mail 09h",
-  "why": "Pronto · e-mail sai 09h"
+  "title": "Lua de mudanca",
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
+   "title": "Vidro que escorre",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Corcova do camelo",
+   "stage": "enviado",
+   "note": "Enviado 09:01",
+   "why": "E-mail enviado hoje às 09:01"
+  },
+  {
    "title": "Morango por fora",
-   "stage": "revisao",
-   "note": "E-mail 09h",
-   "why": "Pronto · e-mail sai 09h"
+   "stage": "enviado",
+   "note": "Enviado 09:02",
+   "why": "E-mail enviado hoje às 09:02"
   }
  ],
- "inQueue": 0,
+ "inQueue": 2,
  "n8n": true,
  "last": "Lote: Pedi 2 roteiros novos ao Codex (#a9v3w4): ainda não havia nenhum para montar, então nenhum vídeo foi fei",
  "lastAt": "2026-12-16T07:45:29-03:00",
- "headline": "0 de 2 enviados hoje",
+ "headline": "Meta batida: 2 hoje",
  "now": "Pedido feito: Pedi 2 roteiros novos ao Codex (#a9v3w4):",
- "next": "E-mail sai 09h",
+ "next": "Monta 2 vídeos amanhã 04:30",
  "tone": "ok",
- "waiting": "vazia"
+ "waiting": "Lua de mudanca, Vidro que escorre"
 }
