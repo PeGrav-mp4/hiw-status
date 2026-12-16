@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:02:42+00:00",
+ "at": "2026-12-16T02:12:56+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -7,8 +7,17 @@
  "error": "",
  "goal": 2,
  "doneToday": 4,
- "current": null,
+ "current": {
+  "title": "Camelo guarda água na corcova.",
+  "stage": "fatos",
+  "note": "Na fila p/ montar"
+ },
  "queue": [
+  {
+   "title": "Morango devia ser vendido como …",
+   "stage": "fatos",
+   "note": "Na fila p/ montar"
+  },
   {
    "title": "Até o trovão atrasa?",
    "stage": "enviado",
@@ -30,7 +39,7 @@
    "note": "Enviado"
   }
  ],
- "inQueue": 0,
+ "inQueue": 2,
  "n8n": true,
  "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
  "lastAt": "2026-12-15T17:48:22-03:00"
