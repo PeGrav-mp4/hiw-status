@@ -1,9 +1,9 @@
 {
- "at": "2026-12-16T15:26:16+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-16T15:26:55+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
@@ -21,6 +21,18 @@
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
+   "title": "Nuvem na balanca",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Voz no audio",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
    "title": "Corcova do camelo",
    "stage": "enviado",
    "note": "Enviado 09:01",
@@ -35,49 +47,18 @@
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "Propostas: Pedi ao Codex (tarefa baqhky) os 5 roteiros do lote 20261216-1132 na branch codex/propostas-2026121",
- "lastAt": "2026-12-16T11:32:53-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Pedi ao Codex (tarefa baqhky) os 5",
- "next": "Escolha no widget grande",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre",
+ "waiting": "Lua de mudanca, Vidro que escorre, Nuvem na balanca, Voz no audio",
  "escolha": {
-  "fase": "escolher",
+  "fase": "produzindo",
   "lote": "20261216-1132",
   "need": 2,
   "aviso": "",
-  "itens": [
-   {
-    "id": "gelo-na-borda",
-    "titulo": "Esse gelo vai inundar sua cozinha.",
-    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
-    "formato": "susto"
-   },
-   {
-    "id": "nuvem-na-balanca",
-    "titulo": "Tem quinhentas toneladas de água sobre sua cabeça.",
-    "resumo": "Como uma nuvem pode carregar 500 toneladas de água sem cair de uma vez?",
-    "formato": "susto"
-   },
-   {
-    "id": "pipoca-do-avesso",
-    "titulo": "A pipoca é a casca do milho inflada.",
-    "resumo": "O que faz o milho estourar e de onde vem a parte branca da pipoca?",
-    "formato": "mito"
-   },
-   {
-    "id": "polvo-sem-reserva",
-    "titulo": "O polvo tem dois corações de reserva.",
-    "resumo": "Por que o polvo tem três corações e o que cada um faz?",
-    "formato": "mito"
-   },
-   {
-    "id": "voz-no-audio",
-    "titulo": "O celular estraga a sua voz.",
-    "resumo": "Por que a sua voz no áudio parece mais fina do que quando você fala?",
-    "formato": "polemica"
-   }
-  ]
+  "itens": []
  }
 }
