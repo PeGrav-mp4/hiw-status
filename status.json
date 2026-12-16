@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T14:00:20+00:00",
+ "at": "2026-12-16T14:00:32+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -10,15 +10,15 @@
  "current": {
   "title": "Lua de mudanca",
   "stage": "roteiro",
-  "note": "Codex reescreve",
-  "why": "Roteiro voltou ao Codex"
+  "note": "Checando fatos",
+  "why": "Roteiro novo · checando fatos"
  },
  "queue": [
   {
    "title": "Vidro que escorre",
    "stage": "roteiro",
-   "note": "Codex reescreve",
-   "why": "Roteiro voltou ao Codex"
+   "note": "Checando fatos",
+   "why": "Roteiro novo · checando fatos"
   },
   {
    "title": "Corcova do camelo",
