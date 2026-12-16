@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T21:54:58+00:00",
+ "at": "2026-12-16T22:05:10+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -54,7 +54,18 @@
  "next": "Resposta aqui quando acabar",
  "tone": "work",
  "waiting": "Lua de mudanca, Nuvem na balanca, Vidro que escorre, Voz no audio",
- "pendencias": [],
+ "pendencias": [
+  {
+   "tipo": "pergunta",
+   "id": "d3ssid",
+   "titulo": "Roteiros novos do CRF",
+   "texto": "Faltam vídeos na fila: peço mais roteiros ao Codex agora ou espero a Task 6?",
+   "opcoes": [
+    "Pedir ao Codex",
+    "Esperar Task 6"
+   ]
+  }
+ ],
  "escolha": {
   "fase": "produzindo",
   "lote": "20261216-1132",
