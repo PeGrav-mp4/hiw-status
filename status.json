@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:54:14+00:00",
+ "at": "2026-12-16T23:04:29+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -58,11 +58,11 @@
   {
    "tipo": "pergunta",
    "id": "d3ssid",
-   "titulo": "Roteiros novos do CRF",
-   "texto": "Faltam vídeos na fila: peço mais roteiros ao Codex agora ou espero a Task 6?",
+   "titulo": "Roteiros novos CRF",
+   "texto": "Restam poucos vídeos na fila. Peço 3 roteiros novos ao Codex agora?",
    "opcoes": [
     "Pedir ao Codex",
-    "Esperar Task 6"
+    "Esperar"
    ]
   }
  ],
