@@ -1,10 +1,10 @@
 {
- "at": "2026-12-16T22:05:10+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
- "fixing": true,
- "error": "",
+ "at": "2026-12-16T22:09:21+00:00",
+ "state": "error",
+ "note": "Produção parou",
+ "running": false,
+ "fixing": false,
+ "error": "Produção parou",
  "goal": 2,
  "doneToday": 2,
  "current": {
@@ -47,14 +47,20 @@
  ],
  "inQueue": 4,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
+ "last": "Produção: Parou no meio (o notebook ou o vigia reiniciou)",
+ "lastAt": "2026-12-16T19:09:21-03:00",
+ "headline": "Produção parou",
+ "now": "Falhou: Parou no meio (o notebook ou o vigia reiniciou)",
+ "next": "Toque em Consertar p/ retomar",
+ "tone": "error",
  "waiting": "Lua de mudanca, Nuvem na balanca, Vidro que escorre, Voz no audio",
  "pendencias": [
+  {
+   "tipo": "parado",
+   "titulo": "Produção parou",
+   "texto": "Falhou: Parou no meio (o notebook ou o vigia reiniciou)",
+   "botao": "Retomar"
+  },
   {
    "tipo": "pergunta",
    "id": "d3ssid",
