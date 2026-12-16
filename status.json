@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T14:55:24+00:00",
+ "at": "2026-12-16T15:05:39+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -9,16 +9,16 @@
  "doneToday": 2,
  "current": {
   "title": "Lua de mudanca",
-  "stage": "roteiro",
-  "note": "Codex reescreve",
-  "why": "Roteiro voltou ao Codex"
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
    "title": "Vidro que escorre",
-   "stage": "roteiro",
-   "note": "Codex reescreve",
-   "why": "Roteiro voltou ao Codex"
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Corcova do camelo",
@@ -33,7 +33,7 @@
    "why": "E-mail enviado hoje às 09:02"
   }
  ],
- "inQueue": 0,
+ "inQueue": 2,
  "n8n": true,
  "last": "Propostas: Pedi ao Codex (tarefa baqhky) os 5 roteiros do lote 20261216-1132 na branch codex/propostas-2026121",
  "lastAt": "2026-12-16T11:32:53-03:00",
