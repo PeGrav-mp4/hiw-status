@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T22:19:33+00:00",
+ "at": "2026-12-16T22:23:41+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,29 +8,29 @@
  "goal": 2,
  "doneToday": 2,
  "current": {
-  "title": "Lua de mudanca",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "title": "Nuvem na balanca",
+  "stage": "revisao",
+  "note": "Codex revisa",
+  "why": "Montado · Codex revisando"
  },
  "queue": [
   {
-   "title": "Nuvem na balanca",
+   "title": "Voz no audio",
+   "stage": "revisao",
+   "note": "Codex revisa",
+   "why": "Montado · Codex revisando"
+  },
+  {
+   "title": "Lua de mudanca",
    "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Voz no audio",
-   "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Corcova do camelo",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 09:02"
   }
  ],
- "inQueue": 4,
+ "inQueue": 2,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Nuvem na balanca, Vidro que escorre, Voz no audio",
+ "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
@@ -67,8 +67,8 @@
   }
  ],
  "escolha": {
-  "fase": "produzindo",
-  "lote": "20261216-1132",
+  "fase": null,
+  "lote": null,
   "need": 2,
   "aviso": "",
   "itens": []
