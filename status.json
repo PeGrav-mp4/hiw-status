@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T07:09:52+00:00",
+ "at": "2026-12-16T07:20:14+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -16,18 +16,18 @@
  "queue": [
   {
    "title": "Morango por fora",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "stage": "revisao",
+   "note": "Codex: ajustar",
+   "why": "Codex pediu correção"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "Lote: You've hit your 5-hour limit · resets 8pm (America/Sao_Paulo)",
  "lastAt": "2026-12-15T17:48:22-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Codex pediu ajuste em 1 vídeo",
+ "now": "Codex pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Morango por fora"
+ "waiting": "vazia"
 }
