@@ -1,9 +1,9 @@
 {
- "at": "2026-12-17T12:46:45+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-17T12:55:59+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
@@ -35,12 +35,12 @@
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "Produção: voz-no-audio e nuvem-na-balanca renderizados e com commit; a revisão do Codex está pedida antes do e",
- "lastAt": "2026-12-16T19:24:07-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Nada rodando agora",
- "next": "Monta 2 vídeos amanhã 04:30",
- "tone": "ok",
+ "last": "",
+ "lastAt": null,
+ "headline": "Pedindo 5 roteiros",
+ "now": "Codex escrevendo 5 roteiros",
+ "next": "Escolha 2 no widget grande",
+ "tone": "work",
  "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
@@ -55,8 +55,8 @@
   }
  ],
  "escolha": {
-  "fase": null,
-  "lote": null,
+  "fase": "pedindo",
+  "lote": "20261217-0955",
   "need": 2,
   "aviso": "",
   "itens": []
