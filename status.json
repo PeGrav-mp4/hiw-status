@@ -1,27 +1,27 @@
 {
- "at": "2026-12-17T14:07:10+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-17T14:13:28+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 2,
  "current": {
-  "title": "Lua de mudanca",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "title": "Polvo sem reserva",
+  "stage": "revisao",
+  "note": "Codex revisa",
+  "why": "Montado · Codex revisando"
  },
  "queue": [
   {
-   "title": "Pipoca do avesso",
+   "title": "Lua de mudanca",
    "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
-   "title": "Polvo sem reserva",
+   "title": "Pipoca do avesso",
    "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
@@ -45,15 +45,15 @@
    "why": "E-mail enviado hoje às 08:01"
   }
  ],
- "inQueue": 4,
+ "inQueue": 3,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
+ "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
+ "lastAt": "2026-12-17T11:13:28-03:00",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Pedido feito: Polvo pronto e com o Codex; pipoca travou",
+ "next": "Aprovado, sai por e-mail",
  "tone": "work",
- "waiting": "Lua de mudanca, Pipoca do avesso, Polvo sem reserva, Vidro que escorre",
+ "waiting": "Lua de mudanca, Pipoca do avesso, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
