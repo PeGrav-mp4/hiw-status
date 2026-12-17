@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T01:01:35+00:00",
+ "at": "2026-12-17T01:11:51+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -10,15 +10,15 @@
  "current": {
   "title": "Nuvem na balanca",
   "stage": "revisao",
-  "note": "Codex: ajustar",
-  "why": "Codex pediu correção"
+  "note": "E-mail amanhã 08h",
+  "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
   {
    "title": "Voz no audio",
    "stage": "revisao",
-   "note": "Codex: ajustar",
-   "why": "Codex pediu correção"
+   "note": "E-mail amanhã 08h",
+   "why": "Pronto · e-mail sai amanhã 08h"
   },
   {
    "title": "Lua de mudanca",
@@ -50,9 +50,9 @@
  "last": "Produção: voz-no-audio e nuvem-na-balanca renderizados e com commit; a revisão do Codex está pedida antes do e",
  "lastAt": "2026-12-16T19:24:07-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "Codex pediu ajuste em 2 vídeos",
- "next": "Claude corrige em até 1 h",
- "tone": "work",
+ "now": "2 vídeos prontos p/ e-mail",
+ "next": "E-mail sai amanhã 08h",
+ "tone": "ok",
  "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
