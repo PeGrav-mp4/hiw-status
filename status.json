@@ -1,45 +1,45 @@
 {
- "at": "2026-12-17T10:54:19+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-17T11:04:32+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
+ "doneToday": 2,
  "current": {
-  "title": "Nuvem na balanca",
-  "stage": "revisao",
-  "note": "E-mail 08h",
-  "why": "Pronto · e-mail sai 08h"
+  "title": "Lua de mudanca",
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
-  {
-   "title": "Voz no audio",
-   "stage": "revisao",
-   "note": "E-mail 08h",
-   "why": "Pronto · e-mail sai 08h"
-  },
-  {
-   "title": "Lua de mudanca",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
   {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Nuvem na balanca",
+   "stage": "enviado",
+   "note": "Enviado 08:01",
+   "why": "E-mail enviado hoje às 08:01"
+  },
+  {
+   "title": "Voz no audio",
+   "stage": "enviado",
+   "note": "Enviado 08:01",
+   "why": "E-mail enviado hoje às 08:01"
   }
  ],
  "inQueue": 2,
  "n8n": true,
  "last": "Produção: voz-no-audio e nuvem-na-balanca renderizados e com commit; a revisão do Codex está pedida antes do e",
  "lastAt": "2026-12-16T19:24:07-03:00",
- "headline": "0 de 2 enviados hoje",
- "now": "2 vídeos prontos p/ e-mail",
- "next": "E-mail sai 08h",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Nada rodando agora",
+ "next": "Monta 2 vídeos amanhã 04:30",
  "tone": "ok",
  "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
