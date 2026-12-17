@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T23:29:09+00:00",
+ "at": "2026-12-17T23:39:24+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -21,16 +21,16 @@
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
-   "title": "Pipoca do avesso",
-   "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
-  },
-  {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Pipoca do avesso",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Nuvem na balanca",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:01"
   }
  ],
- "inQueue": 3,
+ "inQueue": 2,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
@@ -53,13 +53,13 @@
  "now": "Codex pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Lua de mudanca, Pipoca do avesso, Vidro que escorre",
+ "waiting": "Lua de mudanca, Vidro que escorre, Pipoca do avesso",
  "pendencias": [
   {
    "tipo": "pergunta",
    "id": "d3ssid",
-   "titulo": "Roteiros do CRF",
-   "texto": "Faltam vídeos na fila. Peço 3 roteiros novos ao Codex agora ou espero a Task",
+   "titulo": "Roteiros CRF novos",
+   "texto": "Restam 2 vídeos não enviados. Peço 3 roteiros novos ao Codex agora ou espero",
    "opcoes": [
     "Pedir 3 agora",
     "Esperar Task 6"
