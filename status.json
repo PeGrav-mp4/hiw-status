@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T13:14:17+00:00",
+ "at": "2026-12-17T13:24:39+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -37,12 +37,17 @@
  "n8n": true,
  "last": "Propostas: Criei a tarefa zovgh6 pedindo ao Codex 2 roteiros, ambos polêmica, pois \"3 de 2\" não cabia; espera ",
  "lastAt": "2026-12-17T09:56:50-03:00",
- "headline": "Pedindo 5 roteiros",
+ "headline": "Escolha 2 roteiros",
  "now": "Pedido feito: Criei a tarefa zovgh6 pedindo ao Codex 2",
- "next": "Escolha 2 no widget grande",
+ "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
+  {
+   "tipo": "escolha",
+   "titulo": "Escolha 2 roteiros",
+   "texto": "3 roteiros esperando você"
+  },
   {
    "tipo": "pergunta",
    "id": "d3ssid",
@@ -55,10 +60,29 @@
   }
  ],
  "escolha": {
-  "fase": "pedindo",
+  "fase": "escolher",
   "lote": "20261217-0955",
   "need": 2,
   "aviso": "",
-  "itens": []
+  "itens": [
+   {
+    "id": "gelo-na-borda",
+    "titulo": "Esse gelo vai inundar sua cozinha.",
+    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
+    "formato": "susto"
+   },
+   {
+    "id": "pipoca-do-avesso",
+    "titulo": "A pipoca é a casca do milho inflada.",
+    "resumo": "O que faz o milho estourar e de onde vem a parte branca da pipoca?",
+    "formato": "mito"
+   },
+   {
+    "id": "polvo-sem-reserva",
+    "titulo": "O polvo tem dois corações de reserva.",
+    "resumo": "Por que o polvo tem três corações e o que cada um faz?",
+    "formato": "mito"
+   }
+  ]
  }
 }
