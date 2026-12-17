@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T13:46:50+00:00",
+ "at": "2026-12-17T13:56:58+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -15,22 +15,22 @@
  },
  "queue": [
   {
-   "title": "Vidro que escorre",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
    "title": "Pipoca do avesso",
-   "stage": "roteiro",
+   "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Polvo sem reserva",
-   "stage": "roteiro",
+   "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Vidro que escorre",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Nuvem na balanca",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:01"
   }
  ],
- "inQueue": 2,
+ "inQueue": 4,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre, Pipoca do avesso, Polvo sem reserva",
+ "waiting": "Lua de mudanca, Pipoca do avesso, Polvo sem reserva, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
