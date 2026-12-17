@@ -1,57 +1,45 @@
 {
- "at": "2026-12-17T02:53:57+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-17T03:04:10+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 2,
+ "doneToday": 0,
  "current": {
   "title": "Nuvem na balanca",
   "stage": "revisao",
-  "note": "E-mail amanhã 08h",
-  "why": "Pronto · e-mail sai amanhã 08h"
+  "note": "E-mail 08h",
+  "why": "Pronto · e-mail sai 08h"
  },
  "queue": [
   {
    "title": "Voz no audio",
    "stage": "revisao",
-   "note": "E-mail amanhã 08h",
-   "why": "Pronto · e-mail sai amanhã 08h"
+   "note": "E-mail 08h",
+   "why": "Pronto · e-mail sai 08h"
   },
   {
    "title": "Lua de mudanca",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "why": "Fatos ok · monta hoje 04:30"
   },
   {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Corcova do camelo",
-   "stage": "enviado",
-   "note": "Enviado 09:01",
-   "why": "E-mail enviado hoje às 09:01"
-  },
-  {
-   "title": "Morango por fora",
-   "stage": "enviado",
-   "note": "Enviado 09:02",
-   "why": "E-mail enviado hoje às 09:02"
+   "why": "Fatos ok · monta hoje 04:30"
   }
  ],
  "inQueue": 2,
  "n8n": true,
  "last": "Produção: voz-no-audio e nuvem-na-balanca renderizados e com commit; a revisão do Codex está pedida antes do e",
  "lastAt": "2026-12-16T19:24:07-03:00",
- "headline": "Meta batida: 2 hoje",
+ "headline": "0 de 2 enviados hoje",
  "now": "2 vídeos prontos p/ e-mail",
- "next": "E-mail sai amanhã 08h",
+ "next": "E-mail sai 08h",
  "tone": "ok",
  "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
