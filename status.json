@@ -1,9 +1,9 @@
 {
- "at": "2026-12-17T13:45:05+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-17T13:46:42+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
@@ -21,6 +21,18 @@
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
+   "title": "Pipoca do avesso",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Polvo sem reserva",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
    "title": "Nuvem na balanca",
    "stage": "enviado",
    "note": "Enviado 08:01",
@@ -35,19 +47,14 @@
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "Propostas: Criei a tarefa zovgh6 pedindo ao Codex 2 roteiros, ambos polêmica, pois \"3 de 2\" não cabia; espera ",
- "lastAt": "2026-12-17T09:56:50-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Criei a tarefa zovgh6 pedindo ao Codex 2",
- "next": "Escolha no widget grande",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre",
+ "waiting": "Lua de mudanca, Vidro que escorre, Pipoca do avesso, Polvo sem reserva",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "3 roteiros esperando você"
-  },
   {
    "tipo": "pergunta",
    "id": "d3ssid",
@@ -60,29 +67,10 @@
   }
  ],
  "escolha": {
-  "fase": "escolher",
+  "fase": "produzindo",
   "lote": "20261217-0955",
   "need": 2,
   "aviso": "",
-  "itens": [
-   {
-    "id": "gelo-na-borda",
-    "titulo": "Esse gelo vai inundar sua cozinha.",
-    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
-    "formato": "susto"
-   },
-   {
-    "id": "pipoca-do-avesso",
-    "titulo": "A pipoca é a casca do milho inflada.",
-    "resumo": "O que faz o milho estourar e de onde vem a parte branca da pipoca?",
-    "formato": "mito"
-   },
-   {
-    "id": "polvo-sem-reserva",
-    "titulo": "O polvo tem dois corações de reserva.",
-    "resumo": "Por que o polvo tem três corações e o que cada um faz?",
-    "formato": "mito"
-   }
-  ]
+  "itens": []
  }
 }
