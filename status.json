@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T00:20:30+00:00",
+ "at": "2026-12-17T00:30:45+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -50,7 +50,7 @@
  "last": "Produção: voz-no-audio e nuvem-na-balanca renderizados e com commit; a revisão do Codex está pedida antes do e",
  "lastAt": "2026-12-16T19:24:07-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: voz-no-audio e nuvem-na-balanca",
+ "now": "Codex pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Lua de mudanca, Vidro que escorre",
