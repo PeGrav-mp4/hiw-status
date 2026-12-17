@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:09:52+00:00",
+ "at": "2026-12-17T16:20:25+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -50,7 +50,7 @@
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: Polvo pronto e com o Codex; pipoca travou",
+ "now": "Codex pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Lua de mudanca, Pipoca do avesso, Vidro que escorre",
