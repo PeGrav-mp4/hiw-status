@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T23:39:24+00:00",
+ "at": "2026-12-17T23:59:01+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -8,12 +8,30 @@
  "goal": 2,
  "doneToday": 2,
  "current": {
-  "title": "Polvo sem reserva",
+  "title": "Pipoca do avesso",
   "stage": "revisao",
-  "note": "Codex: ajustar",
-  "why": "Codex pediu correção"
+  "note": "Em revisão",
+  "why": "Montado · revisor conferindo"
  },
  "queue": [
+  {
+   "title": "Polvo sem reserva",
+   "stage": "revisao",
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
+  },
+  {
+   "title": "Ar no dezesseis",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Frango sem banho",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
+  },
   {
    "title": "Lua de mudanca",
    "stage": "fatos",
@@ -25,12 +43,6 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Pipoca do avesso",
-   "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Nuvem na balanca",
@@ -45,15 +57,15 @@
    "why": "E-mail enviado hoje às 08:01"
   }
  ],
- "inQueue": 2,
+ "inQueue": 4,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "Codex pediu ajuste em 1 vídeo",
+ "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre, Pipoca do avesso",
+ "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
@@ -67,8 +79,8 @@
   }
  ],
  "escolha": {
-  "fase": "produzindo",
-  "lote": "20261217-0955",
+  "fase": null,
+  "lote": null,
   "need": 2,
   "aviso": "",
   "itens": []
