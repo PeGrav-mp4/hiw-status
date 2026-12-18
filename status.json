@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T10:29:13+00:00",
+ "at": "2026-12-18T10:40:09+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -14,12 +14,6 @@
   "why": "Pronto · e-mail sai 08h"
  },
  "queue": [
-  {
-   "title": "Ar no dezesseis",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
-  },
   {
    "title": "Choque do tapete",
    "stage": "revisao",
@@ -37,6 +31,12 @@
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
+  },
+  {
+   "title": "Ar no dezesseis",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Dedo que estala",
@@ -57,21 +57,32 @@
    "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
- "inQueue": 3,
+ "inQueue": 4,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Revisor pediu ajuste em 4 vídeos",
+ "now": "Revisor pediu ajuste em 3 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Dedo que estala, Lua de mudanca, Vidro que escorre",
+ "waiting": "Ar no dezesseis, Dedo que estala, Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
+   "id": "cykaen",
+   "titulo": "Temas de 19/12",
+   "texto": "Quais 2 temas viram vídeo amanhã? 1 gato e pepino, 2 Terra parada, 3 sonâmbu",
+   "opcoes": [
+    "Temas 1 e 2",
+    "Temas 1 e 3",
+    "Temas 2 e 3"
+   ]
+  },
+  {
+   "tipo": "pergunta",
    "id": "tra3kf",
-   "titulo": "Vídeo do polvo",
-   "texto": "O polvo reprovou 3 vezes (sem erro de fato). Mando assim, refaço ou descarto",
+   "titulo": "Polvo reprovado 3x",
+   "texto": "O vídeo do polvo levou 3 reprovações (sincronia e humor). Mando, refaço ou d",
    "opcoes": [
     "Mandar assim",
     "Refazer",
