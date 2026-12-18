@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T14:47:00+00:00",
+ "at": "2026-12-18T14:57:28+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -8,23 +8,23 @@
  "goal": 2,
  "doneToday": 2,
  "current": {
-  "title": "Ar no dezesseis",
+  "title": "Dedo que estala",
   "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "note": "E-mail amanhã 08h",
+  "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
   {
-   "title": "Choque do tapete",
+   "title": "Ar no dezesseis",
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
   },
   {
-   "title": "Dedo que estala",
+   "title": "Choque do tapete",
    "stage": "revisao",
-   "note": "Em revisão",
-   "why": "Montado · revisor conferindo"
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
   },
   {
    "title": "Frango sem banho",
