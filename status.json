@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:57:16+00:00",
+ "at": "2026-12-18T05:07:33+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -33,6 +33,12 @@
    "why": "Fatos ok · monta hoje 04:30"
   },
   {
+   "title": "Choque do tapete",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta hoje 04:30"
+  },
+  {
    "title": "Frango sem banho",
    "stage": "fatos",
    "note": "Monta 04:30",
@@ -49,15 +55,9 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta hoje 04:30"
-  },
-  {
-   "title": "Choque do tapete",
-   "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
   }
  ],
- "inQueue": 4,
+ "inQueue": 5,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
@@ -65,7 +65,7 @@
  "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre, Choque do tapete",
+ "waiting": "Ar no dezesseis, Choque do tapete, Frango sem banho, Lua de mudanca, Vidro que escorre",
  "pendencias": [],
  "escolha": {
   "fase": null,
