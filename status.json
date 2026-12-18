@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:47:00+00:00",
+ "at": "2026-12-18T04:57:16+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -49,6 +49,12 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta hoje 04:30"
+  },
+  {
+   "title": "Choque do tapete",
+   "stage": "roteiro",
+   "note": "Checando fatos",
+   "why": "Roteiro novo · checando fatos"
   }
  ],
  "inQueue": 4,
@@ -59,7 +65,7 @@
  "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre",
+ "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre, Choque do tapete",
  "pendencias": [],
  "escolha": {
   "fase": null,
