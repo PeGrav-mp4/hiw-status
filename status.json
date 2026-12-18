@@ -1,12 +1,12 @@
 {
- "at": "2026-12-18T02:54:26+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-18T03:04:39+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 2,
+ "doneToday": 0,
  "current": {
   "title": "Pipoca do avesso",
   "stage": "revisao",
@@ -24,50 +24,38 @@
    "title": "Ar no dezesseis",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "why": "Fatos ok · monta hoje 04:30"
   },
   {
    "title": "Dedo que estala",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "why": "Fatos ok · monta hoje 04:30"
   },
   {
    "title": "Frango sem banho",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "why": "Fatos ok · monta hoje 04:30"
   },
   {
    "title": "Lua de mudanca",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "why": "Fatos ok · monta hoje 04:30"
   },
   {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Nuvem na balanca",
-   "stage": "enviado",
-   "note": "Enviado 08:01",
-   "why": "E-mail enviado hoje às 08:01"
-  },
-  {
-   "title": "Voz no audio",
-   "stage": "enviado",
-   "note": "Enviado 08:01",
-   "why": "E-mail enviado hoje às 08:01"
+   "why": "Fatos ok · monta hoje 04:30"
   }
  ],
  "inQueue": 5,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
- "headline": "Meta batida: 2 hoje",
+ "headline": "0 de 2 enviados hoje",
  "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
