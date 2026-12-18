@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T15:07:44+00:00",
+ "at": "2026-12-18T15:17:58+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -8,14 +8,14 @@
  "goal": 2,
  "doneToday": 3,
  "current": {
-  "title": "Ar no dezesseis",
+  "title": "Choque do tapete",
   "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "note": "E-mail amanhã 08h",
+  "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
   {
-   "title": "Choque do tapete",
+   "title": "Ar no dezesseis",
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
@@ -62,7 +62,7 @@
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "Meta batida: 3 hoje",
- "now": "Revisor pediu ajuste em 3 vídeos",
+ "now": "Revisor pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Lua de mudanca, Vidro que escorre",
