@@ -1,31 +1,19 @@
 {
- "at": "2026-12-18T11:01:52+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-18T11:12:04+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
+ "doneToday": 2,
  "current": {
-  "title": "Pipoca do avesso",
+  "title": "Ar no dezesseis",
   "stage": "revisao",
-  "note": "E-mail 09h",
-  "why": "Pronto · e-mail sai 09h"
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
-  {
-   "title": "Polvo sem reserva",
-   "stage": "revisao",
-   "note": "E-mail 09h",
-   "why": "Pronto · e-mail sai 09h"
-  },
-  {
-   "title": "Ar no dezesseis",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
-  },
   {
    "title": "Choque do tapete",
    "stage": "revisao",
@@ -55,13 +43,25 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Pipoca do avesso",
+   "stage": "enviado",
+   "note": "Enviado 08:02",
+   "why": "E-mail enviado hoje às 08:02"
+  },
+  {
+   "title": "Polvo sem reserva",
+   "stage": "enviado",
+   "note": "Enviado 08:02",
+   "why": "E-mail enviado hoje às 08:02"
   }
  ],
  "inQueue": 2,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
- "headline": "0 de 2 enviados hoje",
+ "headline": "Meta batida: 2 hoje",
  "now": "Revisor pediu ajuste em 3 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
