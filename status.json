@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T00:39:53+00:00",
+ "at": "2026-12-18T00:50:07+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -22,6 +22,12 @@
   },
   {
    "title": "Ar no dezesseis",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Dedo que estala",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
@@ -57,7 +63,7 @@
    "why": "E-mail enviado hoje às 08:01"
   }
  ],
- "inQueue": 4,
+ "inQueue": 5,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
@@ -65,7 +71,7 @@
  "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre",
+ "waiting": "Ar no dezesseis, Dedo que estala, Frango sem banho, Lua de mudanca, Vidro que escorre",
  "pendencias": [],
  "escolha": {
   "fase": null,
