@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T09:56:16+00:00",
+ "at": "2026-12-18T10:06:49+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -14,6 +14,12 @@
   "why": "Pronto · e-mail sai 08h"
  },
  "queue": [
+  {
+   "title": "Ar no dezesseis",
+   "stage": "revisao",
+   "note": "Em revisão",
+   "why": "Montado · revisor conferindo"
+  },
   {
    "title": "Choque do tapete",
    "stage": "revisao",
@@ -31,12 +37,6 @@
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
-  },
-  {
-   "title": "Ar no dezesseis",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Frango sem banho",
@@ -57,7 +57,7 @@
    "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
- "inQueue": 4,
+ "inQueue": 3,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
@@ -65,13 +65,13 @@
  "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre",
+ "waiting": "Frango sem banho, Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
    "id": "tra3kf",
-   "titulo": "Polvo sem reserva",
-   "texto": "O vídeo do polvo reprovou 3 vezes (sincronia e humor). Mando, refaço ou desc",
+   "titulo": "Vídeo do polvo",
+   "texto": "O polvo reprovou 3 vezes (sem erro de fato). Mando assim, refaço ou descarto",
    "opcoes": [
     "Mandar assim",
     "Refazer",
