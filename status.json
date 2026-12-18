@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T23:59:01+00:00",
+ "at": "2026-12-18T00:09:14+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -66,18 +66,7 @@
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre",
- "pendencias": [
-  {
-   "tipo": "pergunta",
-   "id": "d3ssid",
-   "titulo": "Roteiros CRF novos",
-   "texto": "Restam 2 vídeos não enviados. Peço 3 roteiros novos ao Codex agora ou espero",
-   "opcoes": [
-    "Pedir 3 agora",
-    "Esperar Task 6"
-   ]
-  }
- ],
+ "pendencias": [],
  "escolha": {
   "fase": null,
   "lote": null,
