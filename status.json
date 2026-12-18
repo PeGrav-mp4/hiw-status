@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T10:51:16+00:00",
+ "at": "2026-12-18T11:01:52+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -10,18 +10,24 @@
  "current": {
   "title": "Pipoca do avesso",
   "stage": "revisao",
-  "note": "E-mail 08h",
-  "why": "Pronto · e-mail sai 08h"
+  "note": "E-mail 09h",
+  "why": "Pronto · e-mail sai 09h"
  },
  "queue": [
   {
    "title": "Polvo sem reserva",
    "stage": "revisao",
-   "note": "E-mail 08h",
-   "why": "Pronto · e-mail sai 08h"
+   "note": "E-mail 09h",
+   "why": "Pronto · e-mail sai 09h"
   },
   {
    "title": "Ar no dezesseis",
+   "stage": "revisao",
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
+  },
+  {
+   "title": "Choque do tapete",
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
@@ -39,12 +45,6 @@
    "why": "Revisor pediu correção"
   },
   {
-   "title": "Choque do tapete",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
    "title": "Lua de mudanca",
    "stage": "fatos",
    "note": "Monta 04:30",
@@ -57,15 +57,15 @@
    "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
- "inQueue": 3,
+ "inQueue": 2,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Revisor pediu ajuste em 2 vídeos",
+ "now": "Revisor pediu ajuste em 3 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Choque do tapete, Lua de mudanca, Vidro que escorre",
+ "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
