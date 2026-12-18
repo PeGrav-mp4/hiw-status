@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:00:45+00:00",
+ "at": "2026-12-18T07:10:58+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -70,8 +70,8 @@
   {
    "tipo": "pergunta",
    "id": "tra3kf",
-   "titulo": "Polvo: 3 reprovações",
-   "texto": "O vídeo do polvo reprovou 3 vezes (sincronia e piadas). Mando assim, refaço ",
+   "titulo": "Vídeo do polvo",
+   "texto": "O vídeo do polvo foi reprovado 3 vezes por detalhes. Mando assim, refaço ou ",
    "opcoes": [
     "Mandar assim",
     "Refazer",
