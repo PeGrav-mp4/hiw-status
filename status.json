@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:17:51+00:00",
+ "at": "2026-12-18T05:28:38+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -16,6 +16,12 @@
  "queue": [
   {
    "title": "Pipoca do avesso",
+   "stage": "revisao",
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
+  },
+  {
+   "title": "Polvo sem reserva",
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
@@ -45,27 +51,21 @@
    "why": "Fatos ok · monta hoje 04:30"
   },
   {
-   "title": "Polvo sem reserva",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
-  },
-  {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta hoje 04:30"
   }
  ],
- "inQueue": 6,
+ "inQueue": 5,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Revisor pediu ajuste em 1 vídeo",
+ "now": "Revisor pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Ar no dezesseis, Choque do tapete, Frango sem banho, Lua de mudanca, Polvo sem reserva, Vidro que escorre",
+ "waiting": "Ar no dezesseis, Choque do tapete, Frango sem banho, Lua de mudanca, Vidro que escorre",
  "pendencias": [],
  "escolha": {
   "fase": null,
