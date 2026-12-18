@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:21:15+00:00",
+ "at": "2026-12-18T07:31:29+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -8,17 +8,17 @@
  "goal": 2,
  "doneToday": 0,
  "current": {
-  "title": "Dedo que estala",
+  "title": "Pipoca do avesso",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "E-mail 08h",
+  "why": "Pronto · e-mail sai 08h"
  },
  "queue": [
   {
-   "title": "Pipoca do avesso",
+   "title": "Dedo que estala",
    "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
+   "note": "Em revisão",
+   "why": "Montado · revisor conferindo"
   },
   {
    "title": "Polvo sem reserva",
@@ -30,31 +30,31 @@
    "title": "Ar no dezesseis",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Choque do tapete",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Frango sem banho",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Lua de mudanca",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
  "inQueue": 5,
@@ -62,7 +62,7 @@
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Revisor pediu ajuste em 2 vídeos",
+ "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Ar no dezesseis, Choque do tapete, Frango sem banho, Lua de mudanca, Vidro que escorre",
