@@ -1,25 +1,19 @@
 {
- "at": "2026-12-18T15:58:51+00:00",
+ "at": "2026-12-18T16:09:03+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 3,
+ "doneToday": 4,
  "current": {
-  "title": "Choque do tapete",
+  "title": "Ar no dezesseis",
   "stage": "revisao",
-  "note": "E-mail amanhã 08h",
-  "why": "Pronto · e-mail sai amanhã 08h"
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
-  {
-   "title": "Ar no dezesseis",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
-  },
   {
    "title": "Frango sem banho",
    "stage": "revisao",
@@ -37,6 +31,12 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Choque do tapete",
+   "stage": "enviado",
+   "note": "Enviado 13:01",
+   "why": "E-mail enviado hoje às 13:01"
   },
   {
    "title": "Dedo que estala",
@@ -61,7 +61,7 @@
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
- "headline": "Meta batida: 3 hoje",
+ "headline": "Meta batida: 4 hoje",
  "now": "Revisor pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
