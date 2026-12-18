@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T04:36:42+00:00",
+ "at": "2026-12-18T04:47:00+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -8,12 +8,18 @@
  "goal": 2,
  "doneToday": 0,
  "current": {
-  "title": "Pipoca do avesso",
+  "title": "Dedo que estala",
   "stage": "revisao",
   "note": "Em revisão",
   "why": "Montado · revisor conferindo"
  },
  "queue": [
+  {
+   "title": "Pipoca do avesso",
+   "stage": "revisao",
+   "note": "Em revisão",
+   "why": "Montado · revisor conferindo"
+  },
   {
    "title": "Polvo sem reserva",
    "stage": "revisao",
@@ -22,12 +28,6 @@
   },
   {
    "title": "Ar no dezesseis",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
-  },
-  {
-   "title": "Dedo que estala",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta hoje 04:30"
@@ -51,7 +51,7 @@
    "why": "Fatos ok · monta hoje 04:30"
   }
  ],
- "inQueue": 5,
+ "inQueue": 4,
  "n8n": true,
  "last": "Produção: Polvo pronto e com o Codex; pipoca travou com 59,3 s de voz e voltou ao Codex para alongar.",
  "lastAt": "2026-12-17T11:13:28-03:00",
@@ -59,7 +59,7 @@
  "now": "Revisor pediu ajuste em 1 vídeo",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Ar no dezesseis, Dedo que estala, Frango sem banho, Lua de mudanca, Vidro que escorre",
+ "waiting": "Ar no dezesseis, Frango sem banho, Lua de mudanca, Vidro que escorre",
  "pendencias": [],
  "escolha": {
   "fase": null,
