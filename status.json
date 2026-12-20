@@ -1,9 +1,9 @@
 {
- "at": "2026-12-20T18:19:47+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-20T18:22:57+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -31,23 +31,30 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Celular na tomada",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Panela na geladeira",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
   }
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "Propostas: Coloquei na branch propostas/20261220-1407 4 roteiros (3 polêmica, 1 mito), com o validador sem err",
- "lastAt": "2026-12-20T14:18:25-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Coloquei na branch",
- "next": "Escolha no widget grande",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre",
+ "waiting": "Lua de mudanca, Vidro que escorre, Celular na tomada, Panela na geladeira",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "5 roteiros esperando você"
-  },
   {
    "tipo": "pergunta",
    "id": "cykaen",
@@ -82,41 +89,10 @@
   }
  ],
  "escolha": {
-  "fase": "escolher",
+  "fase": "produzindo",
   "lote": "20261220-1407",
   "need": 2,
   "aviso": "",
-  "itens": [
-   {
-    "id": "gelo-na-borda",
-    "titulo": "Esse gelo vai inundar sua cozinha.",
-    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
-    "formato": "susto"
-   },
-   {
-    "id": "celular-na-tomada",
-    "titulo": "Carregar o celular a noite toda destrói a sua bateria.",
-    "resumo": "Carregar o celular a noite toda não vicia nem destrói a bateria; o vilão é o calor.",
-    "formato": "polemica"
-   },
-   {
-    "id": "dedo-de-banheira",
-    "titulo": "Dedo enrugado no banho não serve pra nada.",
-    "resumo": "Dedo enrugado na água não é pele encharcada: é o nervo apertando os vasos. Serve pra quê?",
-    "formato": "polemica"
-   },
-   {
-    "id": "gato-contra-pepino",
-    "titulo": "Todo gato tem pavor de pepino.",
-    "resumo": "Gato não tem medo de pepino: tem medo de surpresa atrás dele na hora de comer.",
-    "formato": "mito"
-   },
-   {
-    "id": "panela-na-geladeira",
-    "titulo": "Comida quente na geladeira estraga a geladeira.",
-    "resumo": "Comida quente não estraga a geladeira; o perigo é a panela esperando esfriar na pia.",
-    "formato": "polemica"
-   }
-  ]
+  "itens": []
  }
 }
