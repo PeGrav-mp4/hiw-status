@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T18:53:39+00:00",
+ "at": "2026-12-20T18:56:48+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -27,16 +27,16 @@
    "why": "Revisor pediu correção"
   },
   {
+   "title": "Panela na geladeira",
+   "stage": "revisao",
+   "note": "Em revisão",
+   "why": "Montado · revisor conferindo"
+  },
+  {
    "title": "Lua de mudanca",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Panela na geladeira",
-   "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Vidro que escorre",
@@ -45,7 +45,7 @@
    "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
- "inQueue": 3,
+ "inQueue": 2,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Panela na geladeira, Vidro que escorre",
+ "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
@@ -89,8 +89,8 @@
   }
  ],
  "escolha": {
-  "fase": "produzindo",
-  "lote": "20261220-1407",
+  "fase": null,
+  "lote": null,
   "need": 2,
   "aviso": "",
   "itens": []
