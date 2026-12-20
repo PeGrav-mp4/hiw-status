@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T18:43:22+00:00",
+ "at": "2026-12-20T18:53:39+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -15,16 +15,16 @@
  },
  "queue": [
   {
+   "title": "Celular na tomada",
+   "stage": "revisao",
+   "note": "Em revisão",
+   "why": "Montado · revisor conferindo"
+  },
+  {
    "title": "Frango sem banho",
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
-  },
-  {
-   "title": "Celular na tomada",
-   "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Lua de mudanca",
@@ -45,7 +45,7 @@
    "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
- "inQueue": 4,
+ "inQueue": 3,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Celular na tomada, Lua de mudanca, Panela na geladeira, Vidro que escorre",
+ "waiting": "Lua de mudanca, Panela na geladeira, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
