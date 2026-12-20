@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T23:23:19+00:00",
+ "at": "2026-12-20T23:33:40+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,18 +8,12 @@
  "goal": 2,
  "doneToday": 0,
  "current": {
-  "title": "Ar no dezesseis",
+  "title": "Celular na tomada",
   "stage": "revisao",
   "note": "Ajustar",
   "why": "Revisor pediu correção"
  },
  "queue": [
-  {
-   "title": "Celular na tomada",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
-  },
   {
    "title": "Frango sem banho",
    "stage": "revisao",
@@ -31,6 +25,12 @@
    "stage": "revisao",
    "note": "Ajustar",
    "why": "Revisor pediu correção"
+  },
+  {
+   "title": "Ar no dezesseis",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Lua de mudanca",
@@ -45,7 +45,7 @@
    "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
- "inQueue": 2,
+ "inQueue": 3,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre",
+ "waiting": "Ar no dezesseis, Lua de mudanca, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
