@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T18:56:48+00:00",
+ "at": "2026-12-20T19:07:05+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -17,8 +17,8 @@
   {
    "title": "Celular na tomada",
    "stage": "revisao",
-   "note": "Em revisão",
-   "why": "Montado · revisor conferindo"
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
   },
   {
    "title": "Frango sem banho",
@@ -29,8 +29,8 @@
   {
    "title": "Panela na geladeira",
    "stage": "revisao",
-   "note": "Em revisão",
-   "why": "Montado · revisor conferindo"
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
   },
   {
    "title": "Lua de mudanca",
