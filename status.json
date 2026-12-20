@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T13:26:08+00:00",
+ "at": "2026-12-20T13:36:36+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -47,7 +47,7 @@
    "tipo": "pergunta",
    "id": "cykaen",
    "titulo": "Temas de 19/12",
-   "texto": "Quais 2 temas? 1 gato e pepino, 2 Terra parada, 3 acordar sonâmbulo",
+   "texto": "Quais 2 temas virar vídeo? 1 gato e pepino, 2 Terra parada, 3 sonâmbulo.",
    "opcoes": [
     "Temas 1 e 2",
     "Temas 1 e 3",
@@ -58,7 +58,7 @@
    "tipo": "pergunta",
    "id": "tra3kf",
    "titulo": "Polvo: 3 reprovações",
-   "texto": "O vídeo do polvo foi reprovado 3 vezes (detalhes de sincronia). O que faço?",
+   "texto": "O vídeo do polvo foi reprovado 3 vezes (sem erro de fato). O que faço?",
    "opcoes": [
     "Mandar assim",
     "Refazer",
@@ -69,7 +69,7 @@
    "tipo": "pergunta",
    "id": "tmv8ve",
    "titulo": "Ar e frango parados",
-   "texto": "Ar-no-dezesseis e frango-sem-banho estão sem commit desde 18/12. Eu assumo?",
+   "texto": "Ar-no-16 e frango estão sem commit há dias. A rotina pode assumir os dois?",
    "opcoes": [
     "Pode assumir",
     "Deixa parado"
