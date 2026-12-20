@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T13:05:17+00:00",
+ "at": "2026-12-20T13:15:51+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -47,7 +47,7 @@
    "tipo": "pergunta",
    "id": "cykaen",
    "titulo": "Temas de 19/12",
-   "texto": "Quais 2 temas amanhã? 1 gato e pepino, 2 Terra parada, 3 acordar sonâmbulo",
+   "texto": "Quais 2 temas? 1 gato e pepino, 2 Terra parada, 3 acordar sonâmbulo",
    "opcoes": [
     "Temas 1 e 2",
     "Temas 1 e 3",
@@ -63,6 +63,16 @@
     "Mandar assim",
     "Refazer",
     "Descartar"
+   ]
+  },
+  {
+   "tipo": "pergunta",
+   "id": "tmv8ve",
+   "titulo": "Ar e frango parados",
+   "texto": "Ar-no-dezesseis e frango-sem-banho estão sem commit desde 18/12. Eu assumo?",
+   "opcoes": [
+    "Pode assumir",
+    "Deixa parado"
    ]
   }
  ],
