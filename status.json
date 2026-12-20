@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T16:01:31+00:00",
+ "at": "2026-12-20T16:11:48+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -56,9 +56,20 @@
   },
   {
    "tipo": "pergunta",
+   "id": "tra3kf",
+   "titulo": "Polvo: 3 reprovações",
+   "texto": "O vídeo do polvo bateu 3 revisões reprovadas. Mando, refaço ou descarto?",
+   "opcoes": [
+    "Mandar assim",
+    "Refazer",
+    "Descartar"
+   ]
+  },
+  {
+   "tipo": "pergunta",
    "id": "tmv8ve",
    "titulo": "Ar e frango parados",
-   "texto": "Ar e frango estão parados sem commit há 2 dias. A rotina pode assumir?",
+   "texto": "Ar-no-dezesseis e frango estão sem commit há dias. Posso assumir os dois?",
    "opcoes": [
     "Pode assumir",
     "Deixa parado"
