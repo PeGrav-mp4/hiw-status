@@ -1,9 +1,9 @@
 {
- "at": "2026-12-20T17:14:25+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-20T17:18:27+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -35,14 +35,19 @@
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Pedindo 5 roteiros",
- "now": "Claude escrevendo 5 roteiros",
- "next": "Escolha 2 no widget grande",
+ "last": "Propostas: Coloquei na branch propostas/20261220-1407 4 roteiros (3 polêmica, 1 mito), com o validador sem err",
+ "lastAt": "2026-12-20T14:18:25-03:00",
+ "headline": "Escolha 2 roteiros",
+ "now": "Pedido feito: Coloquei na branch",
+ "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Lua de mudanca, Vidro que escorre",
  "pendencias": [
+  {
+   "tipo": "escolha",
+   "titulo": "Escolha 2 roteiros",
+   "texto": "5 roteiros esperando você"
+  },
   {
    "tipo": "pergunta",
    "id": "cykaen",
@@ -77,10 +82,41 @@
   }
  ],
  "escolha": {
-  "fase": "pedindo",
+  "fase": "escolher",
   "lote": "20261220-1407",
   "need": 2,
   "aviso": "",
-  "itens": []
+  "itens": [
+   {
+    "id": "gelo-na-borda",
+    "titulo": "Esse gelo vai inundar sua cozinha.",
+    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
+    "formato": "susto"
+   },
+   {
+    "id": "celular-na-tomada",
+    "titulo": "Carregar o celular a noite toda destrói a sua bateria.",
+    "resumo": "Carregar o celular a noite toda não vicia nem destrói a bateria; o vilão é o calor.",
+    "formato": "polemica"
+   },
+   {
+    "id": "dedo-de-banheira",
+    "titulo": "Dedo enrugado no banho não serve pra nada.",
+    "resumo": "Dedo enrugado na água não é pele encharcada: é o nervo apertando os vasos. Serve pra quê?",
+    "formato": "polemica"
+   },
+   {
+    "id": "gato-contra-pepino",
+    "titulo": "Todo gato tem pavor de pepino.",
+    "resumo": "Gato não tem medo de pepino: tem medo de surpresa atrás dele na hora de comer.",
+    "formato": "mito"
+   },
+   {
+    "id": "panela-na-geladeira",
+    "titulo": "Comida quente na geladeira estraga a geladeira.",
+    "resumo": "Comida quente não estraga a geladeira; o perigo é a panela esperando esfriar na pia.",
+    "formato": "polemica"
+   }
+  ]
  }
 }
