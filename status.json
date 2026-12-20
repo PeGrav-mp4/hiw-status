@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T18:23:02+00:00",
+ "at": "2026-12-20T18:33:10+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -21,31 +21,31 @@
    "why": "Revisor pediu correção"
   },
   {
+   "title": "Celular na tomada",
+   "stage": "fatos",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
    "title": "Lua de mudanca",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
+   "title": "Panela na geladeira",
+   "stage": "fatos",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
    "title": "Vidro que escorre",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Celular na tomada",
-   "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
-  },
-  {
-   "title": "Panela na geladeira",
-   "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
   }
  ],
- "inQueue": 2,
+ "inQueue": 4,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Lua de mudanca, Vidro que escorre, Celular na tomada, Panela na geladeira",
+ "waiting": "Celular na tomada, Lua de mudanca, Panela na geladeira, Vidro que escorre",
  "pendencias": [
   {
    "tipo": "pergunta",
