@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T15:27:34+00:00",
+ "at": "2026-12-21T15:37:56+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 2,
  "current": {
   "title": "Modo avião",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "stage": "revisao",
+  "note": "E-mail amanhã 08h",
+  "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
   {
@@ -27,15 +27,15 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "Revisão: O frango-sem-banho já tem 3 reprovações e espera sua decisão (r67cfu); só atualizei as perguntas do w",
  "lastAt": "2026-12-21T09:51:26-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "Nada rodando agora",
- "next": "Monta 1 vídeo amanhã 04:30",
+ "now": "1 vídeo pronto p/ e-mail",
+ "next": "E-mail sai amanhã 08h",
  "tone": "ok",
- "waiting": "Modo avião",
+ "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "erro",
@@ -48,7 +48,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 90%, 53 GB livres; limpe caches uv/npm"
+   "texto": "C: em 89%, 54 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
