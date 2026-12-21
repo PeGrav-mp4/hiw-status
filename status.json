@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T21:31:01+00:00",
+ "at": "2026-12-21T21:31:09+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -7,8 +7,19 @@
  "error": "",
  "goal": 2,
  "doneToday": 3,
- "current": null,
+ "current": {
+  "title": "Frango lavado",
+  "stage": "roteiro",
+  "note": "Produzindo já",
+  "why": "Escolhido por você · produzindo agora"
+ },
  "queue": [
+  {
+   "title": "Microondas por dentro",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
   {
    "title": "Celular na tomada",
    "stage": "enviado",
@@ -32,11 +43,11 @@
  "n8n": true,
  "last": "Propostas: Criei a branch `propostas/20261221-1830` com 1 commit e 5 ideias: pescoço, vento, frango, micro-ond",
  "lastAt": "2026-12-21T18:31:01-03:00",
- "headline": "Pedindo 5 ideias",
+ "headline": "Meta batida: 3 hoje",
  "now": "Pedido feito: Criei a branch `propostas/20261221-1830`",
- "next": "Escolha 2 ou escreva o seu",
- "tone": "work",
- "waiting": "vazia",
+ "next": "Monta amanhã 04:30",
+ "tone": "idle",
+ "waiting": "Frango lavado, Microondas por dentro",
  "pendencias": [
   {
    "tipo": "erro",
@@ -50,7 +61,7 @@
   "fila": 2
  },
  "escolha": {
-  "fase": "pedindo",
+  "fase": "produzindo",
   "lote": "20261221-1830",
   "need": 2,
   "aviso": "",
