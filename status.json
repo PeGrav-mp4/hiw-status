@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:20:31+00:00",
+ "at": "2026-12-21T14:23:56+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -38,6 +38,12 @@
    "titulo": "Fila de vídeos baixa",
    "texto": "Há menos de dois vídeos revisados disponíveis.",
    "botao": "Consertar"
+  },
+  {
+   "tipo": "erro",
+   "code": "disco_85",
+   "titulo": "Disco quase cheio",
+   "texto": "C: em 94%, 33 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
