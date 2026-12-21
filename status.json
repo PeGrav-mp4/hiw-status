@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T11:38:32+00:00",
+ "at": "2026-12-21T11:48:44+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -53,7 +53,7 @@
    "tipo": "pergunta",
    "id": "cykaen",
    "titulo": "Temas de 19/12",
-   "texto": "Quais 2 temas fazer? 1 gato e pepino, 2 Terra parada, 3 sonâmbulo.",
+   "texto": "Quais 2 temas de 19/12 fazer? 1 gato e pepino, 2 Terra parada, 3 sonâmbulo",
    "opcoes": [
     "Temas 1 e 2",
     "Temas 1 e 3",
@@ -75,7 +75,7 @@
    "tipo": "pergunta",
    "id": "tmv8ve",
    "titulo": "Ar e frango parados",
-   "texto": "Ar-no-16 e frango estão sem commit. A rotina pode assumir os dois?",
+   "texto": "Ar e frango ficaram sem commit. A rotina pode assumir os dois vídeos?",
    "opcoes": [
     "Pode assumir",
     "Deixa parado"
@@ -85,7 +85,7 @@
    "tipo": "pergunta",
    "id": "r67cfu",
    "titulo": "Frango reprovado 3x",
-   "texto": "O vídeo do frango sem banho foi reprovado 3 vezes. Mando, refaço ou descarto",
+   "texto": "O vídeo do frango foi reprovado 3 vezes. Mando assim, refaço ou descarto?",
    "opcoes": [
     "Mandar assim",
     "Refazer",
