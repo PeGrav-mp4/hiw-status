@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T00:22:13+00:00",
+ "at": "2026-12-21T00:32:45+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Celular na tomada",
   "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "note": "E-mail amanhã 08h",
+  "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
   {
