@@ -1,25 +1,19 @@
 {
- "at": "2026-12-20T23:58:38+00:00",
+ "at": "2026-12-21T00:04:51+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
+ "doneToday": 1,
  "current": {
-  "title": "Ar no dezesseis",
+  "title": "Celular na tomada",
   "stage": "revisao",
-  "note": "E-mail 21h",
-  "why": "Pronto · e-mail sai 21h"
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
-  {
-   "title": "Celular na tomada",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
-  },
   {
    "title": "Frango sem banho",
    "stage": "revisao",
@@ -43,13 +37,19 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
+   "title": "Ar no dezesseis",
+   "stage": "enviado",
+   "note": "Enviado 21:00",
+   "why": "E-mail enviado hoje às 21:00"
   }
  ],
  "inQueue": 2,
  "n8n": true,
  "last": "Produção: Montei os 2 vídeos, mas o revisor reprovou os dois; a rotina crf-revisor faz a 3ª e última rodada.",
  "lastAt": "2026-12-20T20:58:38-03:00",
- "headline": "0 de 2 enviados hoje",
+ "headline": "1 de 2 enviados hoje",
  "now": "Pedido feito: Montei os 2 vídeos, mas o revisor",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
