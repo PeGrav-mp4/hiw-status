@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T13:20:12+00:00",
+ "at": "2026-12-21T13:26:09+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -7,25 +7,8 @@
  "error": "",
  "goal": 2,
  "doneToday": 2,
- "current": {
-  "title": "Frango sem banho",
-  "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
- },
+ "current": null,
  "queue": [
-  {
-   "title": "Vidro que escorre",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Lua de mudanca",
-   "stage": "roteiro",
-   "note": "Reescrever",
-   "why": "Roteiro voltou para reescrita"
-  },
   {
    "title": "Celular na tomada",
    "stage": "enviado",
@@ -39,64 +22,16 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "Revisão: O frango-sem-banho já tem 3 reprovações e espera sua decisão (r67cfu); só atualizei as perguntas do w",
  "lastAt": "2026-12-21T09:51:26-03:00",
- "headline": "Escolha 2 roteiros",
+ "headline": "Meta batida: 2 hoje",
  "now": "Pedido feito: O frango-sem-banho já tem 3 reprovações e",
- "next": "Escolha no widget grande",
- "tone": "work",
- "waiting": "Vidro que escorre, Lua de mudanca",
+ "next": "Temas novos às 22h",
+ "tone": "ok",
+ "waiting": "vazia",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "5 roteiros esperando você"
-  },
-  {
-   "tipo": "pergunta",
-   "id": "cykaen",
-   "titulo": "Temas de 19/12",
-   "texto": "Quais 2 temas de 19/12 viram vídeo? 1 gato/pepino, 2 Terra parada, 3 sonâmbu",
-   "opcoes": [
-    "Temas 1 e 2",
-    "Temas 1 e 3",
-    "Temas 2 e 3"
-   ]
-  },
-  {
-   "tipo": "pergunta",
-   "id": "tra3kf",
-   "titulo": "Polvo reprovado 3x",
-   "texto": "O vídeo do polvo reprovou 3 vezes (sincronia e piada). O que faço com ele?",
-   "opcoes": [
-    "Mandar assim",
-    "Refazer",
-    "Descartar"
-   ]
-  },
-  {
-   "tipo": "pergunta",
-   "id": "tmv8ve",
-   "titulo": "Ar e frango parados",
-   "texto": "Ar e frango ficaram sem commit. A rotina pode assumir os dois vídeos?",
-   "opcoes": [
-    "Pode assumir",
-    "Deixa parado"
-   ]
-  },
-  {
-   "tipo": "pergunta",
-   "id": "r67cfu",
-   "titulo": "Frango reprovado 3x",
-   "texto": "O frango reprovou 3 vezes (cozinha muda no fim, piada fraca). O que faço?",
-   "opcoes": [
-    "Mandar assim",
-    "Refazer",
-    "Descartar"
-   ]
-  },
   {
    "tipo": "erro",
    "titulo": "Fila de vídeos baixa",
@@ -112,45 +47,13 @@
  ],
  "temas": {
   "aberto": false,
-  "ate": null,
   "fila": 2
  },
  "escolha": {
-  "fase": "escolher",
-  "lote": "20261221-0905",
+  "fase": null,
+  "lote": null,
   "need": 2,
   "aviso": "",
-  "itens": [
-   {
-    "id": "gelo-na-borda",
-    "titulo": "Esse gelo vai inundar sua cozinha.",
-    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
-    "formato": "susto"
-   },
-   {
-    "id": "dedo-de-banheira",
-    "titulo": "Dedo enrugado no banho não serve pra nada.",
-    "resumo": "Dedo enrugado na água não é pele encharcada: é o nervo apertando os vasos. Serve pra quê?",
-    "formato": "polemica"
-   },
-   {
-    "id": "gato-contra-pepino",
-    "titulo": "Todo gato tem pavor de pepino.",
-    "resumo": "Gato não tem medo de pepino: tem medo de surpresa atrás dele na hora de comer.",
-    "formato": "mito"
-   },
-   {
-    "id": "pescoco-que-estala",
-    "titulo": "Quem estala o pescoço está gastando a coluna.",
-    "resumo": "Estalar o pescoço gasta a coluna? O que faz o crec, se dá artrite e o raro perigo real.",
-    "formato": "polemica"
-   },
-   {
-    "id": "vento-sem-giro",
-    "titulo": "O vento existe porque a Terra gira.",
-    "resumo": "De onde vem o vento? Não é a Terra girando: é o Sol esquentando tudo torto (e a brisa).",
-    "formato": "polemica"
-   }
-  ]
+  "itens": []
  }
 }
