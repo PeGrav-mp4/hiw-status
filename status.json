@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T23:11:30+00:00",
+ "at": "2026-12-21T23:21:41+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -16,7 +16,7 @@
  "queue": [
   {
    "title": "Microondas por dentro",
-   "stage": "roteiro",
+   "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
   },
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
