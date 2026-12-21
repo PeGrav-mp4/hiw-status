@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:44:22+00:00",
+ "at": "2026-12-21T14:54:47+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Modo avião",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
   {
@@ -32,8 +32,8 @@
  "last": "Revisão: O frango-sem-banho já tem 3 reprovações e espera sua decisão (r67cfu); só atualizei as perguntas do w",
  "lastAt": "2026-12-21T09:51:26-03:00",
  "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: O frango-sem-banho já tem 3 reprovações e",
- "next": "Aprovado, sai por e-mail",
+ "now": "Revisor pediu ajuste em 1 vídeo",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "vazia",
  "pendencias": [
@@ -48,7 +48,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 94%, 32 GB livres; limpe caches uv/npm"
+   "texto": "C: em 93%, 33 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
