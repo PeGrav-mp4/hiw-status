@@ -1,9 +1,9 @@
 {
- "at": "2026-12-21T21:24:09+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-21T21:30:31+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 3,
@@ -30,21 +30,14 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Revisão: O frango-sem-banho já tem 3 reprovações e espera sua decisão (r67cfu); só atualizei as perguntas do w",
- "lastAt": "2026-12-21T09:51:26-03:00",
- "headline": "Meta batida: 3 hoje",
- "now": "Nada rodando agora",
- "next": "5 ideias às 22h",
- "tone": "ok",
+ "last": "",
+ "lastAt": null,
+ "headline": "Pedindo 5 ideias",
+ "now": "Claude escrevendo 5 ideias",
+ "next": "Escolha 2 ou escreva o seu",
+ "tone": "work",
  "waiting": "vazia",
  "pendencias": [
-  {
-   "tipo": "erro",
-   "code": "crf_buffer_low",
-   "titulo": "Fila de vídeos baixa",
-   "texto": "Há menos de dois vídeos revisados disponíveis.",
-   "botao": "Consertar"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -57,8 +50,8 @@
   "fila": 2
  },
  "escolha": {
-  "fase": null,
-  "lote": null,
+  "fase": "pedindo",
+  "lote": "20261221-1830",
   "need": 2,
   "aviso": "",
   "itens": []
