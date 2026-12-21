@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T21:42:08+00:00",
+ "at": "2026-12-21T21:52:23+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,7 +9,7 @@
  "doneToday": 3,
  "current": {
   "title": "Frango lavado",
-  "stage": "roteiro",
+  "stage": "fatos",
   "note": "Produzindo já",
   "why": "Escolhido por você · produzindo agora"
  },
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -59,7 +59,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 89%, 58 GB livres; limpe caches uv/npm"
+   "texto": "C: em 89%, 56 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
