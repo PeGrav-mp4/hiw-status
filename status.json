@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T10:16:48+00:00",
+ "at": "2026-12-21T10:27:02+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -53,7 +53,7 @@
    "tipo": "pergunta",
    "id": "cykaen",
    "titulo": "Temas de 19/12",
-   "texto": "Quais 2 temas fazer: 1 gato e pepino, 2 Terra parada, 3 sonâmbulo?",
+   "texto": "Quais 2 temas de 19/12? 1 gato e pepino, 2 Terra parada, 3 sonâmbulo.",
    "opcoes": [
     "Temas 1 e 2",
     "Temas 1 e 3",
@@ -75,7 +75,7 @@
    "tipo": "pergunta",
    "id": "tmv8ve",
    "titulo": "Ar e frango parados",
-   "texto": "Ar e frango ficaram sem commit desde 18/12. Posso assumir os dois?",
+   "texto": "Ar-no-dezesseis e frango estão sem commit há dias. Posso assumir os dois?",
    "opcoes": [
     "Pode assumir",
     "Deixa parado"
@@ -85,7 +85,7 @@
    "tipo": "pergunta",
    "id": "r67cfu",
    "titulo": "Frango reprovado 3x",
-   "texto": "O frango falhou 3 revisões (cozinha muda de lugar no fim). O que faço?",
+   "texto": "O frango-sem-banho falhou 3 revisões (cozinha muda no fim). O que faço?",
    "opcoes": [
     "Mandar assim",
     "Refazer",
