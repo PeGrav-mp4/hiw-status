@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T01:54:39+00:00",
+ "at": "2026-12-21T02:04:53+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -50,7 +50,7 @@
  "last": "Produção: Montei os 2 vídeos, mas o revisor reprovou os dois; a rotina crf-revisor faz a 3ª e última rodada.",
  "lastAt": "2026-12-20T20:58:38-03:00",
  "headline": "1 de 2 enviados hoje",
- "now": "Pedido feito: Montei os 2 vídeos, mas o revisor",
+ "now": "Revisor pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Lua de mudanca, Vidro que escorre",
