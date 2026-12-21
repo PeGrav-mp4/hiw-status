@@ -1,9 +1,9 @@
 {
- "at": "2026-12-21T12:05:08+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-21T12:10:22+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
@@ -41,11 +41,11 @@
  ],
  "inQueue": 1,
  "n8n": true,
- "last": "Produção: Montei os 2 vídeos, mas o revisor reprovou os dois; a rotina crf-revisor faz a 3ª e última rodada.",
- "lastAt": "2026-12-20T20:58:38-03:00",
- "headline": "Tem tema seu?",
- "now": "Seu tema: escreva 'tema: ...' (5 min)",
- "next": "2 na fila · depois 5 roteiros",
+ "last": "",
+ "lastAt": null,
+ "headline": "Pedindo 5 roteiros",
+ "now": "Claude escrevendo 5 roteiros",
+ "next": "Escolha 2 no widget grande",
  "tone": "work",
  "waiting": "Vidro que escorre, Lua de mudanca",
  "pendencias": [
@@ -53,7 +53,7 @@
    "tipo": "pergunta",
    "id": "cykaen",
    "titulo": "Temas de 19/12",
-   "texto": "Quais 2 temas de 19/12 fazer? 1 gato e pepino, 2 Terra parada, 3 sonâmbulo",
+   "texto": "Quais 2 temas de 19/12 viram vídeo? 1 gato/pepino, 2 Terra parada, 3 sonâmbu",
    "opcoes": [
     "Temas 1 e 2",
     "Temas 1 e 3",
@@ -64,7 +64,7 @@
    "tipo": "pergunta",
    "id": "tra3kf",
    "titulo": "Polvo reprovado 3x",
-   "texto": "O vídeo do polvo foi reprovado 3 vezes. Mando assim, refaço ou descarto?",
+   "texto": "O vídeo do polvo reprovou 3 vezes (sincronia e piada). O que faço com ele?",
    "opcoes": [
     "Mandar assim",
     "Refazer",
@@ -85,7 +85,7 @@
    "tipo": "pergunta",
    "id": "r67cfu",
    "titulo": "Frango reprovado 3x",
-   "texto": "O vídeo do frango foi reprovado 3 vezes. Mando assim, refaço ou descarto?",
+   "texto": "O frango reprovou 3 vezes (cozinha muda no fim, piada fraca). O que faço?",
    "opcoes": [
     "Mandar assim",
     "Refazer",
@@ -94,8 +94,8 @@
   }
  ],
  "temas": {
-  "aberto": true,
-  "ate": "2026-12-21T09:10:07-03:00",
+  "aberto": false,
+  "ate": null,
   "fila": 2
  },
  "escolha": {
