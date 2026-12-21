@@ -1,24 +1,25 @@
 {
- "at": "2026-12-21T15:52:58+00:00",
+ "at": "2026-12-21T16:02:05+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 2,
- "current": {
-  "title": "Modo avião",
-  "stage": "revisao",
-  "note": "E-mail amanhã 08h",
-  "why": "Pronto · e-mail sai amanhã 08h"
- },
+ "doneToday": 3,
+ "current": null,
  "queue": [
   {
    "title": "Celular na tomada",
    "stage": "enviado",
    "note": "Enviado 08:02",
    "why": "E-mail enviado hoje às 08:02"
+  },
+  {
+   "title": "Modo avião",
+   "stage": "enviado",
+   "note": "Enviado 13:01",
+   "why": "E-mail enviado hoje às 13:01"
   },
   {
    "title": "Panela na geladeira",
@@ -31,9 +32,9 @@
  "n8n": true,
  "last": "Revisão: O frango-sem-banho já tem 3 reprovações e espera sua decisão (r67cfu); só atualizei as perguntas do w",
  "lastAt": "2026-12-21T09:51:26-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "1 vídeo pronto p/ e-mail",
- "next": "E-mail sai amanhã 08h",
+ "headline": "Meta batida: 3 hoje",
+ "now": "Nada rodando agora",
+ "next": "5 ideias às 22h",
  "tone": "ok",
  "waiting": "vazia",
  "pendencias": [
@@ -48,7 +49,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 89%, 54 GB livres; limpe caches uv/npm"
+   "texto": "C: em 90%, 54 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
