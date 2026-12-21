@@ -1,9 +1,9 @@
 {
- "at": "2026-12-21T22:54:08+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-21T23:00:48+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 3,
@@ -47,19 +47,30 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
+ "last": "Produção: Sugestão de regra nova do revisor: objeto de piada fica todo em y ≥ 260.",
+ "lastAt": "2026-12-21T20:00:48-03:00",
+ "headline": "Meta batida: 3 hoje",
+ "now": "Pedido feito: Sugestão de regra nova do revisor: objeto",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Microondas por dentro, Pescoco que estala",
  "pendencias": [
   {
+   "tipo": "pergunta",
+   "id": "cbwav1",
+   "titulo": "Frango: 2ª revisão",
+   "texto": "Revisor pediu 5 ajustes (continuidade 3). Mando assim, refaço ou descarto?",
+   "opcoes": [
+    "Mandar assim",
+    "Refazer",
+    "Descartar"
+   ]
+  },
+  {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 89%, 55 GB livres; limpe caches uv/npm"
+   "texto": "C: em 89%, 56 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
