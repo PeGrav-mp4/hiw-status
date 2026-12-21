@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T22:33:17+00:00",
+ "at": "2026-12-21T22:43:52+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Frango lavado",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
   {
