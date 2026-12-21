@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T12:20:10+00:00",
+ "at": "2026-12-21T12:20:26+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -43,12 +43,17 @@
  "n8n": true,
  "last": "Propostas: Fiz 2 roteiros polêmicos, pescoco-que-estala (i1) e vento-sem-giro (i2), num commit na branch propo",
  "lastAt": "2026-12-21T09:20:09-03:00",
- "headline": "Pedindo 5 roteiros",
+ "headline": "Escolha 2 roteiros",
  "now": "Pedido feito: Fiz 2 roteiros polêmicos,",
- "next": "Escolha 2 no widget grande",
+ "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Vidro que escorre, Lua de mudanca",
  "pendencias": [
+  {
+   "tipo": "escolha",
+   "titulo": "Escolha 2 roteiros",
+   "texto": "5 roteiros esperando você"
+  },
   {
    "tipo": "pergunta",
    "id": "cykaen",
@@ -99,10 +104,41 @@
   "fila": 2
  },
  "escolha": {
-  "fase": "pedindo",
+  "fase": "escolher",
   "lote": "20261221-0905",
   "need": 2,
   "aviso": "",
-  "itens": []
+  "itens": [
+   {
+    "id": "gelo-na-borda",
+    "titulo": "Esse gelo vai inundar sua cozinha.",
+    "resumo": "Por que derreter gelo no copo não mostra tudo o que acontece no mar?",
+    "formato": "susto"
+   },
+   {
+    "id": "dedo-de-banheira",
+    "titulo": "Dedo enrugado no banho não serve pra nada.",
+    "resumo": "Dedo enrugado na água não é pele encharcada: é o nervo apertando os vasos. Serve pra quê?",
+    "formato": "polemica"
+   },
+   {
+    "id": "gato-contra-pepino",
+    "titulo": "Todo gato tem pavor de pepino.",
+    "resumo": "Gato não tem medo de pepino: tem medo de surpresa atrás dele na hora de comer.",
+    "formato": "mito"
+   },
+   {
+    "id": "pescoco-que-estala",
+    "titulo": "Quem estala o pescoço está gastando a coluna.",
+    "resumo": "Estalar o pescoço gasta a coluna? O que faz o crec, se dá artrite e o raro perigo real.",
+    "formato": "polemica"
+   },
+   {
+    "id": "vento-sem-giro",
+    "titulo": "O vento existe porque a Terra gira.",
+    "resumo": "De onde vem o vento? Não é a Terra girando: é o Sol esquentando tudo torto (e a brisa).",
+    "formato": "polemica"
+   }
+  ]
  }
 }
