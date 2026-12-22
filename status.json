@@ -1,12 +1,12 @@
 {
- "at": "2026-12-22T02:55:00+00:00",
+ "at": "2026-12-22T03:05:12+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
  "fixing": true,
  "error": "",
  "goal": 2,
- "doneToday": 3,
+ "doneToday": 0,
  "current": {
   "title": "Frango lavado",
   "stage": "revisao",
@@ -16,36 +16,18 @@
  "queue": [
   {
    "title": "Microondas por dentro",
-   "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "stage": "revisao",
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
   },
   {
    "title": "Pescoco que estala",
    "stage": "roteiro",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
-  },
-  {
-   "title": "Celular na tomada",
-   "stage": "enviado",
-   "note": "Enviado 08:02",
-   "why": "E-mail enviado hoje às 08:02"
-  },
-  {
-   "title": "Modo avião",
-   "stage": "enviado",
-   "note": "Enviado 13:01",
-   "why": "E-mail enviado hoje às 13:01"
-  },
-  {
-   "title": "Panela na geladeira",
-   "stage": "enviado",
-   "note": "Enviado 08:02",
-   "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +35,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Microondas por dentro, Pescoco que estala",
+ "waiting": "Pescoco que estala",
  "pendencias": [
   {
    "tipo": "pergunta",
