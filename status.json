@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:57:18+00:00",
+ "at": "2026-12-22T09:07:29+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -70,13 +70,6 @@
     "Refazer",
     "Descartar"
    ]
-  },
-  {
-   "tipo": "erro",
-   "code": "crf_buffer_low",
-   "titulo": "Fila de vídeos baixa",
-   "texto": "Há menos de dois vídeos revisados disponíveis.",
-   "botao": "Consertar"
   },
   {
    "tipo": "erro",
