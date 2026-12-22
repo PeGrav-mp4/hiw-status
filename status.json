@@ -1,17 +1,17 @@
 {
- "at": "2026-12-22T14:39:34+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-22T14:43:06+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
  "current": {
   "title": "Microondas por dentro",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "stage": "revisao",
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
   {
@@ -23,8 +23,14 @@
   {
    "title": "Tema 202612221136 1",
    "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Tema 202612221136 2",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
   },
   {
    "title": "Pescoco que estala",
@@ -39,21 +45,16 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 2,
+ "inQueue": 1,
  "n8n": true,
- "last": "Propostas: Criei a branch propostas/20261222-1136 com 2 ideias polêmicas (gelo-na-agua-quente e sal-no-gelo), ",
- "lastAt": "2026-12-22T11:38:30-03:00",
- "headline": "Escolha 1 roteiro",
- "now": "Pedido feito: Criei a branch propostas/20261222-1136",
- "next": "Escolha no widget grande",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Microondas por dentro, Raio nao cai do céu, Tema 202612221136 1",
+ "waiting": "Raio nao cai do céu, Tema 202612221136 1, Tema 202612221136 2",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 1 roteiro",
-   "texto": "Seu tema entrou: escolha mais 1"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -62,45 +63,14 @@
   }
  ],
  "temas": {
-  "aberto": true,
+  "aberto": false,
   "fila": 0
  },
  "escolha": {
-  "fase": "escolher",
+  "fase": "produzindo",
   "lote": "20261222-1136",
-  "need": 1,
-  "aviso": "Seu tema entrou: escolha mais 1",
-  "itens": [
-   {
-    "id": "agua-do-mar-nao-mata-sede",
-    "titulo": "Beber água do mar te deixa com mais sede, não menos.",
-    "resumo": "O sal do mar força os rins a gastar mais água do que você bebeu.",
-    "formato": "susto"
-   },
-   {
-    "id": "sal-nao-derrete-gelo",
-    "titulo": "O sal não derrete o gelo, ele só atrapalha o congelamento.",
-    "resumo": "O sal baixa a temperatura em que a água congela, e por isso o gelo derrete.",
-    "formato": "polemica"
-   },
-   {
-    "id": "unha-nao-cresce-depois-morte",
-    "titulo": "Unha e cabelo não crescem depois da morte, é ilusão.",
-    "resumo": "A pele desidrata e recua, deixando unha e pelo parecendo maiores.",
-    "formato": "mito"
-   },
-   {
-    "id": "gelo-na-agua-quente",
-    "titulo": "Água quente congela mais rápido que água fria.",
-    "resumo": "Efeito Mpemba: água quente às vezes congela antes, mas ainda se debate por quê.",
-    "formato": "polemica"
-   },
-   {
-    "id": "sal-no-gelo",
-    "titulo": "Jogar sal no gelo faz o gelo esquentar.",
-    "resumo": "O sal baixa o ponto de congelamento e o gelo derrete absorvendo calor: a mistura esfria.",
-    "formato": "polemica"
-   }
-  ]
+  "need": 2,
+  "aviso": "",
+  "itens": []
  }
 }
