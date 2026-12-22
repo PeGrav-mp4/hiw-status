@@ -1,9 +1,9 @@
 {
- "at": "2026-12-22T07:40:41+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-22T07:48:34+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -28,7 +28,7 @@
   },
   {
    "title": "Raio nao cai do céu",
-   "stage": "roteiro",
+   "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
   },
@@ -39,13 +39,13 @@
    "why": "Escolhido por você · produzindo agora"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
+ "last": "Produção: Cota do Gemini acabou na 2ª tomada: roteiro do raio aprovado e criação pronta; falta a voz, amanhã.",
+ "lastAt": "2026-12-22T04:48:33-03:00",
+ "headline": "0 de 2 enviados hoje",
+ "now": "Pedido feito: Cota do Gemini acabou na 2ª tomada:",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Raio nao cai do céu, Vento de onde vem",
  "pendencias": [
@@ -75,7 +75,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 89%, 54 GB livres; limpe caches uv/npm"
+   "texto": "C: em 90%, 51 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
