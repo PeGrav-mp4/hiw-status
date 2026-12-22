@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:25:31+00:00",
+ "at": "2026-12-22T15:36:03+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -16,9 +16,9 @@
  "queue": [
   {
    "title": "Peso do universo",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "stage": "revisao",
+   "note": "Em revisão",
+   "why": "Montado · revisor conferindo"
   },
   {
    "title": "Raio nao cai do céu",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 2,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Peso do universo, Raio nao cai do céu, Tema 202612221136 2",
+ "waiting": "Raio nao cai do céu, Tema 202612221136 2",
  "pendencias": [
   {
    "tipo": "erro",
