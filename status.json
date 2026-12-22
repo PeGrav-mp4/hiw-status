@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:14:56+00:00",
+ "at": "2026-12-22T15:25:31+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Microondas por dentro",
   "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "note": "E-mail amanhã 08h",
+  "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
   {
