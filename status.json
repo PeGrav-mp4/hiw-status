@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T14:53:39+00:00",
+ "at": "2026-12-22T15:04:17+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,22 +9,22 @@
  "doneToday": 2,
  "current": {
   "title": "Microondas por dentro",
-  "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
-   "title": "Raio nao cai do céu",
+   "title": "Peso do universo",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
-   "title": "Peso do universo",
-   "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
+   "title": "Raio nao cai do céu",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Tema 202612221136 2",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 1,
+ "inQueue": 3,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,13 +53,13 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Raio nao cai do céu, Peso do universo, Tema 202612221136 2",
+ "waiting": "Microondas por dentro, Peso do universo, Raio nao cai do céu, Tema 202612221136 2",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 91%, 48 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 47 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
