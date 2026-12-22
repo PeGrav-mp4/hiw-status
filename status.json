@@ -1,9 +1,9 @@
 {
- "at": "2026-12-22T08:50:04+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-22T08:56:21+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -14,6 +14,12 @@
   "why": "Pronto · e-mail sai 08h"
  },
  "queue": [
+  {
+   "title": "Vento de onde vem",
+   "stage": "revisao",
+   "note": "E-mail 08h",
+   "why": "Pronto · e-mail sai 08h"
+  },
   {
    "title": "Frango lavado",
    "stage": "revisao",
@@ -31,23 +37,17 @@
    "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
-  },
-  {
-   "title": "Vento de onde vem",
-   "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
   }
  ],
- "inQueue": 2,
+ "inQueue": 1,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
+ "last": "Produção: Sugestão de regra: o `cta_card` (`src/hiw/crf_kit.py`) deve esconder `#cta` com `#ctaIn` (cartão vaz",
+ "lastAt": "2026-12-22T05:56:21-03:00",
+ "headline": "0 de 2 enviados hoje",
+ "now": "Pedido feito: Sugestão de regra: o `cta_card`",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
- "waiting": "Raio nao cai do céu, Vento de onde vem",
+ "waiting": "Raio nao cai do céu",
  "pendencias": [
   {
    "tipo": "pergunta",
@@ -75,7 +75,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 90%, 51 GB livres; limpe caches uv/npm"
+   "texto": "C: em 90%, 52 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
