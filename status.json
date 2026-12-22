@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:56:44+00:00",
+ "at": "2026-12-22T08:57:18+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -35,8 +35,8 @@
   {
    "title": "Raio nao cai do céu",
    "stage": "fatos",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   }
  ],
  "inQueue": 1,
@@ -73,6 +73,13 @@
   },
   {
    "tipo": "erro",
+   "code": "crf_buffer_low",
+   "titulo": "Fila de vídeos baixa",
+   "texto": "Há menos de dois vídeos revisados disponíveis.",
+   "botao": "Consertar"
+  },
+  {
+   "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
    "texto": "C: em 90%, 52 GB livres; limpe caches uv/npm"
@@ -83,8 +90,8 @@
   "fila": 0
  },
  "escolha": {
-  "fase": "produzindo",
-  "lote": "20261222-0113",
+  "fase": null,
+  "lote": null,
   "need": 2,
   "aviso": "",
   "itens": []
