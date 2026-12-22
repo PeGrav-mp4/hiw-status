@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:15:00+00:00",
+ "at": "2026-12-22T16:25:42+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,17 +8,17 @@
  "goal": 2,
  "doneToday": 4,
  "current": {
-  "title": "Raio nao cai do céu",
+  "title": "Camarao pistola",
   "stage": "fatos",
   "note": "Monta 04:30",
   "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
-   "title": "Camarao pistola",
-   "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
+   "title": "Raio nao cai do céu",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Microondas por dentro",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 1,
+ "inQueue": 2,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,13 +53,13 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Raio nao cai do céu, Camarao pistola",
+ "waiting": "Camarao pistola, Raio nao cai do céu",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 90%, 50 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 44 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
