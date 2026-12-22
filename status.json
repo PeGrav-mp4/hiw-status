@@ -1,30 +1,24 @@
 {
- "at": "2026-12-22T16:04:49+00:00",
+ "at": "2026-12-22T16:15:00+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
  "fixing": true,
  "error": "",
  "goal": 2,
- "doneToday": 3,
+ "doneToday": 4,
  "current": {
-  "title": "Peso do universo",
-  "stage": "revisao",
-  "note": "E-mail amanhã 08h",
-  "why": "Pronto · e-mail sai amanhã 08h"
+  "title": "Raio nao cai do céu",
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
-   "title": "Raio nao cai do céu",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Tema 202612221136 2",
+   "title": "Camarao pistola",
    "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "note": "Checando fatos",
+   "why": "Roteiro novo · checando fatos"
   },
   {
    "title": "Microondas por dentro",
@@ -37,6 +31,12 @@
    "stage": "enviado",
    "note": "Enviado 08:02",
    "why": "E-mail enviado hoje às 08:02"
+  },
+  {
+   "title": "Peso do universo",
+   "stage": "enviado",
+   "note": "Enviado 13:11",
+   "why": "E-mail enviado hoje às 13:11"
   },
   {
    "title": "Vento de onde vem",
@@ -53,13 +53,13 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Raio nao cai do céu, Tema 202612221136 2",
+ "waiting": "Raio nao cai do céu, Camarao pistola",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 90%, 51 GB livres; limpe caches uv/npm"
+   "texto": "C: em 90%, 50 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
