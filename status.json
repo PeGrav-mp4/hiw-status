@@ -1,10 +1,10 @@
 {
- "at": "2026-12-22T00:02:02+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
- "fixing": true,
- "error": "",
+ "at": "2026-12-22T00:02:12+00:00",
+ "state": "error",
+ "note": "Produção parou",
+ "running": false,
+ "fixing": false,
+ "error": "Produção parou",
  "goal": 2,
  "doneToday": 3,
  "current": {
@@ -47,14 +47,20 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
+ "last": "Produção: You've hit your 5-hour limit · resets 11:30pm (America/Sao_Paulo)",
+ "lastAt": "2026-12-21T21:02:12-03:00",
+ "headline": "Produção parou",
+ "now": "Limite do Claude até 23h30",
+ "next": "Toque em Consertar p/ retomar",
+ "tone": "error",
  "waiting": "Pescoco que estala",
  "pendencias": [
+  {
+   "tipo": "parado",
+   "titulo": "Produção parou",
+   "texto": "Limite do Claude até 23h30",
+   "botao": "Retomar"
+  },
   {
    "tipo": "pergunta",
    "id": "cbwav1",
