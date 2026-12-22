@@ -1,17 +1,17 @@
 {
- "at": "2026-12-22T14:26:54+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-22T14:36:35+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
  "current": {
   "title": "Microondas por dentro",
-  "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
@@ -33,23 +33,16 @@
    "why": "E-mail enviado hoje às 08:02"
   }
  ],
- "inQueue": 1,
+ "inQueue": 2,
  "n8n": true,
- "last": "Produção: Sugestão de regra: o `cta_card` (`src/hiw/crf_kit.py`) deve esconder `#cta` com `#ctaIn` (cartão vaz",
- "lastAt": "2026-12-22T05:56:21-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Revisor pediu ajuste em 1 vídeo",
- "next": "Claude corrige em até 1 h",
+ "last": "",
+ "lastAt": null,
+ "headline": "Pedindo 5 ideias",
+ "now": "Claude escrevendo 5 ideias",
+ "next": "Escolha 2 ou escreva o seu",
  "tone": "work",
- "waiting": "Raio nao cai do céu",
+ "waiting": "Microondas por dentro, Raio nao cai do céu",
  "pendencias": [
-  {
-   "tipo": "erro",
-   "code": "crf_buffer_low",
-   "titulo": "Fila de vídeos baixa",
-   "texto": "Há menos de dois vídeos revisados disponíveis.",
-   "botao": "Consertar"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -62,8 +55,8 @@
   "fila": 0
  },
  "escolha": {
-  "fase": null,
-  "lote": null,
+  "fase": "pedindo",
+  "lote": "20261222-1136",
   "need": 2,
   "aviso": "",
   "itens": []
