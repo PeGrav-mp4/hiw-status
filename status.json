@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T10:49:27+00:00",
+ "at": "2026-12-22T10:59:42+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -44,7 +44,7 @@
  "last": "Produção: Sugestão de regra: o `cta_card` (`src/hiw/crf_kit.py`) deve esconder `#cta` com `#ctaIn` (cartão vaz",
  "lastAt": "2026-12-22T05:56:21-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Pedido feito: Sugestão de regra: o `cta_card`",
+ "now": "Revisor pediu ajuste em 2 vídeos",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Raio nao cai do céu",
