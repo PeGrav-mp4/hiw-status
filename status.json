@@ -1,9 +1,9 @@
 {
- "at": "2026-12-22T04:12:38+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-22T04:13:12+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -29,11 +29,11 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Produção: Sugestão de regra: o texto do cartão da chamada (`CTA_COMENTAR`) deve seguir o pedido de comentário ",
- "lastAt": "2026-12-22T01:11:57-03:00",
- "headline": "0 de 2 enviados hoje",
- "now": "Pedido feito: Sugestão de regra: o texto do cartão da",
- "next": "Claude corrige em até 1 h",
+ "last": "",
+ "lastAt": null,
+ "headline": "Pedindo 5 ideias",
+ "now": "Claude escrevendo 5 ideias",
+ "next": "Escolha 2 ou escreva o seu",
  "tone": "work",
  "waiting": "vazia",
  "pendencias": [
@@ -61,13 +61,6 @@
   },
   {
    "tipo": "erro",
-   "code": "crf_buffer_low",
-   "titulo": "Fila de vídeos baixa",
-   "texto": "Há menos de dois vídeos revisados disponíveis.",
-   "botao": "Consertar"
-  },
-  {
-   "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
    "texto": "C: em 89%, 54 GB livres; limpe caches uv/npm"
@@ -78,8 +71,8 @@
   "fila": 1
  },
  "escolha": {
-  "fase": null,
-  "lote": null,
+  "fase": "pedindo",
+  "lote": "20261222-0113",
   "need": 2,
   "aviso": "",
   "itens": []
