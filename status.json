@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T02:34:41+00:00",
+ "at": "2026-12-22T02:44:48+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -17,8 +17,8 @@
   {
    "title": "Microondas por dentro",
    "stage": "revisao",
-   "note": "Em revisão",
-   "why": "Montado · revisor conferindo"
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
   },
   {
    "title": "Pescoco que estala",
@@ -70,7 +70,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 89%, 55 GB livres; limpe caches uv/npm"
+   "texto": "C: em 89%, 54 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
