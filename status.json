@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T04:13:39+00:00",
+ "at": "2026-12-22T04:13:47+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -31,12 +31,17 @@
  "n8n": true,
  "last": "Propostas: Criei a branch propostas/20261222-0113 com 5 ideias (vento primeiro, 3 polêmicas), em um commit, se",
  "lastAt": "2026-12-22T01:13:39-03:00",
- "headline": "Pedindo 5 ideias",
+ "headline": "Escolha 2 roteiros",
  "now": "Pedido feito: Criei a branch propostas/20261222-0113",
- "next": "Escolha 2 ou escreva o seu",
+ "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "vazia",
  "pendencias": [
+  {
+   "tipo": "escolha",
+   "titulo": "Escolha 2 roteiros",
+   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
+  },
   {
    "tipo": "pergunta",
    "id": "cbwav1",
@@ -67,14 +72,45 @@
   }
  ],
  "temas": {
-  "aberto": false,
-  "fila": 1
+  "aberto": true,
+  "fila": 0
  },
  "escolha": {
-  "fase": "pedindo",
+  "fase": "escolher",
   "lote": "20261222-0113",
   "need": 2,
   "aviso": "",
-  "itens": []
+  "itens": [
+   {
+    "id": "agua-do-mar-nao-mata-sede",
+    "titulo": "Beber água do mar te deixa com mais sede, não menos.",
+    "resumo": "O sal do mar força os rins a gastar mais água do que você bebeu.",
+    "formato": "susto"
+   },
+   {
+    "id": "raio-nao-cai-do-ceu",
+    "titulo": "O raio não cai do céu: ele sobe do chão.",
+    "resumo": "O raio de retorno sobe da terra para encontrar o canal que desce da nuvem.",
+    "formato": "polemica"
+   },
+   {
+    "id": "sal-nao-derrete-gelo",
+    "titulo": "O sal não derrete o gelo, ele só atrapalha o congelamento.",
+    "resumo": "O sal baixa a temperatura em que a água congela, e por isso o gelo derrete.",
+    "formato": "polemica"
+   },
+   {
+    "id": "unha-nao-cresce-depois-morte",
+    "titulo": "Unha e cabelo não crescem depois da morte, é ilusão.",
+    "resumo": "A pele desidrata e recua, deixando unha e pelo parecendo maiores.",
+    "formato": "mito"
+   },
+   {
+    "id": "vento-de-onde-vem",
+    "titulo": "O vento não existe: é o ar fugindo do calor.",
+    "resumo": "Vento é ar indo de onde pressiona mais para onde pressiona menos, por causa do Sol.",
+    "formato": "polemica"
+   }
+  ]
  }
 }
