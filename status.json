@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T08:39:52+00:00",
+ "at": "2026-12-22T08:50:04+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -27,19 +27,19 @@
    "why": "Revisor pediu correção"
   },
   {
-   "title": "Vento de onde vem",
-   "stage": "revisao",
-   "note": "Em revisão",
-   "why": "Montado · revisor conferindo"
+   "title": "Raio nao cai do céu",
+   "stage": "fatos",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
   },
   {
-   "title": "Raio nao cai do céu",
+   "title": "Vento de onde vem",
    "stage": "fatos",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
   }
  ],
- "inQueue": 1,
+ "inQueue": 2,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -47,7 +47,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Raio nao cai do céu",
+ "waiting": "Raio nao cai do céu, Vento de onde vem",
  "pendencias": [
   {
    "tipo": "pergunta",
