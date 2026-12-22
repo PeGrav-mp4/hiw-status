@@ -1,9 +1,9 @@
 {
- "at": "2026-12-22T03:05:12+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-22T03:06:25+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -29,11 +29,11 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
+ "last": "Produção: Microondas corrigido, mas o revisor reprovou a 2ª rodada; Pedro decide no widget se manda, refaz ou ",
+ "lastAt": "2026-12-22T00:06:25-03:00",
+ "headline": "0 de 2 enviados hoje",
+ "now": "Pedido feito: Microondas corrigido, mas o revisor",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "Pescoco que estala",
  "pendencias": [
@@ -49,10 +49,21 @@
    ]
   },
   {
+   "tipo": "pergunta",
+   "id": "hj6ibj",
+   "titulo": "Microondas: 2ª revisão",
+   "texto": "Revisor pediu ajustes (ponto parado aos 72 s). Mandar, refazer ou descartar?",
+   "opcoes": [
+    "Mandar assim",
+    "Refazer",
+    "Descartar"
+   ]
+  },
+  {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 89%, 54 GB livres; limpe caches uv/npm"
+   "texto": "C: em 89%, 55 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
