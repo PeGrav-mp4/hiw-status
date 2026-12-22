@@ -1,25 +1,19 @@
 {
- "at": "2026-12-22T15:57:15+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
- "fixing": true,
- "error": "",
+ "at": "2026-12-22T16:04:10+00:00",
+ "state": "error",
+ "note": "n8n fora do ar",
+ "running": false,
+ "fixing": false,
+ "error": "n8n fora do ar",
  "goal": 2,
- "doneToday": 2,
+ "doneToday": 3,
  "current": {
-  "title": "Microondas por dentro",
+  "title": "Peso do universo",
   "stage": "revisao",
   "note": "E-mail amanhã 08h",
   "why": "Pronto · e-mail sai amanhã 08h"
  },
  "queue": [
-  {
-   "title": "Peso do universo",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
-  },
   {
    "title": "Raio nao cai do céu",
    "stage": "fatos",
@@ -31,6 +25,12 @@
    "stage": "roteiro",
    "note": "Produzindo já",
    "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Microondas por dentro",
+   "stage": "enviado",
+   "note": "Enviado 13:03",
+   "why": "E-mail enviado hoje às 13:03"
   },
   {
    "title": "Pescoco que estala",
@@ -46,13 +46,13 @@
   }
  ],
  "inQueue": 1,
- "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
+ "n8n": false,
+ "last": "Produção: Universo em pixel art aprovado e pronto para o e-mail; raio parado na voz do Gemini, que volta amanh",
+ "lastAt": "2026-12-22T13:04:08-03:00",
+ "headline": "n8n parado",
+ "now": "E-mails do TikTok não saem",
+ "next": "Toque em Consertar",
+ "tone": "error",
  "waiting": "Raio nao cai do céu, Tema 202612221136 2",
  "pendencias": [
   {
@@ -60,6 +60,12 @@
    "code": "disco_85",
    "titulo": "Disco quase cheio",
    "texto": "C: em 90%, 51 GB livres; limpe caches uv/npm"
+  },
+  {
+   "tipo": "erro",
+   "titulo": "n8n parado",
+   "texto": "E-mails do TikTok não saem",
+   "botao": "Consertar"
   }
  ],
  "temas": {
