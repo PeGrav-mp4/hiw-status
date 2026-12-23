@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:33:11+00:00",
+ "at": "2026-12-23T12:43:45+00:00",
  "state": "stopped",
  "note": "Nada em produção",
  "running": false,
@@ -7,21 +7,9 @@
  "error": "",
  "goal": 2,
  "doneToday": 0,
- "current": {
-  "title": "Raio nao cai do céu",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
- },
- "queue": [
-  {
-   "title": "Camarao pistola",
-   "stage": "roteiro",
-   "note": "Reescrever",
-   "why": "Roteiro voltou para reescrita"
-  }
- ],
- "inQueue": 1,
+ "current": null,
+ "queue": [],
+ "inQueue": 0,
  "n8n": true,
  "last": "Conserto: Não destravei: o `raio-nao-cai-do-ceu` está parado porque a voz do Gemini leu a direção em voz alta ",
  "lastAt": "2026-12-23T09:32:50-03:00",
@@ -29,7 +17,7 @@
  "now": "Pedido feito: Não destravei: o `raio-nao-cai-do-ceu`",
  "next": "Escolha no widget grande",
  "tone": "work",
- "waiting": "Raio nao cai do céu, Camarao pistola",
+ "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "escolha",
