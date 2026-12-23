@@ -1,31 +1,31 @@
 {
- "at": "2026-12-23T18:26:32+00:00",
+ "at": "2026-12-23T18:36:50+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
+ "doneToday": 1,
  "current": {
-  "title": "Cor dos fogos",
+  "title": "Tema 202612231035 1",
   "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
+  "note": "Ajustar",
+  "why": "Revisor pediu correção"
  },
  "queue": [
   {
-   "title": "Tema 202612231035 1",
-   "stage": "revisao",
-   "note": "Ajustar",
-   "why": "Revisor pediu correção"
+   "title": "Cor dos fogos",
+   "stage": "enviado",
+   "note": "Enviado 15:32",
+   "why": "E-mail enviado hoje às 15:32"
   }
  ],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: O vídeo dos fogos (cor-dos-fogos) foi aprovado e está ready; pulei o da ceia porque outra sessão est",
  "lastAt": "2026-12-23T15:26:09-03:00",
- "headline": "0 de 2 enviados hoje",
+ "headline": "1 de 2 enviados hoje",
  "now": "Pedido feito: O vídeo dos fogos (cor-dos-fogos) foi",
  "next": "Claude corrige em até 1 h",
  "tone": "work",
@@ -35,7 +35,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 91%, 47 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 48 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
