@@ -1,12 +1,12 @@
 {
- "at": "2026-12-22T20:04:46+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-23T12:08:24+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
- "doneToday": 4,
+ "doneToday": 0,
  "current": {
   "title": "Raio nao cai do céu",
   "stage": "fatos",
@@ -19,40 +19,16 @@
    "stage": "roteiro",
    "note": "Reescrever",
    "why": "Roteiro voltou para reescrita"
-  },
-  {
-   "title": "Microondas por dentro",
-   "stage": "enviado",
-   "note": "Enviado 13:03",
-   "why": "E-mail enviado hoje às 13:03"
-  },
-  {
-   "title": "Pescoco que estala",
-   "stage": "enviado",
-   "note": "Enviado 08:02",
-   "why": "E-mail enviado hoje às 08:02"
-  },
-  {
-   "title": "Peso do universo",
-   "stage": "enviado",
-   "note": "Enviado 13:11",
-   "why": "E-mail enviado hoje às 13:11"
-  },
-  {
-   "title": "Vento de onde vem",
-   "stage": "enviado",
-   "note": "Enviado 08:02",
-   "why": "E-mail enviado hoje às 08:02"
   }
  ],
  "inQueue": 1,
  "n8n": true,
- "last": "Produção: Cota do Gemini acabou: camarão-pistola com roteiro aprovado e criação pronta, raio parado; voz volta",
- "lastAt": "2026-12-22T13:37:15-03:00",
- "headline": "Meta batida: 4 hoje",
- "now": "Nada rodando agora",
- "next": "Monta 1 vídeo amanhã 04:30",
- "tone": "ok",
+ "last": "",
+ "lastAt": null,
+ "headline": "Pedindo 5 ideias",
+ "now": "Claude escrevendo 5 ideias",
+ "next": "Escolha 2 ou escreva o seu",
+ "tone": "work",
  "waiting": "Raio nao cai do céu, Camarao pistola",
  "pendencias": [
   {
@@ -67,8 +43,8 @@
   "fila": 0
  },
  "escolha": {
-  "fase": null,
-  "lote": null,
+  "fase": "pedindo",
+  "lote": "20261223-0908",
   "need": 2,
   "aviso": "",
   "itens": []
