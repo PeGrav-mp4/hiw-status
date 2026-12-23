@@ -1,9 +1,9 @@
 {
- "at": "2026-12-23T12:21:31+00:00",
- "state": "stopped",
- "note": "Nada em produção",
- "running": false,
- "fixing": false,
+ "at": "2026-12-23T12:26:49+00:00",
+ "state": "fixing",
+ "note": "Consertando…",
+ "running": true,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -23,10 +23,10 @@
  ],
  "inQueue": 1,
  "n8n": true,
- "last": "Propostas: Criei a branch propostas/20261223-0908 com 5 ideias curtas (4 polêmica, 1 mito), em um commit, e re",
- "lastAt": "2026-12-23T09:10:30-03:00",
+ "last": "",
+ "lastAt": null,
  "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Criei a branch propostas/20261223-0908",
+ "now": "5 roteiros esperando você",
  "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Raio nao cai do céu, Camarao pistola",
@@ -40,7 +40,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 91%, 47 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 46 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
