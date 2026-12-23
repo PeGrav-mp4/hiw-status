@@ -1,28 +1,33 @@
 {
- "at": "2026-12-23T13:34:10+00:00",
- "state": "stopped",
- "note": "Nada em produção",
- "running": false,
- "fixing": false,
+ "at": "2026-12-23T13:35:17+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 0,
- "current": null,
+ "current": {
+  "title": "Tema 202612231035 1",
+  "stage": "roteiro",
+  "note": "Produzindo já",
+  "why": "Escolhido por você · produzindo agora"
+ },
  "queue": [],
  "inQueue": 0,
  "n8n": true,
- "last": "Conserto: Não destravei: o `raio-nao-cai-do-ceu` está parado porque a voz do Gemini leu a direção em voz alta ",
- "lastAt": "2026-12-23T09:32:50-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Não destravei: o `raio-nao-cai-do-ceu`",
+ "last": "",
+ "lastAt": null,
+ "headline": "Escolha 1 roteiro",
+ "now": "Seu tema entrou em pixel art: escolha mais 1",
  "next": "Escolha no widget grande",
  "tone": "work",
- "waiting": "vazia",
+ "waiting": "Tema 202612231035 1",
  "pendencias": [
   {
    "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
+   "titulo": "Escolha 1 roteiro",
+   "texto": "Seu tema entrou em pixel art: escolha mais 1"
   },
   {
    "tipo": "erro",
@@ -38,8 +43,8 @@
  "escolha": {
   "fase": "escolher",
   "lote": "20261223-0908",
-  "need": 2,
-  "aviso": "",
+  "need": 1,
+  "aviso": "Seu tema entrou em pixel art: escolha mais 1",
   "itens": [
    {
     "id": "agua-gelada-faz-mal",
