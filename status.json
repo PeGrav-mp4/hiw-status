@@ -1,9 +1,9 @@
 {
- "at": "2026-12-23T12:31:53+00:00",
- "state": "fixing",
- "note": "Consertando…",
- "running": true,
- "fixing": true,
+ "at": "2026-12-23T12:32:50+00:00",
+ "state": "stopped",
+ "note": "Nada em produção",
+ "running": false,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -23,10 +23,10 @@
  ],
  "inQueue": 1,
  "n8n": true,
- "last": "",
- "lastAt": null,
+ "last": "Conserto: Não destravei: o `raio-nao-cai-do-ceu` está parado porque a voz do Gemini leu a direção em voz alta ",
+ "lastAt": "2026-12-23T09:32:50-03:00",
  "headline": "Escolha 2 roteiros",
- "now": "5 roteiros esperando você",
+ "now": "Pedido feito: Não destravei: o `raio-nao-cai-do-ceu`",
  "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Raio nao cai do céu, Camarao pistola",
@@ -40,7 +40,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 92%, 43 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 46 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
