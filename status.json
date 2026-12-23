@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T18:02:23+00:00",
+ "at": "2026-12-23T18:12:34+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,20 +8,20 @@
  "goal": 2,
  "doneToday": 0,
  "current": {
-  "title": "Tema 202612231035 1",
+  "title": "Cor dos fogos",
   "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "note": "Em revisão",
+  "why": "Montado · revisor conferindo"
  },
  "queue": [
   {
-   "title": "Cor dos fogos",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "title": "Tema 202612231035 1",
+   "stage": "revisao",
+   "note": "Ajustar",
+   "why": "Revisor pediu correção"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -29,7 +29,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Cor dos fogos",
+ "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "pergunta",
