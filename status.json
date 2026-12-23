@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T21:03:55+00:00",
+ "at": "2026-12-23T21:14:05+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -31,7 +31,14 @@
  "next": "5 ideias às 22h",
  "tone": "ok",
  "waiting": "vazia",
- "pendencias": [],
+ "pendencias": [
+  {
+   "tipo": "erro",
+   "code": "disco_85",
+   "titulo": "Disco quase cheio",
+   "texto": "C: em 85%, 77 GB livres; limpe caches uv/npm"
+  }
+ ],
  "temas": {
   "aberto": false,
   "fila": 0
