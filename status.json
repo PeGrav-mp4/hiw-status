@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T13:35:23+00:00",
+ "at": "2026-12-23T13:35:53+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -18,17 +18,12 @@
  "n8n": true,
  "last": "",
  "lastAt": null,
- "headline": "Escolha 1 roteiro",
- "now": "Seu tema entrou em pixel art: escolha mais 1",
- "next": "Escolha no widget grande",
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
  "waiting": "Tema 202612231035 1",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 1 roteiro",
-   "texto": "Seu tema entrou em pixel art: escolha mais 1"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -37,45 +32,14 @@
   }
  ],
  "temas": {
-  "aberto": true,
-  "fila": 0
+  "aberto": false,
+  "fila": 1
  },
  "escolha": {
-  "fase": "escolher",
-  "lote": "20261223-0908",
-  "need": 1,
-  "aviso": "Seu tema entrou em pixel art: escolha mais 1",
-  "itens": [
-   {
-    "id": "agua-gelada-faz-mal",
-    "titulo": "Beber água gelada faz mal? Mentira que você ouviu a vida tod",
-    "resumo": "Água gelada não adoece: o que o corpo faz com a temperatura da água que bebe.",
-    "formato": "polemica"
-   },
-   {
-    "id": "banho-quente-mata-gripe",
-    "titulo": "Tomar banho quente não cura resfriado nenhum.",
-    "resumo": "Banho quente alivia o nariz, mas não mata vírus; o que a febre faz de verdade.",
-    "formato": "polemica"
-   },
-   {
-    "id": "cafe-tira-sono",
-    "titulo": "O café não te dá energia nenhuma.",
-    "resumo": "O café só bloqueia o sinal de cansaço (adenosina); a energia não vem dele.",
-    "formato": "polemica"
-   },
-   {
-    "id": "sal-na-agua-ferve",
-    "titulo": "Colocar sal na água não faz ela ferver mais rápido.",
-    "resumo": "O sal na água do macarrão muda a fervura? A conta mostra quase nada.",
-    "formato": "polemica"
-   },
-   {
-    "id": "sangue-azul-veia",
-    "titulo": "O sangue dentro da sua veia é azul. Só que não.",
-    "resumo": "Por que as veias parecem azuis se o sangue é sempre vermelho: é luz na pele.",
-    "formato": "mito"
-   }
-  ]
+  "fase": null,
+  "lote": null,
+  "need": 2,
+  "aviso": "",
+  "itens": []
  }
 }
