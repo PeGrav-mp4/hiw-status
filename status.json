@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T17:27:40+00:00",
+ "at": "2026-12-23T17:37:52+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,12 +9,12 @@
  "doneToday": 0,
  "current": {
   "title": "Tema 202612231035 1",
-  "stage": "revisao",
-  "note": "Ajustar",
-  "why": "Revisor pediu correção"
+  "stage": "fatos",
+  "note": "Produzindo já",
+  "why": "Escolhido por você · produzindo agora"
  },
  "queue": [],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -22,7 +22,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "vazia",
+ "waiting": "Tema 202612231035 1",
  "pendencias": [
   {
    "tipo": "erro",
