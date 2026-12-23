@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:11:17+00:00",
+ "at": "2026-12-23T12:21:31+00:00",
  "state": "stopped",
  "note": "Nada em produção",
  "running": false,
@@ -40,7 +40,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 91%, 46 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 47 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
