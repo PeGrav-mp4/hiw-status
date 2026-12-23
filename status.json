@@ -1,9 +1,9 @@
 {
- "at": "2026-12-23T17:48:04+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-23T17:51:38+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -16,19 +16,30 @@
  "queue": [],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
+ "last": "Produção: Fiz o vídeo do sono da ceia, mas o revisor reprovou 2 vezes; a decisão (mandar, refazer, descartar) ",
+ "lastAt": "2026-12-23T14:51:38-03:00",
+ "headline": "0 de 2 enviados hoje",
+ "now": "Pedido feito: Fiz o vídeo do sono da ceia, mas o",
+ "next": "Claude corrige em até 1 h",
  "tone": "work",
  "waiting": "vazia",
  "pendencias": [
   {
+   "tipo": "pergunta",
+   "id": "h0j92d",
+   "titulo": "Sono da ceia: 2x não",
+   "texto": "Revisor reprovou 2 vezes (insulina, nocaute, mãos). Mando assim ou refaço?",
+   "opcoes": [
+    "Mandar assim",
+    "Refazer",
+    "Descartar"
+   ]
+  },
+  {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 91%, 48 GB livres; limpe caches uv/npm"
+   "texto": "C: em 90%, 49 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
