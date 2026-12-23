@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:10:32+00:00",
+ "at": "2026-12-23T12:10:42+00:00",
  "state": "stopped",
  "note": "Nada em produção",
  "running": false,
@@ -25,28 +25,64 @@
  "n8n": true,
  "last": "Propostas: Criei a branch propostas/20261223-0908 com 5 ideias curtas (4 polêmica, 1 mito), em um commit, e re",
  "lastAt": "2026-12-23T09:10:30-03:00",
- "headline": "Pedindo 5 ideias",
+ "headline": "Escolha 2 roteiros",
  "now": "Pedido feito: Criei a branch propostas/20261223-0908",
- "next": "Escolha 2 ou escreva o seu",
+ "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Raio nao cai do céu, Camarao pistola",
  "pendencias": [
   {
+   "tipo": "escolha",
+   "titulo": "Escolha 2 roteiros",
+   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
+  },
+  {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 91%, 45 GB livres; limpe caches uv/npm"
+   "texto": "C: em 91%, 46 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
-  "aberto": false,
+  "aberto": true,
   "fila": 0
  },
  "escolha": {
-  "fase": "pedindo",
+  "fase": "escolher",
   "lote": "20261223-0908",
   "need": 2,
   "aviso": "",
-  "itens": []
+  "itens": [
+   {
+    "id": "agua-gelada-faz-mal",
+    "titulo": "Beber água gelada faz mal? Mentira que você ouviu a vida tod",
+    "resumo": "Água gelada não adoece: o que o corpo faz com a temperatura da água que bebe.",
+    "formato": "polemica"
+   },
+   {
+    "id": "banho-quente-mata-gripe",
+    "titulo": "Tomar banho quente não cura resfriado nenhum.",
+    "resumo": "Banho quente alivia o nariz, mas não mata vírus; o que a febre faz de verdade.",
+    "formato": "polemica"
+   },
+   {
+    "id": "cafe-tira-sono",
+    "titulo": "O café não te dá energia nenhuma.",
+    "resumo": "O café só bloqueia o sinal de cansaço (adenosina); a energia não vem dele.",
+    "formato": "polemica"
+   },
+   {
+    "id": "sal-na-agua-ferve",
+    "titulo": "Colocar sal na água não faz ela ferver mais rápido.",
+    "resumo": "O sal na água do macarrão muda a fervura? A conta mostra quase nada.",
+    "formato": "polemica"
+   },
+   {
+    "id": "sangue-azul-veia",
+    "titulo": "O sangue dentro da sua veia é azul. Só que não.",
+    "resumo": "Por que as veias parecem azuis se o sangue é sempre vermelho: é luz na pele.",
+    "formato": "mito"
+   }
+  ]
  }
 }
