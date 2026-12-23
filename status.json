@@ -1,10 +1,10 @@
 {
- "at": "2026-12-23T16:36:38+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
- "fixing": true,
- "error": "",
+ "at": "2026-12-23T16:36:48+00:00",
+ "state": "error",
+ "note": "Produção parou",
+ "running": false,
+ "fixing": false,
+ "error": "Produção parou",
  "goal": 2,
  "doneToday": 0,
  "current": {
@@ -16,14 +16,20 @@
  "queue": [],
  "inQueue": 1,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
+ "last": "Produção: You've hit your 5-hour limit · resets 2pm (America/Sao_Paulo)",
+ "lastAt": "2026-12-23T13:36:48-03:00",
+ "headline": "Produção parou",
+ "now": "Limite do Claude até 14h",
+ "next": "Toque em Consertar p/ retomar",
+ "tone": "error",
  "waiting": "Tema 202612231035 1",
  "pendencias": [
+  {
+   "tipo": "parado",
+   "titulo": "Produção parou",
+   "texto": "Limite do Claude até 14h",
+   "botao": "Retomar"
+  },
   {
    "tipo": "erro",
    "code": "disco_85",
