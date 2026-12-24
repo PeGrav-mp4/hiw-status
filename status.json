@@ -1,9 +1,9 @@
 {
- "at": "2026-12-24T02:06:27+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-24T02:06:45+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
@@ -14,6 +14,12 @@
   "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [
+  {
+   "title": "Tema 202612232306 1",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
   {
    "title": "Cor dos fogos",
    "stage": "enviado",
@@ -29,13 +35,13 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Produção: O vídeo \"pontos-na-pele\" está pronto (ready); o checklist deixou 3 pendências e gastei 7 das 8 vozes",
- "lastAt": "2026-12-23T23:06:27-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: O vídeo \"pontos-na-pele\" está pronto",
- "next": "E-mail sai em até 10 min",
- "tone": "ok",
- "waiting": "vazia",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
+ "tone": "work",
+ "waiting": "Tema 202612232306 1",
  "pendencias": [
   {
    "tipo": "erro",
@@ -46,7 +52,7 @@
  ],
  "temas": {
   "aberto": false,
-  "fila": 1
+  "fila": 0
  },
  "escolha": {
   "fase": null,
