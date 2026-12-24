@@ -1,13 +1,18 @@
 {
- "at": "2026-12-24T01:20:15+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-24T01:24:21+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 2,
- "current": null,
+ "current": {
+  "title": "Tema 202612232224 1",
+  "stage": "roteiro",
+  "note": "Produzindo já",
+  "why": "Escolhido por você · produzindo agora"
+ },
  "queue": [
   {
    "title": "Cor dos fogos",
@@ -24,18 +29,18 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Propostas: Criei a branch `propostas/20261223-2200` com 5 ideias curtas em um commit, sem push: soluço, bocejo",
- "lastAt": "2026-12-23T22:01:01-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Criei a branch `propostas/20261223-2200`",
+ "last": "",
+ "lastAt": null,
+ "headline": "Escolha 1 roteiro",
+ "now": "Seu tema entrou em pixel art: escolha mais 1",
  "next": "Escolha no widget grande",
  "tone": "work",
- "waiting": "vazia",
+ "waiting": "Tema 202612232224 1",
  "pendencias": [
   {
    "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
+   "titulo": "Escolha 1 roteiro",
+   "texto": "Seu tema entrou em pixel art: escolha mais 1"
   },
   {
    "tipo": "erro",
@@ -51,8 +56,8 @@
  "escolha": {
   "fase": "escolher",
   "lote": "20261223-2200",
-  "need": 2,
-  "aviso": "",
+  "need": 1,
+  "aviso": "Seu tema entrou em pixel art: escolha mais 1",
   "itens": [
    {
     "id": "arrepio-na-musica",
