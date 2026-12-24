@@ -1,24 +1,24 @@
 {
- "at": "2026-12-24T13:31:00+00:00",
+ "at": "2026-12-24T13:41:07+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
  "fixing": true,
  "error": "",
  "goal": 2,
- "doneToday": 1,
+ "doneToday": 2,
  "current": {
-  "title": "Airbag enche",
-  "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
+  "title": "Soluco diafragma",
+  "stage": "roteiro",
+  "note": "Checando fatos",
+  "why": "Roteiro novo · checando fatos"
  },
  "queue": [
   {
-   "title": "Tema 202612241030 1",
-   "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "title": "Airbag enche",
+   "stage": "enviado",
+   "note": "Enviado 10:41",
+   "why": "E-mail enviado hoje às 10:41"
   },
   {
    "title": "Serra que para",
@@ -35,7 +35,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Tema 202612241030 1",
+ "waiting": "Soluco diafragma",
  "pendencias": [
   {
    "tipo": "erro",
