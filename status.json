@@ -1,13 +1,18 @@
 {
- "at": "2026-12-24T12:45:32+00:00",
- "state": "stopped",
- "note": "Nada em produção",
- "running": false,
- "fixing": false,
+ "at": "2026-12-24T12:50:12+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 1,
- "current": null,
+ "current": {
+  "title": "Tema 202612240950 1",
+  "stage": "roteiro",
+  "note": "Produzindo já",
+  "why": "Escolhido por você · produzindo agora"
+ },
  "queue": [
   {
    "title": "Serra que para",
@@ -18,18 +23,18 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Conserto: **Sem trava real: n8n ok, serra e pontos renderizados e entregues no chat, nada a destravar; nada co",
- "lastAt": "2026-12-24T09:45:32-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: **Sem trava real: n8n ok, serra e pontos",
+ "last": "",
+ "lastAt": null,
+ "headline": "Escolha 1 roteiro",
+ "now": "Seu tema entrou: escolha mais 1",
  "next": "Escolha no widget grande",
  "tone": "work",
- "waiting": "vazia",
+ "waiting": "Tema 202612240950 1",
  "pendencias": [
   {
    "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
+   "titulo": "Escolha 1 roteiro",
+   "texto": "Seu tema entrou: escolha mais 1"
   },
   {
    "tipo": "erro",
@@ -45,8 +50,8 @@
  "escolha": {
   "fase": "escolher",
   "lote": "20261224-0943",
-  "need": 2,
-  "aviso": "",
+  "need": 1,
+  "aviso": "Seu tema entrou: escolha mais 1",
   "itens": [
    {
     "id": "cheiro-de-chuva",
