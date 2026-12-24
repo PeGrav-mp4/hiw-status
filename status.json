@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T14:11:39+00:00",
+ "at": "2026-12-24T14:21:50+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 2,
  "current": {
   "title": "Soluco diafragma",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "stage": "revisao",
+  "note": "Em revisão",
+  "why": "Montado · revisor conferindo"
  },
  "queue": [
   {
@@ -27,7 +27,7 @@
    "why": "E-mail enviado hoje às 09:31"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -35,13 +35,13 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Soluco diafragma",
+ "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 85%, 74 GB livres; limpe caches uv/npm"
+   "texto": "C: em 86%, 74 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
