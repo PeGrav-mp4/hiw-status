@@ -1,17 +1,17 @@
 {
- "at": "2026-12-24T14:21:50+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-24T14:22:31+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 2,
  "current": {
   "title": "Soluco diafragma",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [
   {
@@ -29,19 +29,19 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
+ "last": "Produção: Vídeo do soluço pronto: soluco-diafragma em pixel art, 29 s, ready, aguardando o e-mail do n8n; voz ",
+ "lastAt": "2026-12-24T11:22:31-03:00",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Pedido feito: Vídeo do soluço pronto: soluco-diafragma",
+ "next": "E-mail sai em até 10 min",
+ "tone": "ok",
  "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 86%, 74 GB livres; limpe caches uv/npm"
+   "texto": "C: em 85%, 74 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
