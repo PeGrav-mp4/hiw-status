@@ -1,17 +1,17 @@
 {
- "at": "2026-12-24T02:06:11+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-24T02:06:27+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 2,
  "current": {
   "title": "Pontos na pele",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [
   {
@@ -29,12 +29,12 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
+ "last": "Produção: O vídeo \"pontos-na-pele\" está pronto (ready); o checklist deixou 3 pendências e gastei 7 das 8 vozes",
+ "lastAt": "2026-12-23T23:06:27-03:00",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Pedido feito: O vídeo \"pontos-na-pele\" está pronto",
+ "next": "E-mail sai em até 10 min",
+ "tone": "ok",
  "waiting": "vazia",
  "pendencias": [
   {
