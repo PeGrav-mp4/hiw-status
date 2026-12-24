@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T01:45:46+00:00",
+ "at": "2026-12-24T01:55:58+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 2,
  "current": {
   "title": "Pontos na pele",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "stage": "revisao",
+  "note": "Em revisão",
+  "why": "Montado · revisor conferindo"
  },
  "queue": [
   {
@@ -27,7 +27,7 @@
    "why": "E-mail enviado hoje às 16:20"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -35,13 +35,13 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Pontos na pele",
+ "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 85%, 76 GB livres; limpe caches uv/npm"
+   "texto": "C: em 85%, 75 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
