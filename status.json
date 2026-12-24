@@ -1,18 +1,13 @@
 {
- "at": "2026-12-24T18:56:44+00:00",
+ "at": "2026-12-24T19:06:54+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 3,
- "current": {
-  "title": "Soluco garganta",
-  "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
- },
+ "doneToday": 4,
+ "current": null,
  "queue": [
   {
    "title": "Airbag enche",
@@ -31,15 +26,21 @@
    "stage": "enviado",
    "note": "Enviado 11:30",
    "why": "E-mail enviado hoje às 11:30"
+  },
+  {
+   "title": "Soluco garganta",
+   "stage": "enviado",
+   "note": "Enviado 16:01",
+   "why": "E-mail enviado hoje às 16:01"
   }
  ],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: Vídeo do soluço pronto: soluco-diafragma em pixel art, 29 s, ready, aguardando o e-mail do n8n; voz ",
  "lastAt": "2026-12-24T11:22:31-03:00",
- "headline": "Meta batida: 3 hoje",
- "now": "1 vídeo pronto p/ e-mail",
- "next": "E-mail sai em até 10 min",
+ "headline": "Meta batida: 4 hoje",
+ "now": "Nada rodando agora",
+ "next": "5 ideias às 22h",
  "tone": "ok",
  "waiting": "vazia",
  "pendencias": [
