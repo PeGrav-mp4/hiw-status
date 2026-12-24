@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T13:11:36+00:00",
+ "at": "2026-12-24T13:21:47+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 1,
  "current": {
   "title": "Airbag enche",
-  "stage": "roteiro",
-  "note": "Reescrever",
-  "why": "Roteiro voltou para reescrita"
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
@@ -21,7 +21,7 @@
    "why": "E-mail enviado hoje às 09:31"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -35,7 +35,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 86%, 73 GB livres; limpe caches uv/npm"
+   "texto": "C: em 85%, 76 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
