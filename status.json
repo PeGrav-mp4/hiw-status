@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T18:15:47+00:00",
+ "at": "2026-12-24T18:26:08+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Soluco garganta",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [
   {
@@ -38,16 +38,16 @@
  "last": "Produção: Vídeo do soluço pronto: soluco-diafragma em pixel art, 29 s, ready, aguardando o e-mail do n8n; voz ",
  "lastAt": "2026-12-24T11:22:31-03:00",
  "headline": "Meta batida: 3 hoje",
- "now": "Revisor conferindo 1 vídeo",
- "next": "Aprovado, sai por e-mail",
- "tone": "work",
+ "now": "1 vídeo pronto p/ e-mail",
+ "next": "E-mail sai em até 10 min",
+ "tone": "ok",
  "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 86%, 74 GB livres; limpe caches uv/npm"
+   "texto": "C: em 85%, 74 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
