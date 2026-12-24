@@ -1,17 +1,17 @@
 {
- "at": "2026-12-24T13:21:47+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-24T13:30:24+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
- "fixing": true,
+ "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 1,
  "current": {
   "title": "Airbag enche",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "stage": "revisao",
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [
   {
@@ -21,21 +21,21 @@
    "why": "E-mail enviado hoje às 09:31"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo os escolhidos",
- "now": "Claude trabalhando agora",
- "next": "Resposta aqui quando acabar",
- "tone": "work",
- "waiting": "Airbag enche",
+ "last": "Produção: Vídeo airbag-enche pronto: 3D com 29,7 s, revisões aprovadas e status ready, falta só o e-mail do n8",
+ "lastAt": "2026-12-24T10:30:24-03:00",
+ "headline": "1 de 2 enviados hoje",
+ "now": "Pedido feito: Vídeo airbag-enche pronto: 3D com 29,7 s,",
+ "next": "E-mail sai em até 10 min",
+ "tone": "ok",
+ "waiting": "vazia",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 85%, 76 GB livres; limpe caches uv/npm"
+   "texto": "C: em 85%, 74 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
