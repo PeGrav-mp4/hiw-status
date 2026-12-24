@@ -1,45 +1,26 @@
 {
- "at": "2026-12-24T02:52:31+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-24T03:02:45+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 3,
+ "doneToday": 0,
  "current": {
   "title": "Serra que para",
   "stage": "roteiro",
   "note": "Checando fatos",
   "why": "Roteiro novo · checando fatos"
  },
- "queue": [
-  {
-   "title": "Cor dos fogos",
-   "stage": "enviado",
-   "note": "Enviado 15:32",
-   "why": "E-mail enviado hoje às 15:32"
-  },
-  {
-   "title": "Pontos na pele",
-   "stage": "enviado",
-   "note": "Enviado 23:10",
-   "why": "E-mail enviado hoje às 23:10"
-  },
-  {
-   "title": "Tema 202612231035 1",
-   "stage": "enviado",
-   "note": "Enviado 16:20",
-   "why": "E-mail enviado hoje às 16:20"
-  }
- ],
+ "queue": [],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: O roteiro de serra-que-para está pronto, mas os fatos ainda não foram aprovados e a voz fica para am",
  "lastAt": "2026-12-23T23:13:26-03:00",
- "headline": "Meta batida: 3 hoje",
+ "headline": "0 de 2 enviados hoje",
  "now": "Pedido feito: O roteiro de serra-que-para está pronto,",
- "next": "Monta amanhã 04:30",
+ "next": "Monta hoje 04:30",
  "tone": "idle",
  "waiting": "Serra que para",
  "pendencias": [
