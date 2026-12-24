@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:51:16+00:00",
+ "at": "2026-12-24T13:01:26+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Airbag enche",
   "stage": "roteiro",
-  "note": "Checando fatos",
-  "why": "Roteiro novo · checando fatos"
+  "note": "Reescrever",
+  "why": "Roteiro voltou para reescrita"
  },
  "queue": [
   {
