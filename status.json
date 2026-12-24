@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T01:24:24+00:00",
+ "at": "2026-12-24T01:25:25+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,10 +8,10 @@
  "goal": 2,
  "doneToday": 2,
  "current": {
-  "title": "Tema 202612232224 1",
+  "title": "Pontos na pele",
   "stage": "roteiro",
-  "note": "Produzindo já",
-  "why": "Escolhido por você · produzindo agora"
+  "note": "Checando fatos",
+  "why": "Roteiro novo · checando fatos"
  },
  "queue": [
   {
@@ -31,17 +31,12 @@
  "n8n": true,
  "last": "",
  "lastAt": null,
- "headline": "Escolha 1 roteiro",
- "now": "Seu tema entrou em pixel art: escolha mais 1",
- "next": "Escolha no widget grande",
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Tema 202612232224 1",
+ "waiting": "Pontos na pele",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 1 roteiro",
-   "texto": "Seu tema entrou em pixel art: escolha mais 1"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -50,45 +45,14 @@
   }
  ],
  "temas": {
-  "aberto": true,
-  "fila": 0
+  "aberto": false,
+  "fila": 1
  },
  "escolha": {
-  "fase": "escolher",
-  "lote": "20261223-2200",
-  "need": 1,
-  "aviso": "Seu tema entrou em pixel art: escolha mais 1",
-  "itens": [
-   {
-    "id": "arrepio-na-musica",
-    "titulo": "Quando você sente arrepio ouvindo música...",
-    "resumo": "Por que uma música dá arrepio e o que o corpo herdou do frio.",
-    "formato": "susto"
-   },
-   {
-    "id": "bocejo-contagioso",
-    "titulo": "Bocejar não é sono nenhum.",
-    "resumo": "Por que o bocejo pega dos outros e o que ele faz pelo cérebro",
-    "formato": "polemica"
-   },
-   {
-    "id": "cheiro-de-chuva",
-    "titulo": "Chuva não tem cheiro nenhum.",
-    "resumo": "De onde vem o cheiro de terra molhada que o nariz sente antes da chuva.",
-    "formato": "polemica"
-   },
-   {
-    "id": "furo-da-tampa-caneta",
-    "titulo": "Por que a tampa da caneta tem furo?",
-    "resumo": "O furinho na tampa da caneta existe para salvar quem a engole.",
-    "formato": "susto"
-   },
-   {
-    "id": "soluco-sem-fim",
-    "titulo": "Soluço se cura com susto e água.",
-    "resumo": "Por que o soluço vem do nada e como o corpo faz esse 'hic'?",
-    "formato": "polemica"
-   }
-  ]
+  "fase": null,
+  "lote": null,
+  "need": 2,
+  "aviso": "",
+  "itens": []
  }
 }
