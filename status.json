@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T01:25:25+00:00",
+ "at": "2026-12-24T01:35:36+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 2,
  "current": {
   "title": "Pontos na pele",
-  "stage": "roteiro",
-  "note": "Checando fatos",
-  "why": "Roteiro novo · checando fatos"
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
@@ -27,7 +27,7 @@
    "why": "E-mail enviado hoje às 16:20"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
