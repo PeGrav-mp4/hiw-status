@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T04:12:52+00:00",
+ "at": "2026-12-24T04:23:16+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -10,8 +10,8 @@
  "current": {
   "title": "Serra que para",
   "stage": "roteiro",
-  "note": "Checando fatos",
-  "why": "Roteiro novo · checando fatos"
+  "note": "Reescrever",
+  "why": "Roteiro voltou para reescrita"
  },
  "queue": [],
  "inQueue": 0,
@@ -19,7 +19,7 @@
  "last": "Produção: O roteiro de serra-que-para está pronto, mas os fatos ainda não foram aprovados e a voz fica para am",
  "lastAt": "2026-12-23T23:13:26-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Pedido feito: O roteiro de serra-que-para está pronto,",
+ "now": "Reescrever 1 roteiro",
  "next": "Monta hoje 04:30",
  "tone": "idle",
  "waiting": "Serra que para",
