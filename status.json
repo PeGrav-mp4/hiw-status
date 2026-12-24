@@ -1,27 +1,29 @@
 {
- "at": "2026-12-24T12:29:44+00:00",
- "state": "running",
- "note": "Produzindo",
- "running": true,
+ "at": "2026-12-24T12:39:57+00:00",
+ "state": "stopped",
+ "note": "Nada em produção",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
- "current": {
-  "title": "Serra que para",
-  "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
- },
- "queue": [],
+ "doneToday": 1,
+ "current": null,
+ "queue": [
+  {
+   "title": "Serra que para",
+   "stage": "enviado",
+   "note": "Enviado 09:31",
+   "why": "E-mail enviado hoje às 09:31"
+  }
+ ],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: O roteiro de serra-que-para está pronto, mas os fatos ainda não foram aprovados e a voz fica para am",
  "lastAt": "2026-12-23T23:13:26-03:00",
- "headline": "0 de 2 enviados hoje",
- "now": "1 vídeo pronto p/ e-mail",
- "next": "E-mail sai em até 10 min",
- "tone": "ok",
+ "headline": "1 de 2 enviados hoje",
+ "now": "Nada rodando agora",
+ "next": "5 ideias às 22h",
+ "tone": "idle",
  "waiting": "vazia",
  "pendencias": [
   {
