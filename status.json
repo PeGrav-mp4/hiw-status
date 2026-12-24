@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T04:23:16+00:00",
+ "at": "2026-12-24T04:33:28+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -9,21 +9,26 @@
  "doneToday": 0,
  "current": {
   "title": "Serra que para",
-  "stage": "roteiro",
-  "note": "Reescrever",
-  "why": "Roteiro voltou para reescrita"
+  "stage": "revisao",
+  "note": "Bloqueado",
+  "why": "Reprovado (fatos): e, junto da borda dela, o cartucho do freio, com a mola e o bloco de alumínio virado para a"
  },
  "queue": [],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: O roteiro de serra-que-para está pronto, mas os fatos ainda não foram aprovados e a voz fica para am",
  "lastAt": "2026-12-23T23:13:26-03:00",
- "headline": "0 de 2 enviados hoje",
- "now": "Reescrever 1 roteiro",
- "next": "Monta hoje 04:30",
- "tone": "idle",
- "waiting": "Serra que para",
+ "headline": "Vídeo bloqueado",
+ "now": "Serra que para",
+ "next": "Espera você decidir no Claude",
+ "tone": "error",
+ "waiting": "vazia",
  "pendencias": [
+  {
+   "tipo": "erro",
+   "titulo": "Vídeo bloqueado",
+   "texto": "serra-que-para (fatos): e, junto da borda dela, o cartucho do freio, com a mola e o bloco de alumínio virado para a bord"
+  },
   {
    "tipo": "erro",
    "code": "disco_85",
