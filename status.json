@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T01:00:52+00:00",
+ "at": "2026-12-25T01:01:09+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": true,
@@ -49,12 +49,17 @@
  "n8n": true,
  "last": "Propostas: Criei a branch propostas/20261224-2200 com 5 ideias em um commit (3 polêmica, 2 susto), sem push.",
  "lastAt": "2026-12-24T22:00:52-03:00",
- "headline": "Pedindo 5 ideias",
+ "headline": "Escolha 2 roteiros",
  "now": "Pedido feito: Criei a branch propostas/20261224-2200",
- "next": "Escolha 2 ou escreva o seu",
+ "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Amendoim na terra, Raspar pelo grosso",
  "pendencias": [
+  {
+   "tipo": "escolha",
+   "titulo": "Escolha 2 roteiros",
+   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
+  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -63,14 +68,45 @@
   }
  ],
  "temas": {
-  "aberto": false,
+  "aberto": true,
   "fila": 0
  },
  "escolha": {
-  "fase": "pedindo",
+  "fase": "escolher",
   "lote": "20261224-2200",
   "need": 2,
   "aviso": "",
-  "itens": []
+  "itens": [
+   {
+    "id": "bocejo-oxigenio",
+    "titulo": "Bocejar é sinal de falta de oxigênio.",
+    "resumo": "Bocejo não traz oxigênio: o que esfria o cérebro é o ar e o sangue",
+    "formato": "polemica"
+   },
+   {
+    "id": "cabelo-molhado",
+    "titulo": "Sair de cabelo molhado dá gripe.",
+    "resumo": "Gripe vem de vírus, não de cabelo molhado; o frio só ajuda o vírus",
+    "formato": "polemica"
+   },
+   {
+    "id": "dedo-enrugado",
+    "titulo": "Dedo enrugado no banho é a pele absorvendo água.",
+    "resumo": "Dedo enruga no banho por reflexo dos nervos, não porque a pele encharca",
+    "formato": "polemica"
+   },
+   {
+    "id": "janela-aviao-furo",
+    "titulo": "Por que a janela do avião tem um furinho?",
+    "resumo": "O furinho equilibra a pressão e protege o vidro, e tira a névoa",
+    "formato": "susto"
+   },
+   {
+    "id": "tampa-caneta-furo",
+    "titulo": "Por que a tampa da caneta tem furinho?",
+    "resumo": "O furo deixa o ar passar se alguém engolir a tampa, e evita sufocar",
+    "formato": "susto"
+   }
+  ]
  }
 }
