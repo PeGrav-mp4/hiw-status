@@ -1,25 +1,19 @@
 {
- "at": "2026-12-25T10:49:46+00:00",
- "state": "running",
- "note": "Produzindo",
- "running": true,
+ "at": "2026-12-25T10:55:54+00:00",
+ "state": "stopped",
+ "note": "Nada em produção",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 0,
+ "doneToday": 1,
  "current": {
-  "title": "Raspar pelo grosso",
-  "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
+  "title": "Amendoim na terra",
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
-  {
-   "title": "Amendoim na terra",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
   {
    "title": "Cabelo molhado",
    "stage": "roteiro",
@@ -31,23 +25,29 @@
    "stage": "roteiro",
    "note": "Checando fatos",
    "why": "Roteiro novo · checando fatos"
+  },
+  {
+   "title": "Raspar pelo grosso",
+   "stage": "enviado",
+   "note": "Enviado 07:50",
+   "why": "E-mail enviado hoje às 07:50"
   }
  ],
  "inQueue": 1,
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
- "headline": "0 de 2 enviados hoje",
+ "headline": "1 de 2 enviados hoje",
  "now": "Pedido feito: Travou por falta de voz (cota do Gemini);",
- "next": "E-mail sai em até 10 min",
- "tone": "ok",
+ "next": "Monta 1 vídeo amanhã 04:30",
+ "tone": "idle",
  "waiting": "Amendoim na terra, Cabelo molhado, Tampa caneta furo",
  "pendencias": [
   {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 86%, 73 GB livres; limpe caches uv/npm"
+   "texto": "C: em 86%, 74 GB livres; limpe caches uv/npm"
   }
  ],
  "temas": {
