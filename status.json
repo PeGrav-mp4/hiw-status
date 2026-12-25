@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T00:36:35+00:00",
+ "at": "2026-12-25T00:46:42+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,17 +8,17 @@
  "goal": 2,
  "doneToday": 4,
  "current": {
-  "title": "Raspar pelo grosso",
+  "title": "Amendoim na terra",
   "stage": "fatos",
   "note": "Monta 04:30",
   "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
-   "title": "Tema 202612242136 1",
-   "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "title": "Raspar pelo grosso",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Airbag enche",
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 16:01"
   }
  ],
- "inQueue": 1,
+ "inQueue": 2,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -53,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Raspar pelo grosso, Tema 202612242136 1",
+ "waiting": "Amendoim na terra, Raspar pelo grosso",
  "pendencias": [
   {
    "tipo": "erro",
