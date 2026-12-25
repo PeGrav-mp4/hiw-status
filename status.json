@@ -1,9 +1,9 @@
 {
- "at": "2026-12-25T00:36:16+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-25T00:36:32+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 4,
@@ -14,6 +14,12 @@
   "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
+  {
+   "title": "Tema 202612242136 1",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
   {
    "title": "Airbag enche",
    "stage": "enviado",
@@ -41,13 +47,13 @@
  ],
  "inQueue": 1,
  "n8n": true,
- "last": "Produção: Roteiro, fatos e prévia do raspar-pelo-grosso prontos; a voz fica para amanhã (cota reservada, crf_v",
- "lastAt": "2026-12-24T21:36:16-03:00",
- "headline": "Meta batida: 4 hoje",
- "now": "Pedido feito: Roteiro, fatos e prévia do",
- "next": "Monta 1 vídeo amanhã 04:30",
- "tone": "ok",
- "waiting": "Raspar pelo grosso",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
+ "tone": "work",
+ "waiting": "Raspar pelo grosso, Tema 202612242136 1",
  "pendencias": [
   {
    "tipo": "erro",
@@ -58,7 +64,7 @@
  ],
  "temas": {
   "aberto": false,
-  "fila": 1
+  "fila": 0
  },
  "escolha": {
   "fase": null,
