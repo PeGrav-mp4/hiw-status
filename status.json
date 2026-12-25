@@ -1,21 +1,21 @@
 {
- "at": "2026-12-25T11:57:17+00:00",
- "state": "stopped",
- "note": "Nada em produção",
- "running": false,
+ "at": "2026-12-25T12:07:39+00:00",
+ "state": "running",
+ "note": "Produzindo",
+ "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
  "doneToday": 1,
  "current": {
-  "title": "Amendoim na terra",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "title": "Mosquito antes",
+  "stage": "revisao",
+  "note": "Espera seu ok",
+  "why": "Pronto · o e-mail espera o seu ok"
  },
  "queue": [
   {
-   "title": "Mosquito antes",
+   "title": "Amendoim na terra",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
@@ -25,6 +25,12 @@
    "stage": "roteiro",
    "note": "Checando fatos",
    "why": "Roteiro novo · checando fatos"
+  },
+  {
+   "title": "Mosquito depois",
+   "stage": "roteiro",
+   "note": "Reescrever",
+   "why": "Roteiro voltou para reescrita"
   },
   {
    "title": "Tampa caneta furo",
@@ -39,15 +45,15 @@
    "why": "E-mail enviado hoje às 07:50"
   }
  ],
- "inQueue": 2,
+ "inQueue": 1,
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
  "headline": "1 de 2 enviados hoje",
  "now": "Pedido feito: Travou por falta de voz (cota do Gemini);",
- "next": "Monta 2 vídeos amanhã 04:30",
- "tone": "idle",
- "waiting": "Amendoim na terra, Mosquito antes, Cabelo molhado, Tampa caneta furo",
+ "next": "Aprovado, sai por e-mail",
+ "tone": "work",
+ "waiting": "Amendoim na terra, Cabelo molhado, Mosquito depois, Tampa caneta furo",
  "pendencias": [
   {
    "tipo": "erro",
