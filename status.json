@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T03:47:20+00:00",
+ "at": "2026-12-25T03:47:54+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -23,14 +23,14 @@
   {
    "title": "Cabelo molhado",
    "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "note": "Checando fatos",
+   "why": "Roteiro novo · checando fatos"
   },
   {
    "title": "Tampa caneta furo",
    "stage": "roteiro",
-   "note": "Produzindo já",
-   "why": "Escolhido por você · produzindo agora"
+   "note": "Checando fatos",
+   "why": "Roteiro novo · checando fatos"
   }
  ],
  "inQueue": 2,
@@ -55,8 +55,8 @@
   "fila": 0
  },
  "escolha": {
-  "fase": "produzindo",
-  "lote": "20261224-2200",
+  "fase": null,
+  "lote": null,
   "need": 2,
   "aviso": "",
   "itens": []
