@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T12:07:39+00:00",
+ "at": "2026-12-25T17:52:46+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -21,16 +21,16 @@
    "why": "Fatos ok · monta amanhã 04:30"
   },
   {
+   "title": "Mosquito depois",
+   "stage": "fatos",
+   "note": "Monta 04:30",
+   "why": "Fatos ok · monta amanhã 04:30"
+  },
+  {
    "title": "Cabelo molhado",
    "stage": "roteiro",
    "note": "Checando fatos",
    "why": "Roteiro novo · checando fatos"
-  },
-  {
-   "title": "Mosquito depois",
-   "stage": "roteiro",
-   "note": "Reescrever",
-   "why": "Roteiro voltou para reescrita"
   },
   {
    "title": "Tampa caneta furo",
@@ -45,15 +45,15 @@
    "why": "E-mail enviado hoje às 07:50"
   }
  ],
- "inQueue": 1,
+ "inQueue": 2,
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
  "headline": "1 de 2 enviados hoje",
- "now": "Pedido feito: Travou por falta de voz (cota do Gemini);",
+ "now": "Revisor conferindo 1 vídeo",
  "next": "Aprovado, sai por e-mail",
  "tone": "work",
- "waiting": "Amendoim na terra, Cabelo molhado, Mosquito depois, Tampa caneta furo",
+ "waiting": "Amendoim na terra, Mosquito depois, Cabelo molhado, Tampa caneta furo",
  "pendencias": [
   {
    "tipo": "erro",
