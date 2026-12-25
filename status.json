@@ -1,48 +1,24 @@
 {
- "at": "2026-12-25T02:53:12+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-25T03:03:23+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 4,
+ "doneToday": 0,
  "current": {
   "title": "Amendoim na terra",
   "stage": "fatos",
   "note": "Monta 04:30",
-  "why": "Fatos ok · monta amanhã 04:30"
+  "why": "Fatos ok · monta hoje 04:30"
  },
  "queue": [
   {
    "title": "Raspar pelo grosso",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Airbag enche",
-   "stage": "enviado",
-   "note": "Enviado 10:41",
-   "why": "E-mail enviado hoje às 10:41"
-  },
-  {
-   "title": "Serra que para",
-   "stage": "enviado",
-   "note": "Enviado 09:31",
-   "why": "E-mail enviado hoje às 09:31"
-  },
-  {
-   "title": "Soluco diafragma",
-   "stage": "enviado",
-   "note": "Enviado 11:30",
-   "why": "E-mail enviado hoje às 11:30"
-  },
-  {
-   "title": "Soluco garganta",
-   "stage": "enviado",
-   "note": "Enviado 16:01",
-   "why": "E-mail enviado hoje às 16:01"
+   "why": "Fatos ok · monta hoje 04:30"
   }
  ],
  "inQueue": 2,
@@ -50,7 +26,7 @@
  "last": "Propostas: Criei a branch propostas/20261224-2200 com 5 ideias em um commit (3 polêmica, 2 susto), sem push.",
  "lastAt": "2026-12-24T22:00:52-03:00",
  "headline": "Escolha 2 roteiros",
- "now": "Pedido feito: Criei a branch propostas/20261224-2200",
+ "now": "5 roteiros esperando você",
  "next": "Escolha no widget grande",
  "tone": "work",
  "waiting": "Amendoim na terra, Raspar pelo grosso",
