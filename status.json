@@ -1,13 +1,18 @@
 {
- "at": "2026-12-25T00:04:24+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-25T00:12:35+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 4,
- "current": null,
+ "current": {
+  "title": "Tema 202612242112 1",
+  "stage": "roteiro",
+  "note": "Produzindo já",
+  "why": "Escolhido por você · produzindo agora"
+ },
  "queue": [
   {
    "title": "Airbag enche",
@@ -36,13 +41,13 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Produção: Vídeo do soluço pronto: soluco-diafragma em pixel art, 29 s, ready, aguardando o e-mail do n8n; voz ",
- "lastAt": "2026-12-24T11:22:31-03:00",
- "headline": "Meta batida: 4 hoje",
- "now": "Nada rodando agora",
- "next": "5 ideias às 22h",
- "tone": "ok",
- "waiting": "vazia",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
+ "tone": "work",
+ "waiting": "Tema 202612242112 1",
  "pendencias": [
   {
    "tipo": "erro",
