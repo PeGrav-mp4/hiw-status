@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T07:21:55+00:00",
+ "at": "2026-12-25T07:32:05+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -11,14 +11,14 @@
   "title": "Amendoim na terra",
   "stage": "fatos",
   "note": "Monta 04:30",
-  "why": "Fatos ok · monta hoje 04:30"
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
    "title": "Raspar pelo grosso",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
+   "why": "Fatos ok · monta amanhã 04:30"
   },
   {
    "title": "Cabelo molhado",
@@ -39,7 +39,7 @@
  "lastAt": "2026-12-25T00:47:01-03:00",
  "headline": "0 de 2 enviados hoje",
  "now": "Nada rodando agora",
- "next": "Monta 2 vídeos hoje 04:30",
+ "next": "Monta 2 vídeos amanhã 04:30",
  "tone": "idle",
  "waiting": "Amendoim na terra, Raspar pelo grosso, Cabelo molhado, Tampa caneta furo",
  "pendencias": [
