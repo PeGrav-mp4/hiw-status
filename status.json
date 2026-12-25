@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T00:12:37+00:00",
+ "at": "2026-12-25T00:22:45+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -8,10 +8,10 @@
  "goal": 2,
  "doneToday": 4,
  "current": {
-  "title": "Tema 202612242112 1",
-  "stage": "roteiro",
-  "note": "Produzindo já",
-  "why": "Escolhido por você · produzindo agora"
+  "title": "Raspar pelo grosso",
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta amanhã 04:30"
  },
  "queue": [
   {
@@ -39,7 +39,7 @@
    "why": "E-mail enviado hoje às 16:01"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -47,7 +47,7 @@
  "now": "Claude trabalhando agora",
  "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Tema 202612242112 1",
+ "waiting": "Raspar pelo grosso",
  "pendencias": [
   {
    "tipo": "erro",
@@ -58,7 +58,7 @@
  ],
  "temas": {
   "aberto": false,
-  "fila": 0
+  "fila": 1
  },
  "escolha": {
   "fase": null,
