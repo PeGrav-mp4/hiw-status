@@ -1,9 +1,9 @@
 {
- "at": "2026-12-25T03:44:10+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-25T03:44:43+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
  "running": true,
- "fixing": false,
+ "fixing": true,
  "error": "",
  "goal": 2,
  "doneToday": 0,
@@ -19,23 +19,30 @@
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta hoje 04:30"
+  },
+  {
+   "title": "Cabelo molhado",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
+  },
+  {
+   "title": "Tampa caneta furo",
+   "stage": "roteiro",
+   "note": "Produzindo já",
+   "why": "Escolhido por você · produzindo agora"
   }
  ],
  "inQueue": 2,
  "n8n": true,
- "last": "Propostas: Criei a branch propostas/20261224-2200 com 5 ideias em um commit (3 polêmica, 2 susto), sem push.",
- "lastAt": "2026-12-24T22:00:52-03:00",
- "headline": "Escolha 2 roteiros",
- "now": "5 roteiros esperando você",
- "next": "Escolha no widget grande",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo os escolhidos",
+ "now": "Claude trabalhando agora",
+ "next": "Resposta aqui quando acabar",
  "tone": "work",
- "waiting": "Amendoim na terra, Raspar pelo grosso",
+ "waiting": "Amendoim na terra, Raspar pelo grosso, Cabelo molhado, Tampa caneta furo",
  "pendencias": [
-  {
-   "tipo": "escolha",
-   "titulo": "Escolha 2 roteiros",
-   "texto": "5 ideias, ou o seu pelo Atalho Tema CRF"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
@@ -44,45 +51,14 @@
   }
  ],
  "temas": {
-  "aberto": true,
+  "aberto": false,
   "fila": 0
  },
  "escolha": {
-  "fase": "escolher",
+  "fase": "produzindo",
   "lote": "20261224-2200",
   "need": 2,
   "aviso": "",
-  "itens": [
-   {
-    "id": "bocejo-oxigenio",
-    "titulo": "Bocejar é sinal de falta de oxigênio.",
-    "resumo": "Bocejo não traz oxigênio: o que esfria o cérebro é o ar e o sangue",
-    "formato": "polemica"
-   },
-   {
-    "id": "cabelo-molhado",
-    "titulo": "Sair de cabelo molhado dá gripe.",
-    "resumo": "Gripe vem de vírus, não de cabelo molhado; o frio só ajuda o vírus",
-    "formato": "polemica"
-   },
-   {
-    "id": "dedo-enrugado",
-    "titulo": "Dedo enrugado no banho é a pele absorvendo água.",
-    "resumo": "Dedo enruga no banho por reflexo dos nervos, não porque a pele encharca",
-    "formato": "polemica"
-   },
-   {
-    "id": "janela-aviao-furo",
-    "titulo": "Por que a janela do avião tem um furinho?",
-    "resumo": "O furinho equilibra a pressão e protege o vidro, e tira a névoa",
-    "formato": "susto"
-   },
-   {
-    "id": "tampa-caneta-furo",
-    "titulo": "Por que a tampa da caneta tem furinho?",
-    "resumo": "O furo deixa o ar passar se alguém engolir a tampa, e evita sufocar",
-    "formato": "susto"
-   }
-  ]
+  "itens": []
  }
 }
