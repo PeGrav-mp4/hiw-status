@@ -1,7 +1,7 @@
 {
- "at": "2026-12-26T08:41:25+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-26T08:43:31+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
@@ -9,20 +9,20 @@
  "doneToday": 0,
  "current": {
   "title": "Por que a abelha morre depois de picar",
-  "stage": "fatos",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "stage": "revisao",
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
- "next": "O vídeo vai pro seu e-mail",
- "tone": "work",
- "waiting": "Por que a abelha morre depois de picar",
+ "last": "Produção: Vídeo da abelha renderizado e pronto para o e-mail: voz 1 de 8, checklist liberado, céu trocado para",
+ "lastAt": "2026-12-26T05:43:31-03:00",
+ "headline": "0 de 1 enviados hoje",
+ "now": "Pedido feito: Vídeo da abelha renderizado e pronto para",
+ "next": "E-mail sai em até 10 min",
+ "tone": "ok",
+ "waiting": "vazia",
  "prontos": [
   {
    "title": "Mosquito agulhas",
