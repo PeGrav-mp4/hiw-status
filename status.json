@@ -1,25 +1,19 @@
 {
- "at": "2026-12-26T02:48:24+00:00",
- "state": "running",
- "note": "Produzindo",
+ "at": "2026-12-26T02:58:35+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 1,
+ "doneToday": 2,
  "current": {
-  "title": "Mosquito agulhas",
+  "title": "Mosquito antes",
   "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
+  "note": "Espera seu ok",
+  "why": "Pronto · o e-mail espera o seu ok"
  },
  "queue": [
-  {
-   "title": "Mosquito antes",
-   "stage": "revisao",
-   "note": "Espera seu ok",
-   "why": "Pronto · o e-mail espera o seu ok"
-  },
   {
    "title": "Mosquito depois",
    "stage": "revisao",
@@ -45,6 +39,12 @@
    "why": "Roteiro novo · checando fatos"
   },
   {
+   "title": "Mosquito agulhas",
+   "stage": "enviado",
+   "note": "Enviado 23:51",
+   "why": "E-mail enviado hoje às 23:51"
+  },
+  {
    "title": "Raspar pelo grosso",
    "stage": "enviado",
    "note": "Enviado 07:50",
@@ -55,7 +55,7 @@
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
- "headline": "1 de 2 enviados hoje",
+ "headline": "Meta batida: 2 hoje",
  "now": "Revisor conferindo 2 vídeos",
  "next": "Aprovado, sai por e-mail",
  "tone": "work",
