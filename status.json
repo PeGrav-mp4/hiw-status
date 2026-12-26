@@ -1,26 +1,28 @@
 {
- "at": "2026-12-26T08:44:04+00:00",
- "state": "running",
- "note": "Produzindo",
- "running": true,
+ "at": "2026-12-26T08:54:15+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
- "doneToday": 0,
- "current": {
-  "title": "Por que a abelha morre depois de picar",
-  "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
- },
- "queue": [],
+ "doneToday": 1,
+ "current": null,
+ "queue": [
+  {
+   "title": "Por que a abelha morre depois de picar",
+   "stage": "enviado",
+   "note": "Enviado 05:51",
+   "why": "E-mail enviado hoje às 05:51"
+  }
+ ],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: Vídeo da abelha renderizado e pronto para o e-mail: voz 1 de 8, checklist liberado, céu trocado para",
  "lastAt": "2026-12-26T05:43:31-03:00",
- "headline": "0 de 1 enviados hoje",
+ "headline": "Meta batida: 1 hoje",
  "now": "Pedido feito: Vídeo da abelha renderizado e pronto para",
- "next": "E-mail sai em até 10 min",
+ "next": "Mande o tema pelo Atalho",
  "tone": "ok",
  "waiting": "vazia",
  "prontos": [
