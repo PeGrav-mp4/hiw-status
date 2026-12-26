@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T03:18:56+00:00",
+ "at": "2026-12-26T03:29:09+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -8,24 +8,12 @@
  "goal": 2,
  "doneToday": 0,
  "current": {
-  "title": "Mosquito antes",
-  "stage": "revisao",
-  "note": "Espera seu ok",
-  "why": "Pronto · o e-mail espera o seu ok"
+  "title": "Amendoim na terra",
+  "stage": "fatos",
+  "note": "Monta 04:30",
+  "why": "Fatos ok · monta hoje 04:30"
  },
  "queue": [
-  {
-   "title": "Mosquito depois",
-   "stage": "revisao",
-   "note": "Espera seu ok",
-   "why": "Pronto · o e-mail espera o seu ok"
-  },
-  {
-   "title": "Amendoim na terra",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta hoje 04:30"
-  },
   {
    "title": "Cabelo molhado",
    "stage": "roteiro",
@@ -44,9 +32,9 @@
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
  "headline": "0 de 2 enviados hoje",
- "now": "Revisor conferindo 2 vídeos",
- "next": "Aprovado, sai por e-mail",
- "tone": "work",
+ "now": "Nada rodando agora",
+ "next": "Monta 1 vídeo hoje 04:30",
+ "tone": "idle",
  "waiting": "Amendoim na terra, Cabelo molhado, Tampa caneta furo",
  "pendencias": [
   {
