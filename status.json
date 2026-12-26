@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T02:38:10+00:00",
+ "at": "2026-12-26T02:48:24+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
@@ -8,12 +8,18 @@
  "goal": 2,
  "doneToday": 1,
  "current": {
-  "title": "Mosquito antes",
+  "title": "Mosquito agulhas",
   "stage": "revisao",
-  "note": "Espera seu ok",
-  "why": "Pronto · o e-mail espera o seu ok"
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [
+  {
+   "title": "Mosquito antes",
+   "stage": "revisao",
+   "note": "Espera seu ok",
+   "why": "Pronto · o e-mail espera o seu ok"
+  },
   {
    "title": "Mosquito depois",
    "stage": "revisao",
@@ -22,12 +28,6 @@
   },
   {
    "title": "Amendoim na terra",
-   "stage": "fatos",
-   "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
-  },
-  {
-   "title": "Mosquito agulhas",
    "stage": "fatos",
    "note": "Monta 04:30",
    "why": "Fatos ok · monta amanhã 04:30"
@@ -51,7 +51,7 @@
    "why": "E-mail enviado hoje às 07:50"
   }
  ],
- "inQueue": 2,
+ "inQueue": 1,
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
@@ -59,7 +59,7 @@
  "now": "Revisor conferindo 2 vídeos",
  "next": "Aprovado, sai por e-mail",
  "tone": "work",
- "waiting": "Amendoim na terra, Mosquito agulhas, Cabelo molhado, Tampa caneta furo",
+ "waiting": "Amendoim na terra, Cabelo molhado, Tampa caneta furo",
  "pendencias": [
   {
    "tipo": "erro",
