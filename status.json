@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T17:37:42+00:00",
+ "at": "2026-12-26T17:45:51+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": false,
@@ -26,10 +26,10 @@
  "n8n": true,
  "last": "Produção: Vídeo da abelha renderizado e pronto para o e-mail: voz 1 de 8, checklist liberado, céu trocado para",
  "lastAt": "2026-12-26T05:43:31-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Nada em produção",
- "next": "Mande o tema pelo Atalho",
- "tone": "ok",
+ "headline": "Roteiro não entrou",
+ "now": "O Atalho mandou uma mensagem vazia",
+ "next": "Mande de novo pelo Atalho",
+ "tone": "error",
  "waiting": "vazia",
  "prontos": [
   {
