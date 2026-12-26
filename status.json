@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T19:19:09+00:00",
+ "at": "2026-12-26T19:29:31+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": false,
@@ -9,9 +9,9 @@
  "doneToday": 2,
  "current": {
   "title": "O que o vape faz no",
-  "stage": "fatos",
-  "note": "Esperando imagens",
-  "why": "Imagens pedidas · continua quando chegarem"
+  "stage": "roteiro",
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [
   {
@@ -27,7 +27,7 @@
    "why": "E-mail enviado hoje às 05:51"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "Produção: Fatos travados para Pedro decidir (3 cortes) e as 8 imagens estão no lote; o vigia continua quando v",
  "lastAt": "2026-12-26T16:08:30-03:00",
