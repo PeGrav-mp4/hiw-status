@@ -1,8 +1,8 @@
 {
- "at": "2026-12-26T17:57:36+00:00",
- "state": "done",
- "note": "Meta do dia batida",
- "running": false,
+ "at": "2026-12-26T17:57:38+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
  "fixing": false,
  "error": "",
  "goal": 1,
@@ -10,8 +10,8 @@
  "current": {
   "title": "O choque do desfibrilador reinicia o",
   "stage": "roteiro",
-  "note": "Continua às 05h",
-  "why": "Ficou no meio · continua às 05h"
+  "note": "Produzindo já",
+  "why": "Seu pedido · produzindo agora"
  },
  "queue": [
   {
@@ -27,12 +27,12 @@
    "why": "E-mail enviado hoje às 05:51"
   }
  ],
- "inQueue": 1,
+ "inQueue": 0,
  "n8n": true,
- "last": "Produção: Vídeo da abelha renderizado e pronto para o e-mail: voz 1 de 8, checklist liberado, céu trocado para",
- "lastAt": "2026-12-26T05:43:31-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Ficou no meio · continua às 05h",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo seu vídeo",
+ "now": "Claude trabalhando agora",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
  "waiting": "O choque do desfibrilador reinicia o",
