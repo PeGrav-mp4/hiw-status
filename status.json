@@ -1,41 +1,37 @@
 {
- "at": "2026-12-26T03:53:06+00:00",
- "state": "running",
- "note": "Produzindo",
- "running": true,
+ "at": "2026-12-26T03:56:34+00:00",
+ "state": "stopped",
+ "note": "Nada em produção",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
  "doneToday": 0,
- "current": {
-  "title": "Amendoim na terra",
-  "stage": "fatos",
-  "note": "Monta 04:30",
-  "why": "Fatos ok · monta hoje 04:30"
- },
- "queue": [
-  {
-   "title": "Cabelo molhado",
-   "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
-  },
-  {
-   "title": "Tampa caneta furo",
-   "stage": "roteiro",
-   "note": "Checando fatos",
-   "why": "Roteiro novo · checando fatos"
-  }
- ],
- "inQueue": 1,
+ "current": null,
+ "queue": [],
+ "inQueue": 0,
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
  "headline": "0 de 1 enviados hoje",
- "now": "Nada rodando agora",
- "next": "Monta 1 vídeo hoje 04:30",
+ "now": "Nada em produção",
+ "next": "Mande o tema pelo Atalho",
  "tone": "idle",
- "waiting": "Amendoim na terra, Cabelo molhado, Tampa caneta furo",
+ "waiting": "vazia",
+ "prontos": [
+  {
+   "title": "Uma picada, seis agulhas: vídeo do teste do motor de imagem ",
+   "dia": "25/12"
+  },
+  {
+   "title": "Tema: raspar o pelo faz ele nascer mais grosso? (estilo pixe",
+   "dia": "25/12"
+  },
+  {
+   "title": "REFAÇA O SOLUÇO: corpo 3D no Blender com o filtro do camarão",
+   "dia": "24/12"
+  }
+ ],
  "pendencias": [
   {
    "tipo": "erro",
@@ -43,16 +39,5 @@
    "titulo": "Disco quase cheio",
    "texto": "C: em 86%, 71 GB livres; limpe caches uv/npm"
   }
- ],
- "temas": {
-  "aberto": false,
-  "fila": 0
- },
- "escolha": {
-  "fase": null,
-  "lote": null,
-  "need": 2,
-  "aviso": "",
-  "itens": []
- }
+ ]
 }
