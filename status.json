@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T08:31:08+00:00",
+ "at": "2026-12-26T08:41:25+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -9,9 +9,9 @@
  "doneToday": 0,
  "current": {
   "title": "Por que a abelha morre depois de picar",
-  "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "stage": "fatos",
+  "note": "Produzindo já",
+  "why": "Seu pedido · produzindo agora"
  },
  "queue": [],
  "inQueue": 0,
@@ -22,7 +22,7 @@
  "now": "Claude trabalhando agora",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
- "waiting": "vazia",
+ "waiting": "Por que a abelha morre depois de picar",
  "prontos": [
   {
    "title": "Mosquito agulhas",
