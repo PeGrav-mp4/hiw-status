@@ -1,17 +1,17 @@
 {
- "at": "2026-12-26T17:57:38+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
+ "at": "2026-12-26T18:02:44+00:00",
+ "state": "error",
+ "note": "Produção parou",
+ "running": false,
  "fixing": false,
- "error": "",
+ "error": "Produção parou",
  "goal": 1,
  "doneToday": 2,
  "current": {
-  "title": "O choque do desfibrilador reinicia o",
+  "title": "O choque do desfibrilador reinicia o coração?",
   "stage": "roteiro",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [
   {
@@ -27,15 +27,15 @@
    "why": "E-mail enviado hoje às 05:51"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
- "next": "O vídeo vai pro seu e-mail",
- "tone": "work",
- "waiting": "O choque do desfibrilador reinicia o",
+ "last": "Produção: sem resposta",
+ "lastAt": "2026-12-26T15:02:43-03:00",
+ "headline": "Produção parou",
+ "now": "Falhou: sem resposta",
+ "next": "Toque em Consertar p/ retomar",
+ "tone": "error",
+ "waiting": "O choque do desfibrilador reinicia o coração?",
  "prontos": [
   {
    "title": "Mosquito agulhas",
@@ -51,6 +51,12 @@
   }
  ],
  "pendencias": [
+  {
+   "tipo": "parado",
+   "titulo": "Produção parou",
+   "texto": "Falhou: sem resposta",
+   "botao": "Retomar"
+  },
   {
    "tipo": "erro",
    "code": "disco_85",
