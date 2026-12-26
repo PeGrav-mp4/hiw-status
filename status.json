@@ -1,13 +1,18 @@
 {
- "at": "2026-12-26T15:25:28+00:00",
+ "at": "2026-12-26T15:35:58+00:00",
  "state": "done",
  "note": "Meta do dia batida",
- "running": false,
+ "running": true,
  "fixing": false,
  "error": "",
  "goal": 1,
  "doneToday": 1,
- "current": null,
+ "current": {
+  "title": "Por que o gato sempre cai de pé",
+  "stage": "revisao",
+  "note": "Espera seu ok",
+  "why": "Pronto · o e-mail espera o seu ok"
+ },
  "queue": [
   {
    "title": "Por que a abelha morre depois de picar",
@@ -21,9 +26,9 @@
  "last": "Produção: Vídeo da abelha renderizado e pronto para o e-mail: voz 1 de 8, checklist liberado, céu trocado para",
  "lastAt": "2026-12-26T05:43:31-03:00",
  "headline": "Meta batida: 1 hoje",
- "now": "Nada em produção",
- "next": "Mande o tema pelo Atalho",
- "tone": "ok",
+ "now": "Revisor conferindo 1 vídeo",
+ "next": "Aprovado, sai por e-mail",
+ "tone": "work",
  "waiting": "vazia",
  "prontos": [
   {
