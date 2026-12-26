@@ -1,12 +1,12 @@
 {
- "at": "2026-12-26T02:58:35+00:00",
- "state": "done",
- "note": "Meta do dia batida",
+ "at": "2026-12-26T03:08:45+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
  "goal": 2,
- "doneToday": 2,
+ "doneToday": 0,
  "current": {
   "title": "Mosquito antes",
   "stage": "revisao",
@@ -24,7 +24,7 @@
    "title": "Amendoim na terra",
    "stage": "fatos",
    "note": "Monta 04:30",
-   "why": "Fatos ok · monta amanhã 04:30"
+   "why": "Fatos ok · monta hoje 04:30"
   },
   {
    "title": "Cabelo molhado",
@@ -37,25 +37,13 @@
    "stage": "roteiro",
    "note": "Checando fatos",
    "why": "Roteiro novo · checando fatos"
-  },
-  {
-   "title": "Mosquito agulhas",
-   "stage": "enviado",
-   "note": "Enviado 23:51",
-   "why": "E-mail enviado hoje às 23:51"
-  },
-  {
-   "title": "Raspar pelo grosso",
-   "stage": "enviado",
-   "note": "Enviado 07:50",
-   "why": "E-mail enviado hoje às 07:50"
   }
  ],
  "inQueue": 1,
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
- "headline": "Meta batida: 2 hoje",
+ "headline": "0 de 2 enviados hoje",
  "now": "Revisor conferindo 2 vídeos",
  "next": "Aprovado, sai por e-mail",
  "tone": "work",
