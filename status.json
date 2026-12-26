@@ -1,13 +1,18 @@
 {
- "at": "2026-12-26T18:58:44+00:00",
- "state": "done",
- "note": "Meta do dia batida",
- "running": false,
+ "at": "2026-12-26T18:59:48+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
  "fixing": false,
  "error": "",
  "goal": 1,
  "doneToday": 2,
- "current": null,
+ "current": {
+  "title": "O que o vape faz no",
+  "stage": "roteiro",
+  "note": "Produzindo já",
+  "why": "Seu pedido · produzindo agora"
+ },
  "queue": [
   {
    "title": "Por que o gato sempre cai de pé",
@@ -24,13 +29,13 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "Produção: Roteiro do desfibrilador apagado",
- "lastAt": "2026-12-26T15:02:43-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: Roteiro do desfibrilador apagado",
- "next": "Mande o tema pelo Atalho",
- "tone": "ok",
- "waiting": "vazia",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo seu vídeo",
+ "now": "Claude trabalhando agora",
+ "next": "O vídeo vai pro seu e-mail",
+ "tone": "work",
+ "waiting": "O que o vape faz no",
  "prontos": [
   {
    "title": "Mosquito agulhas",
