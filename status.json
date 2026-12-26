@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T04:53:44+00:00",
+ "at": "2026-12-26T04:59:55+00:00",
  "state": "stopped",
  "note": "Nada em produção",
  "running": false,
@@ -10,11 +10,11 @@
  "current": {
   "title": "Por que a abelha morre depois de picar",
   "stage": "fatos",
-  "note": "Esperando imagens",
-  "why": "Imagens pedidas · continua quando chegarem"
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "Produção: Abelha: fatos e 5 peças aprovados; braço e ferrão da vespa refeitos estão no lote, vigia segue ao vo",
  "lastAt": "2026-12-26T01:43:12-03:00",
