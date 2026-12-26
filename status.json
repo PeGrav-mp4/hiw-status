@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T03:39:21+00:00",
+ "at": "2026-12-26T03:42:56+00:00",
  "state": "running",
  "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
- "goal": 2,
+ "goal": 1,
  "doneToday": 0,
  "current": {
   "title": "Amendoim na terra",
@@ -31,7 +31,7 @@
  "n8n": true,
  "last": "Conserto: Travou por falta de voz (cota do Gemini); hoje renovou e o raspar-pelo-grosso ficou pronto para o n8",
  "lastAt": "2026-12-25T07:49:46-03:00",
- "headline": "0 de 2 enviados hoje",
+ "headline": "0 de 1 enviados hoje",
  "now": "Nada rodando agora",
  "next": "Monta 1 vídeo hoje 04:30",
  "tone": "idle",
