@@ -1,17 +1,17 @@
 {
- "at": "2026-12-26T18:59:50+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
+ "at": "2026-12-26T19:08:30+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
  "doneToday": 2,
  "current": {
   "title": "O que o vape faz no",
-  "stage": "roteiro",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "stage": "fatos",
+  "note": "Esperando imagens",
+  "why": "Imagens pedidas · continua quando chegarem"
  },
  "queue": [
   {
@@ -29,10 +29,10 @@
  ],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
+ "last": "Produção: Fatos travados para Pedro decidir (3 cortes) e as 8 imagens estão no lote; o vigia continua quando v",
+ "lastAt": "2026-12-26T16:08:30-03:00",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Pedido feito: Fatos travados para Pedro decidir (3",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
  "waiting": "O que o vape faz no",
