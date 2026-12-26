@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T17:56:01+00:00",
+ "at": "2026-12-26T17:57:36+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": false,
@@ -7,7 +7,12 @@
  "error": "",
  "goal": 1,
  "doneToday": 2,
- "current": null,
+ "current": {
+  "title": "O choque do desfibrilador reinicia o",
+  "stage": "roteiro",
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
+ },
  "queue": [
   {
    "title": "Por que o gato sempre cai de pé",
@@ -22,15 +27,15 @@
    "why": "E-mail enviado hoje às 05:51"
   }
  ],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
  "last": "Produção: Vídeo da abelha renderizado e pronto para o e-mail: voz 1 de 8, checklist liberado, céu trocado para",
  "lastAt": "2026-12-26T05:43:31-03:00",
- "headline": "Roteiro não entrou",
- "now": "O Atalho mandou uma mensagem vazia",
- "next": "Mande de novo pelo Atalho",
- "tone": "error",
- "waiting": "vazia",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Ficou no meio · continua às 05h",
+ "next": "O vídeo vai pro seu e-mail",
+ "tone": "work",
+ "waiting": "O choque do desfibrilador reinicia o",
  "prontos": [
   {
    "title": "Mosquito agulhas",
