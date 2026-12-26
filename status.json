@@ -1,8 +1,8 @@
 {
- "at": "2026-12-26T05:30:12+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
+ "at": "2026-12-26T05:39:30+00:00",
+ "state": "stopped",
+ "note": "Nada em produção",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
@@ -10,16 +10,16 @@
  "current": {
   "title": "Por que a abelha morre depois de picar",
   "stage": "fatos",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [],
- "inQueue": 0,
+ "inQueue": 1,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
+ "last": "Produção: Abelha montada até a prévia muda, fatos aprovados; a voz fica para amanhã, e o vigia continua depois",
+ "lastAt": "2026-12-26T02:39:30-03:00",
+ "headline": "0 de 1 enviados hoje",
+ "now": "Pedido feito: Abelha montada até a prévia muda, fatos",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
  "waiting": "Por que a abelha morre depois de picar",
@@ -42,7 +42,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 86%, 70 GB livres; limpe caches uv/npm"
+   "texto": "C: em 86%, 71 GB livres; limpe caches uv/npm"
   }
  ]
 }
