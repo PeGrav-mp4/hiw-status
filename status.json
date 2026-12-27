@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T16:55:38+00:00",
+ "at": "2026-12-27T17:00:14+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": false,
@@ -7,8 +7,19 @@
  "error": "",
  "goal": 1,
  "doneToday": 1,
- "current": null,
+ "current": {
+  "title": "A panela de pressao pode explodir",
+  "stage": "roteiro",
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
+ },
  "queue": [
+  {
+   "title": "Por que o ovo explode no micro-ondas",
+   "stage": "roteiro",
+   "note": "Na fila",
+   "why": "Roteiro recebido · na fila"
+  },
   {
    "title": "O que o vape faz no",
    "stage": "enviado",
@@ -16,15 +27,15 @@
    "why": "E-mail enviado hoje às 05:41"
   }
  ],
- "inQueue": 0,
+ "inQueue": 2,
  "n8n": true,
  "last": "Produção: Vape renderizado e pronto para o e-mail; a voz só passou depois de eu corrigir a conferência do \"d'á",
  "lastAt": "2026-12-27T05:36:20-03:00",
  "headline": "Meta batida: 1 hoje",
- "now": "Nada em produção",
- "next": "Mande o tema pelo Atalho",
- "tone": "ok",
- "waiting": "vazia",
+ "now": "Ficou no meio · continua às 05h",
+ "next": "O vídeo vai pro seu e-mail",
+ "tone": "work",
+ "waiting": "A panela de pressao pode explodir, Por que o ovo explode no micro-ondas",
  "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
