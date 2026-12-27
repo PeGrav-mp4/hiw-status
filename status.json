@@ -1,53 +1,40 @@
 {
- "at": "2026-12-26T20:03:18+00:00",
- "state": "done",
- "note": "Meta do dia batida",
- "running": false,
+ "at": "2026-12-27T08:35:28+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
  "fixing": false,
  "error": "",
  "goal": 1,
- "doneToday": 2,
+ "doneToday": 0,
  "current": {
   "title": "O que o vape faz no",
-  "stage": "fatos",
-  "note": "Esperando imagens",
-  "why": "Imagens pedidas · continua quando chegarem"
+  "stage": "revisao",
+  "note": "Em revisão",
+  "why": "Montado · revisor conferindo"
  },
- "queue": [
+ "queue": [],
+ "inQueue": 0,
+ "n8n": true,
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo seu vídeo",
+ "now": "Claude trabalhando agora",
+ "next": "O vídeo vai pro seu e-mail",
+ "tone": "work",
+ "waiting": "vazia",
+ "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
-   "stage": "enviado",
-   "note": "Enviado 12:41",
-   "why": "E-mail enviado hoje às 12:41"
+   "dia": "26/12"
   },
   {
    "title": "Por que a abelha morre depois de picar",
-   "stage": "enviado",
-   "note": "Enviado 05:51",
-   "why": "E-mail enviado hoje às 05:51"
-  }
- ],
- "inQueue": 0,
- "n8n": true,
- "last": "Produção: Vape: 5 imagens do 2º lote aprovadas, cérebro aceso vai em código e 3 peças estão no 3º lote; o vigi",
- "lastAt": "2026-12-26T16:52:42-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: Vape: 5 imagens do 2º lote aprovadas,",
- "next": "O vídeo vai pro seu e-mail",
- "tone": "work",
- "waiting": "O que o vape faz no",
- "prontos": [
+   "dia": "26/12"
+  },
   {
    "title": "Mosquito agulhas",
    "dia": "25/12"
-  },
-  {
-   "title": "Raspar pelo grosso",
-   "dia": "25/12"
-  },
-  {
-   "title": "Soluco garganta",
-   "dia": "24/12"
   }
  ],
  "pendencias": [
@@ -55,7 +42,7 @@
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 87%, 68 GB livres; limpe caches uv/npm"
+   "texto": "C: em 87%, 66 GB livres; limpe caches uv/npm"
   }
  ]
 }
