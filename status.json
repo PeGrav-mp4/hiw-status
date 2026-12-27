@@ -1,21 +1,21 @@
 {
- "at": "2026-12-27T22:54:25+00:00",
- "state": "error",
- "note": "Conserto parou",
- "running": false,
+ "at": "2026-12-27T22:54:58+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
  "fixing": false,
- "error": "Conserto parou",
+ "error": "",
  "goal": 1,
  "doneToday": 2,
  "current": {
-  "title": "A panela de pressão pode explodir?",
+  "title": "Como a pedra no rim sai do corpo",
   "stage": "fatos",
-  "note": "Continua às 05h",
-  "why": "Ficou no meio · continua às 05h"
+  "note": "Produzindo já",
+  "why": "Seu pedido · produzindo agora"
  },
  "queue": [
   {
-   "title": "Como a pedra no rim sai do corpo",
+   "title": "A panela de pressão pode explodir?",
    "stage": "fatos",
    "note": "Continua às 05h",
    "why": "Ficou no meio · continua às 05h"
@@ -45,15 +45,15 @@
    "why": "E-mail enviado hoje às 15:21"
   }
  ],
- "inQueue": 4,
+ "inQueue": 3,
  "n8n": true,
- "last": "Conserto: Parou no meio (o notebook ou o vigia reiniciou)",
- "lastAt": "2026-12-27T19:54:24-03:00",
- "headline": "Conserto parou",
- "now": "Falhou: Parou no meio (o notebook ou o vigia reiniciou)",
- "next": "Toque em Consertar p/ retomar",
- "tone": "error",
- "waiting": "A panela de pressão pode explodir?, Como a pedra no rim sai do corpo, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo seu vídeo",
+ "now": "Claude trabalhando agora",
+ "next": "O vídeo vai pro seu e-mail",
+ "tone": "work",
+ "waiting": "Como a pedra no rim sai do corpo, A panela de pressão pode explodir?, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
  "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
@@ -69,12 +69,6 @@
   }
  ],
  "pendencias": [
-  {
-   "tipo": "parado",
-   "titulo": "Conserto parou",
-   "texto": "Falhou: Parou no meio (o notebook ou o vigia reiniciou)",
-   "botao": "Retomar"
-  },
   {
    "tipo": "erro",
    "code": "disco_85",
