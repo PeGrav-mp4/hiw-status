@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T08:35:28+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
+ "at": "2026-12-27T08:36:21+00:00",
+ "state": "running",
+ "note": "Produzindo",
  "running": true,
  "fixing": false,
  "error": "",
@@ -10,18 +10,18 @@
  "current": {
   "title": "O que o vape faz no",
   "stage": "revisao",
-  "note": "Em revisão",
-  "why": "Montado · revisor conferindo"
+  "note": "E-mail em até 10 min",
+  "why": "Pronto · e-mail sai em até 10 min"
  },
  "queue": [],
  "inQueue": 0,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
- "next": "O vídeo vai pro seu e-mail",
- "tone": "work",
+ "last": "Produção: Vape renderizado e pronto para o e-mail; a voz só passou depois de eu corrigir a conferência do \"d'á",
+ "lastAt": "2026-12-27T05:36:20-03:00",
+ "headline": "0 de 1 enviados hoje",
+ "now": "Pedido feito: Vape renderizado e pronto para o e-mail;",
+ "next": "E-mail sai em até 10 min",
+ "tone": "ok",
  "waiting": "vazia",
  "prontos": [
   {
