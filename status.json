@@ -1,26 +1,28 @@
 {
- "at": "2026-12-27T08:36:32+00:00",
- "state": "running",
- "note": "Produzindo",
- "running": true,
+ "at": "2026-12-27T08:46:43+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
- "doneToday": 0,
- "current": {
-  "title": "O que o vape faz no",
-  "stage": "revisao",
-  "note": "E-mail em até 10 min",
-  "why": "Pronto · e-mail sai em até 10 min"
- },
- "queue": [],
+ "doneToday": 1,
+ "current": null,
+ "queue": [
+  {
+   "title": "O que o vape faz no",
+   "stage": "enviado",
+   "note": "Enviado 05:41",
+   "why": "E-mail enviado hoje às 05:41"
+  }
+ ],
  "inQueue": 0,
  "n8n": true,
  "last": "Produção: Vape renderizado e pronto para o e-mail; a voz só passou depois de eu corrigir a conferência do \"d'á",
  "lastAt": "2026-12-27T05:36:20-03:00",
- "headline": "0 de 1 enviados hoje",
+ "headline": "Meta batida: 1 hoje",
  "now": "Pedido feito: Vape renderizado e pronto para o e-mail;",
- "next": "E-mail sai em até 10 min",
+ "next": "Mande o tema pelo Atalho",
  "tone": "ok",
  "waiting": "vazia",
  "prontos": [
