@@ -1,21 +1,21 @@
 {
- "at": "2026-12-27T23:46:02+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
+ "at": "2026-12-27T23:51:03+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
  "doneToday": 2,
  "current": {
-  "title": "Como a pedra no rim sai do corpo",
+  "title": "A panela de pressão pode explodir?",
   "stage": "fatos",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [
   {
-   "title": "A panela de pressão pode explodir?",
+   "title": "Como a pedra no rim sai do corpo",
    "stage": "fatos",
    "note": "Continua às 05h",
    "why": "Ficou no meio · continua às 05h"
@@ -45,15 +45,15 @@
    "why": "E-mail enviado hoje às 15:21"
   }
  ],
- "inQueue": 3,
+ "inQueue": 4,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
+ "last": "Produção: Animação da pedra no rim pronta; a voz fica para amanhã (cota do Gemini), e o vigia segue depois das",
+ "lastAt": "2026-12-27T20:51:03-03:00",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Pedido feito: Animação da pedra no rim pronta; a voz",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
- "waiting": "Como a pedra no rim sai do corpo, A panela de pressão pode explodir?, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
+ "waiting": "A panela de pressão pode explodir?, Como a pedra no rim sai do corpo, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
  "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
