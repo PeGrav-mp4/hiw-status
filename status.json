@@ -1,59 +1,59 @@
 {
- "at": "2026-12-27T17:01:20+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
+ "at": "2026-12-27T22:54:25+00:00",
+ "state": "error",
+ "note": "Conserto parou",
+ "running": false,
  "fixing": false,
- "error": "",
+ "error": "Conserto parou",
  "goal": 1,
- "doneToday": 1,
+ "doneToday": 2,
  "current": {
-  "title": "A panela de pressao pode explodir",
-  "stage": "roteiro",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "title": "A panela de pressão pode explodir?",
+  "stage": "fatos",
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [
   {
-   "title": "Por que o ovo explode no micro-ondas",
-   "stage": "roteiro",
-   "note": "Na fila",
-   "why": "Roteiro recebido · na fila"
-  },
-  {
-   "title": "Por que jogar água no óleo quente explode",
-   "stage": "roteiro",
-   "note": "Na fila",
-   "why": "Roteiro recebido · na fila"
+   "title": "Como a pedra no rim sai do corpo",
+   "stage": "fatos",
+   "note": "Continua às 05h",
+   "why": "Ficou no meio · continua às 05h"
   },
   {
    "title": "O cotonete empurra a cera pra dentro do ouvido",
-   "stage": "roteiro",
-   "note": "Na fila",
-   "why": "Roteiro recebido · na fila"
+   "stage": "fatos",
+   "note": "Continua às 05h",
+   "why": "Ficou no meio · continua às 05h"
   },
   {
-   "title": "Como a pedra no rim sai do corpo",
+   "title": "Por que o ovo explode no micro-ondas",
    "stage": "roteiro",
-   "note": "Na fila",
-   "why": "Roteiro recebido · na fila"
+   "note": "Continua às 05h",
+   "why": "Ficou no meio · continua às 05h"
   },
   {
-   "title": "O que o vape faz no",
+   "title": "O que o vape faz no seu pulmão",
    "stage": "enviado",
    "note": "Enviado 05:41",
    "why": "E-mail enviado hoje às 05:41"
+  },
+  {
+   "title": "Por que jogar água no óleo quente explode",
+   "stage": "enviado",
+   "note": "Enviado 15:21",
+   "why": "E-mail enviado hoje às 15:21"
   }
  ],
  "inQueue": 4,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
- "next": "O vídeo vai pro seu e-mail",
- "tone": "work",
- "waiting": "A panela de pressao pode explodir, Por que o ovo explode no micro-ondas, Por que jogar água no óleo quente explode, O cotonete empurra a cera pra dentro do ouvido, Como a pedra no rim sai do corpo",
+ "last": "Conserto: Parou no meio (o notebook ou o vigia reiniciou)",
+ "lastAt": "2026-12-27T19:54:24-03:00",
+ "headline": "Conserto parou",
+ "now": "Falhou: Parou no meio (o notebook ou o vigia reiniciou)",
+ "next": "Toque em Consertar p/ retomar",
+ "tone": "error",
+ "waiting": "A panela de pressão pode explodir?, Como a pedra no rim sai do corpo, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
  "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
@@ -70,10 +70,16 @@
  ],
  "pendencias": [
   {
+   "tipo": "parado",
+   "titulo": "Conserto parou",
+   "texto": "Falhou: Parou no meio (o notebook ou o vigia reiniciou)",
+   "botao": "Retomar"
+  },
+  {
    "tipo": "erro",
    "code": "disco_85",
    "titulo": "Disco quase cheio",
-   "texto": "C: em 87%, 66 GB livres; limpe caches uv/npm"
+   "texto": "C: em 88%, 63 GB livres; limpe caches uv/npm"
   }
  ]
 }
