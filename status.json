@@ -1,27 +1,27 @@
 {
- "at": "2026-12-27T23:54:47+00:00",
- "state": "done",
- "note": "Meta do dia batida",
- "running": false,
+ "at": "2026-12-27T23:55:20+00:00",
+ "state": "fixing",
+ "note": "Trabalhando…",
+ "running": true,
  "fixing": false,
  "error": "",
  "goal": 1,
  "doneToday": 2,
  "current": {
-  "title": "A panela de pressão pode explodir?",
+  "title": "O cotonete empurra a cera pra dentro do ouvido",
   "stage": "fatos",
-  "note": "Esperando imagens",
-  "why": "Imagens pedidas · continua quando chegarem"
+  "note": "Produzindo já",
+  "why": "Seu pedido · produzindo agora"
  },
  "queue": [
   {
-   "title": "Como a pedra no rim sai do corpo",
+   "title": "A panela de pressão pode explodir?",
    "stage": "fatos",
-   "note": "Continua às 05h",
-   "why": "Ficou no meio · continua às 05h"
+   "note": "Esperando imagens",
+   "why": "Imagens pedidas · continua quando chegarem"
   },
   {
-   "title": "O cotonete empurra a cera pra dentro do ouvido",
+   "title": "Como a pedra no rim sai do corpo",
    "stage": "fatos",
    "note": "Continua às 05h",
    "why": "Ficou no meio · continua às 05h"
@@ -45,15 +45,15 @@
    "why": "E-mail enviado hoje às 15:21"
   }
  ],
- "inQueue": 3,
+ "inQueue": 2,
  "n8n": true,
- "last": "Produção: Panela: peças pedidas no lote do Gemini (5 imagens), que ainda não voltou; o vigia segue. Cotonete e",
- "lastAt": "2026-12-27T20:54:29-03:00",
- "headline": "Meta batida: 2 hoje",
- "now": "Pedido feito: Panela: peças pedidas no lote do Gemini",
+ "last": "",
+ "lastAt": null,
+ "headline": "Produzindo seu vídeo",
+ "now": "Claude trabalhando agora",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
- "waiting": "A panela de pressão pode explodir?, Como a pedra no rim sai do corpo, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
+ "waiting": "O cotonete empurra a cera pra dentro do ouvido, A panela de pressão pode explodir?, Como a pedra no rim sai do corpo, Por que o ovo explode no micro-ondas",
  "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
