@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T17:00:47+00:00",
+ "at": "2026-12-27T17:01:20+00:00",
  "state": "fixing",
  "note": "Trabalhando…",
  "running": true,
@@ -27,13 +27,25 @@
    "why": "Roteiro recebido · na fila"
   },
   {
+   "title": "O cotonete empurra a cera pra dentro do ouvido",
+   "stage": "roteiro",
+   "note": "Na fila",
+   "why": "Roteiro recebido · na fila"
+  },
+  {
+   "title": "Como a pedra no rim sai do corpo",
+   "stage": "roteiro",
+   "note": "Na fila",
+   "why": "Roteiro recebido · na fila"
+  },
+  {
    "title": "O que o vape faz no",
    "stage": "enviado",
    "note": "Enviado 05:41",
    "why": "E-mail enviado hoje às 05:41"
   }
  ],
- "inQueue": 2,
+ "inQueue": 4,
  "n8n": true,
  "last": "",
  "lastAt": null,
@@ -41,7 +53,7 @@
  "now": "Claude trabalhando agora",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
- "waiting": "A panela de pressao pode explodir, Por que o ovo explode no micro-ondas, Por que jogar água no óleo quente explode",
+ "waiting": "A panela de pressao pode explodir, Por que o ovo explode no micro-ondas, Por que jogar água no óleo quente explode, O cotonete empurra a cera pra dentro do ouvido, Como a pedra no rim sai do corpo",
  "prontos": [
   {
    "title": "Por que o gato sempre cai de pé",
