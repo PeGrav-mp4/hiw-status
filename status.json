@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T00:55:50+00:00",
- "state": "fixing",
- "note": "Trabalhando…",
- "running": true,
+ "at": "2026-12-28T00:57:00+00:00",
+ "state": "done",
+ "note": "Meta do dia batida",
+ "running": false,
  "fixing": false,
  "error": "",
  "goal": 1,
@@ -10,8 +10,8 @@
  "current": {
   "title": "A panela de pressão pode explodir?",
   "stage": "fatos",
-  "note": "Produzindo já",
-  "why": "Seu pedido · produzindo agora"
+  "note": "Esperando imagens",
+  "why": "Imagens pedidas · continua quando chegarem"
  },
  "queue": [
   {
@@ -47,10 +47,10 @@
  ],
  "inQueue": 3,
  "n8n": true,
- "last": "",
- "lastAt": null,
- "headline": "Produzindo seu vídeo",
- "now": "Claude trabalhando agora",
+ "last": "Produção: Cotonete e pedra no rim prontos até a voz, que fica para amanhã; a panela espera a imagem no lote.",
+ "lastAt": "2026-12-27T21:57:00-03:00",
+ "headline": "Meta batida: 2 hoje",
+ "now": "Pedido feito: Cotonete e pedra no rim prontos até a",
  "next": "O vídeo vai pro seu e-mail",
  "tone": "work",
  "waiting": "A panela de pressão pode explodir?, Como a pedra no rim sai do corpo, O cotonete empurra a cera pra dentro do ouvido, Por que o ovo explode no micro-ondas",
