@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T00:06:34+00:00",
+ "at": "2026-12-28T00:14:51+00:00",
  "state": "done",
  "note": "Meta do dia batida",
  "running": false,
@@ -10,8 +10,8 @@
  "current": {
   "title": "A panela de pressão pode explodir?",
   "stage": "fatos",
-  "note": "Esperando imagens",
-  "why": "Imagens pedidas · continua quando chegarem"
+  "note": "Continua às 05h",
+  "why": "Ficou no meio · continua às 05h"
  },
  "queue": [
   {
@@ -45,7 +45,7 @@
    "why": "E-mail enviado hoje às 15:21"
   }
  ],
- "inQueue": 3,
+ "inQueue": 4,
  "n8n": true,
  "last": "Produção: Cotonete com fatos e imagens prontos; a voz fica para amanhã, pois a cota do Gemini de hoje acabou.",
  "lastAt": "2026-12-27T20:56:11-03:00",
